@@ -1,0 +1,19 @@
+{
+  "symbol": "SHW",
+  "rows": 2513,
+  "first_date": "2016-07-22",
+  "last_date": "2026-07-22",
+  "first_trade_date_metadata": "1980-03-17",
+  "structural_pass": true,
+  "issues": [],
+  "descriptive_flags": [],
+  "dividend_dates": 40,
+  "split_events": [
+    {
+      "date": "2021-04-01",
+      "ratio": 3.0
+    }
+  ],
+  "corporate_action_verification": "Pending independent event/date and price/volume adjustment checks; event presence alone does not prove correct adjustment.",
+  "model_ready": false
+}

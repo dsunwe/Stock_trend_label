@@ -1,0 +1,33 @@
+{
+  "symbol": "UNP",
+  "request_url": "https://query1.finance.yahoo.com/v8/finance/chart/UNP?period1=1469145600&period2=1784764800&interval=1d&events=div%2Csplits",
+  "retrieved_utc": "2026-10-21T13:34:49.375096+00:00",
+  "http_status": 200,
+  "content_type": "application/json;charset=utf-8",
+  "source_bytes": 276048,
+  "sha256": "eb52449eb9ebd683bbbf4dd81f467162f08802516aab8373a4cc61ec81705a21",
+  "attempts": 1,
+  "earlier_attempt_errors": [],
+  "cache_reused": true,
+  "source_path": "newdata/source_json/UNP.json",
+  "normalized_path": "newdata/normalized/UNP.csv",
+  "normalized_sha256": "c0c28e3a6ee35ac841c0d398b9fecf5b0694b8cf034820b51c072e7ecdcb8c6e",
+  "events_path": "newdata/source_json/UNP.events.json",
+  "event_count": 40,
+  "source_meta": {
+    "currency": "USD",
+    "symbol": "UNP",
+    "exchangeName": "NYQ",
+    "fullExchangeName": "NYSE",
+    "instrumentType": "EQUITY",
+    "firstTradeDate": 315671400,
+    "exchangeTimezoneName": "America/New_York",
+    "priceHint": 2,
+    "longName": "Union Pacific Corporation",
+    "shortName": "Union Pacific Corporation"
+  },
+  "normalization": "Provider arrays copied without imputation, filtering, winsorization or row deletion; New York session dates from timestamps; adjusted OHLC = source OHLC * AdjClose/SourceClose.",
+  "source_price_interpretation": "Source OHLC and Volume are retained as delivered. Yahoo describes historical Close as split-adjusted and AdjClose as split/dividend-adjusted. Do not apply stock splits a second time.",
+  "derived_ohlc_limit": "Adjusted OHLC is an algebraic rescaling using the daily close adjustment factor, not observed executable historical quotes.",
+  "rights_note": "Source prices are retained for the user's private academic analysis; no public redistribution or licensing permission is inferred from API access."
+}

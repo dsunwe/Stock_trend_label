@@ -1,0 +1,9 @@
+Effect,Period,Model,Estimate pp,p block 10,p block 20,p block 40
+L2 increment,Dev,LR,-0.118,1.000,1.000,1.000
+L2 increment,Dev,XGBoost,-0.352,1.000,1.000,1.000
+L2 increment,Audit,LR,0.143,1.000,1.000,1.000
+L2 increment,Audit,XGBoost,0.443,1.000,1.000,1.000
+Matched contrast,Dev,LR,-0.929,0.679,0.508,0.248
+Matched contrast,Dev,XGBoost,-0.243,1.000,1.000,1.000
+Matched contrast,Audit,LR,-0.288,1.000,1.000,1.000
+Matched contrast,Audit,XGBoost,-0.537,1.000,1.000,1.000

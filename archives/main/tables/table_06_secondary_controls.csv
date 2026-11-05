@@ -1,0 +1,5 @@
+ReportingSet,Period,Representation,Model,Label,M0BA_pct,M1BA_pct,DeltaBA_pp,CI95Low_pp,CI95High_pp,HolmP,HolmFamilySize,SignificantHolm05,BlockLength,Replicates
+additional22,development,sensitivity,LR,L1,69.778,69.335,-0.443,-0.786,-0.099,0.03798100949525238,4,True,20,2000
+additional22,development,sensitivity,XGBoost,L1,69.436,69.026,-0.410,-0.729,-0.092,0.03798100949525238,4,True,20,2000
+additional22,audit,sensitivity,LR,L1,69.820,69.791,-0.029,-0.496,0.395,1.0,4,False,20,2000
+additional22,audit,sensitivity,XGBoost,L1,69.544,69.621,0.077,-0.401,0.540,1.0,4,False,20,2000

@@ -1,0 +1,57 @@
+{
+  "created_utc": "2026-10-21T13:49:50.519196+00:00",
+  "run_fingerprint": "3403bfaae7beccca1c5bc38733bd0db5456af8bc2c8eac1a543c884630670ada",
+  "identity": {
+    "freeze_manifest_sha256": "27a625b45bb04349afedfe04b1632331981d176a0d6a0e20437979c01a9f79bf",
+    "verified_frozen_files": 193,
+    "engine_sha256": "4b78d91b3ce3e57969f7b337e411e4886a0f01dc449b45d73e4f517fa4b97067",
+    "preparation_code_sha256": "dbe5ed0159ac0da36534cabbf46e67df18edb1f64c19f37975426fe12a2bb5b3",
+    "protocol_sha256": "bb3e2abe3301ca457d23404ddebacefe8c46794968ab4111865726d69702d9ac",
+    "versions": {
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "scipy": "1.17.0",
+      "scikit-learn": "1.8.0",
+      "xgboost": "3.0.5",
+      "joblib": "1.5.3",
+      "exchange-calendars": "4.13.2"
+    },
+    "python": "3.12.14"
+  },
+  "git_commit_at_launch": "1752e334f00ce6cb1a0b1567dbc9c389178802cf",
+  "git_status_at_launch": "?? research/cross_industry/build_results_report.py\n?? research/cross_industry/package_results.py\n?? research/cross_industry/summarize_experiment.py\n?? research/cross_industry/validate_experiment.py",
+  "all_fixed_assets": [
+    "AAPL",
+    "NVDA",
+    "TSLA",
+    "MSFT",
+    "CSCO",
+    "GOOGL",
+    "VZ",
+    "AMZN",
+    "HD",
+    "PG",
+    "KO",
+    "UNH",
+    "AMGN",
+    "JPM",
+    "GS",
+    "CAT",
+    "UNP",
+    "XOM",
+    "CVX",
+    "SHW",
+    "FCX",
+    "NEE",
+    "SO",
+    "AMT",
+    "SPG"
+  ],
+  "source": "Frozen protocol; model results cannot change sample or settings",
+  "thread_environment": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1"
+  }
+}

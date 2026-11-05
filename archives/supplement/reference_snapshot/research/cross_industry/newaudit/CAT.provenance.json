@@ -1,0 +1,33 @@
+{
+  "symbol": "CAT",
+  "request_url": "https://query1.finance.yahoo.com/v8/finance/chart/CAT?period1=1469145600&period2=1784764800&interval=1d&events=div%2Csplits",
+  "retrieved_utc": "2026-10-21T13:34:39.946446+00:00",
+  "http_status": 200,
+  "content_type": "application/json;charset=utf-8",
+  "source_bytes": 270662,
+  "sha256": "d0d9c17ac0f8c5f738ab649aa4af9d0759f0c6f23ad04b47234d5fb95193c31f",
+  "attempts": 1,
+  "earlier_attempt_errors": [],
+  "cache_reused": true,
+  "source_path": "newdata/source_json/CAT.json",
+  "normalized_path": "newdata/normalized/CAT.csv",
+  "normalized_sha256": "b26ac93608c37b96eaa53fa06601715c35e22f86583660882cd302e699e6ceda",
+  "events_path": "newdata/source_json/CAT.events.json",
+  "event_count": 40,
+  "source_meta": {
+    "currency": "USD",
+    "symbol": "CAT",
+    "exchangeName": "NYQ",
+    "fullExchangeName": "NYSE",
+    "instrumentType": "EQUITY",
+    "firstTradeDate": -252322200,
+    "exchangeTimezoneName": "America/New_York",
+    "priceHint": 2,
+    "longName": "Caterpillar Inc.",
+    "shortName": "Caterpillar, Inc."
+  },
+  "normalization": "Provider arrays copied without imputation, filtering, winsorization or row deletion; New York session dates from timestamps; adjusted OHLC = source OHLC * AdjClose/SourceClose.",
+  "source_price_interpretation": "Source OHLC and Volume are retained as delivered. Yahoo describes historical Close as split-adjusted and AdjClose as split/dividend-adjusted. Do not apply stock splits a second time.",
+  "derived_ohlc_limit": "Adjusted OHLC is an algebraic rescaling using the daily close adjustment factor, not observed executable historical quotes.",
+  "rights_note": "Source prices are retained for the user's private academic analysis; no public redistribution or licensing permission is inferred from API access."
+}

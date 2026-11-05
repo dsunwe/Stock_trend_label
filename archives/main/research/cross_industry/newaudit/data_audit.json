@@ -1,0 +1,422 @@
+{
+  "started_utc": "2026-10-21T13:35:23.032839+00:00",
+  "finished_utc": "2026-10-21T13:35:26.207493+00:00",
+  "requested_assets": 25,
+  "completed_assets": 25,
+  "failed_assets": {},
+  "total_rows": 62825,
+  "window": {
+    "start_inclusive": "2016-07-22",
+    "end_inclusive": "2026-07-22",
+    "timezone": "America/New_York"
+  },
+  "reference_calendar": {
+    "source": "data/raw/AAPL_raw_2016_2026.csv",
+    "sha256": "45c4d8fc8029c726e5f10a588f48e943939e5d51c640b8b50cc6cf00dd0b948d",
+    "rows": 2513,
+    "independent_exchange_calendar": false
+  },
+  "common_date_count": 2513,
+  "union_date_count": 2513,
+  "all_calendars_identical": true,
+  "structural_pass": true,
+  "model_ready": false,
+  "readiness_reason": "Structural checks alone do not validate corporate-action adjustment, field semantics or final experimental protocol. Independent review is still required before fitting.",
+  "no_model_training": true,
+  "no_quote_repair_or_imputation": true,
+  "assets": [
+    {
+      "symbol": "AAPL",
+      "rows": 2513,
+      "first_date": "2016-07-22",
+      "last_date": "2026-07-22",
+      "first_trade_date_metadata": "1980-12-12",
+      "structural_pass": true,
+      "issues": [],
+      "descriptive_flags": [],
+      "dividend_dates": 40,
+      "split_events": [
+        {
+          "date": "2020-08-31",
+          "ratio": 4.0
+        }
+      ],
+      "corporate_action_verification": "Pending independent event/date and price/volume adjustment checks; event presence alone does not prove correct adjustment.",
+      "model_ready": false
+    },
+    {
+      "symbol": "NVDA",
+      "rows": 2513,
+      "first_date": "2016-07-22",
+      "last_date": "2026-07-22",
+      "first_trade_date_metadata": "1999-01-22",
+      "structural_pass": true,
+      "issues": [],
+      "descriptive_flags": [],
+      "dividend_dates": 40,
+      "split_events": [
+        {
+          "date": "2021-07-20",
+          "ratio": 4.0
+        },
+        {
+          "date": "2024-06-10",
+          "ratio": 10.0
+        }
+      ],
+      "corporate_action_verification": "Pending independent event/date and price/volume adjustment checks; event presence alone does not prove correct adjustment.",
+      "model_ready": false
+    },
+    {
+      "symbol": "TSLA",
+      "rows": 2513,
+      "first_date": "2016-07-22",
+      "last_date": "2026-07-22",
+      "first_trade_date_metadata": "2010-06-29",
+      "structural_pass": true,
+      "issues": [],
+      "descriptive_flags": [],
+      "dividend_dates": 0,
+      "split_events": [
+        {
+          "date": "2020-08-31",
+          "ratio": 5.0
+        },
+        {
+          "date": "2022-08-25",
+          "ratio": 3.0
+        }
+      ],
+      "corporate_action_verification": "Pending independent event/date and price/volume adjustment checks; event presence alone does not prove correct adjustment.",
+      "model_ready": false
+    },
+    {
+      "symbol": "MSFT",
+      "rows": 2513,
+      "first_date": "2016-07-22",
+      "last_date": "2026-07-22",
+      "first_trade_date_metadata": "1986-03-13",
+      "structural_pass": true,
+      "issues": [],
+      "descriptive_flags": [],
+      "dividend_dates": 40,
+      "split_events": [],
+      "corporate_action_verification": "Pending independent event/date and price/volume adjustment checks; event presence alone does not prove correct adjustment.",
+      "model_ready": false
+    },
+    {
+      "symbol": "CSCO",
+      "rows": 2513,
+      "first_date": "2016-07-22",
+      "last_date": "2026-07-22",
+      "first_trade_date_metadata": "1990-02-16",
+      "structural_pass": true,
+      "issues": [],
+      "descriptive_flags": [],
+      "dividend_dates": 40,
+      "split_events": [],
+      "corporate_action_verification": "Pending independent event/date and price/volume adjustment checks; event presence alone does not prove correct adjustment.",
+      "model_ready": false
+    },
+    {
+      "symbol": "GOOGL",
+      "rows": 2513,
+      "first_date": "2016-07-22",
+      "last_date": "2026-07-22",
+      "first_trade_date_metadata": "2004-08-19",
+      "structural_pass": true,
+      "issues": [],
+      "descriptive_flags": [],
+      "dividend_dates": 9,
+      "split_events": [
+        {
+          "date": "2022-07-18",
+          "ratio": 20.0
+        }
+      ],
+      "corporate_action_verification": "Pending independent event/date and price/volume adjustment checks; event presence alone does not prove correct adjustment.",
+      "model_ready": false
+    },
+    {
+      "symbol": "VZ",
+      "rows": 2513,
+      "first_date": "2016-07-22",
+      "last_date": "2026-07-22",
+      "first_trade_date_metadata": "1983-11-21",
+      "structural_pass": true,
+      "issues": [],
+      "descriptive_flags": [],
+      "dividend_dates": 40,
+      "split_events": [],
+      "corporate_action_verification": "Pending independent event/date and price/volume adjustment checks; event presence alone does not prove correct adjustment.",
+      "model_ready": false
+    },
+    {
+      "symbol": "AMZN",
+      "rows": 2513,
+      "first_date": "2016-07-22",
+      "last_date": "2026-07-22",
+      "first_trade_date_metadata": "1997-05-15",
+      "structural_pass": true,
+      "issues": [],
+      "descriptive_flags": [],
+      "dividend_dates": 0,
+      "split_events": [
+        {
+          "date": "2022-06-06",
+          "ratio": 20.0
+        }
+      ],
+      "corporate_action_verification": "Pending independent event/date and price/volume adjustment checks; event presence alone does not prove correct adjustment.",
+      "model_ready": false
+    },
+    {
+      "symbol": "HD",
+      "rows": 2513,
+      "first_date": "2016-07-22",
+      "last_date": "2026-07-22",
+      "first_trade_date_metadata": "1981-09-22",
+      "structural_pass": true,
+      "issues": [],
+      "descriptive_flags": [],
+      "dividend_dates": 40,
+      "split_events": [],
+      "corporate_action_verification": "Pending independent event/date and price/volume adjustment checks; event presence alone does not prove correct adjustment.",
+      "model_ready": false
+    },
+    {
+      "symbol": "PG",
+      "rows": 2513,
+      "first_date": "2016-07-22",
+      "last_date": "2026-07-22",
+      "first_trade_date_metadata": "1962-01-02",
+      "structural_pass": true,
+      "issues": [],
+      "descriptive_flags": [],
+      "dividend_dates": 39,
+      "split_events": [],
+      "corporate_action_verification": "Pending independent event/date and price/volume adjustment checks; event presence alone does not prove correct adjustment.",
+      "model_ready": false
+    },
+    {
+      "symbol": "KO",
+      "rows": 2513,
+      "first_date": "2016-07-22",
+      "last_date": "2026-07-22",
+      "first_trade_date_metadata": "1962-01-02",
+      "structural_pass": true,
+      "issues": [],
+      "descriptive_flags": [],
+      "dividend_dates": 40,
+      "split_events": [],
+      "corporate_action_verification": "Pending independent event/date and price/volume adjustment checks; event presence alone does not prove correct adjustment.",
+      "model_ready": false
+    },
+    {
+      "symbol": "UNH",
+      "rows": 2513,
+      "first_date": "2016-07-22",
+      "last_date": "2026-07-22",
+      "first_trade_date_metadata": "1984-10-17",
+      "structural_pass": true,
+      "issues": [],
+      "descriptive_flags": [],
+      "dividend_dates": 40,
+      "split_events": [],
+      "corporate_action_verification": "Pending independent event/date and price/volume adjustment checks; event presence alone does not prove correct adjustment.",
+      "model_ready": false
+    },
+    {
+      "symbol": "AMGN",
+      "rows": 2513,
+      "first_date": "2016-07-22",
+      "last_date": "2026-07-22",
+      "first_trade_date_metadata": "1983-06-17",
+      "structural_pass": true,
+      "issues": [],
+      "descriptive_flags": [],
+      "dividend_dates": 40,
+      "split_events": [],
+      "corporate_action_verification": "Pending independent event/date and price/volume adjustment checks; event presence alone does not prove correct adjustment.",
+      "model_ready": false
+    },
+    {
+      "symbol": "JPM",
+      "rows": 2513,
+      "first_date": "2016-07-22",
+      "last_date": "2026-07-22",
+      "first_trade_date_metadata": "1980-03-17",
+      "structural_pass": true,
+      "issues": [],
+      "descriptive_flags": [],
+      "dividend_dates": 40,
+      "split_events": [],
+      "corporate_action_verification": "Pending independent event/date and price/volume adjustment checks; event presence alone does not prove correct adjustment.",
+      "model_ready": false
+    },
+    {
+      "symbol": "GS",
+      "rows": 2513,
+      "first_date": "2016-07-22",
+      "last_date": "2026-07-22",
+      "first_trade_date_metadata": "1999-05-04",
+      "structural_pass": true,
+      "issues": [],
+      "descriptive_flags": [],
+      "dividend_dates": 40,
+      "split_events": [],
+      "corporate_action_verification": "Pending independent event/date and price/volume adjustment checks; event presence alone does not prove correct adjustment.",
+      "model_ready": false
+    },
+    {
+      "symbol": "CAT",
+      "rows": 2513,
+      "first_date": "2016-07-22",
+      "last_date": "2026-07-22",
+      "first_trade_date_metadata": "1962-01-02",
+      "structural_pass": true,
+      "issues": [],
+      "descriptive_flags": [],
+      "dividend_dates": 40,
+      "split_events": [],
+      "corporate_action_verification": "Pending independent event/date and price/volume adjustment checks; event presence alone does not prove correct adjustment.",
+      "model_ready": false
+    },
+    {
+      "symbol": "UNP",
+      "rows": 2513,
+      "first_date": "2016-07-22",
+      "last_date": "2026-07-22",
+      "first_trade_date_metadata": "1980-01-02",
+      "structural_pass": true,
+      "issues": [],
+      "descriptive_flags": [],
+      "dividend_dates": 40,
+      "split_events": [],
+      "corporate_action_verification": "Pending independent event/date and price/volume adjustment checks; event presence alone does not prove correct adjustment.",
+      "model_ready": false
+    },
+    {
+      "symbol": "XOM",
+      "rows": 2513,
+      "first_date": "2016-07-22",
+      "last_date": "2026-07-22",
+      "first_trade_date_metadata": "1962-01-02",
+      "structural_pass": true,
+      "issues": [],
+      "descriptive_flags": [],
+      "dividend_dates": 40,
+      "split_events": [],
+      "corporate_action_verification": "Pending independent event/date and price/volume adjustment checks; event presence alone does not prove correct adjustment.",
+      "model_ready": false
+    },
+    {
+      "symbol": "CVX",
+      "rows": 2513,
+      "first_date": "2016-07-22",
+      "last_date": "2026-07-22",
+      "first_trade_date_metadata": "1962-01-02",
+      "structural_pass": true,
+      "issues": [],
+      "descriptive_flags": [],
+      "dividend_dates": 40,
+      "split_events": [],
+      "corporate_action_verification": "Pending independent event/date and price/volume adjustment checks; event presence alone does not prove correct adjustment.",
+      "model_ready": false
+    },
+    {
+      "symbol": "SHW",
+      "rows": 2513,
+      "first_date": "2016-07-22",
+      "last_date": "2026-07-22",
+      "first_trade_date_metadata": "1980-03-17",
+      "structural_pass": true,
+      "issues": [],
+      "descriptive_flags": [],
+      "dividend_dates": 40,
+      "split_events": [
+        {
+          "date": "2021-04-01",
+          "ratio": 3.0
+        }
+      ],
+      "corporate_action_verification": "Pending independent event/date and price/volume adjustment checks; event presence alone does not prove correct adjustment.",
+      "model_ready": false
+    },
+    {
+      "symbol": "FCX",
+      "rows": 2513,
+      "first_date": "2016-07-22",
+      "last_date": "2026-07-22",
+      "first_trade_date_metadata": "1995-07-10",
+      "structural_pass": true,
+      "issues": [],
+      "descriptive_flags": [],
+      "dividend_dates": 30,
+      "split_events": [],
+      "corporate_action_verification": "Pending independent event/date and price/volume adjustment checks; event presence alone does not prove correct adjustment.",
+      "model_ready": false
+    },
+    {
+      "symbol": "NEE",
+      "rows": 2513,
+      "first_date": "2016-07-22",
+      "last_date": "2026-07-22",
+      "first_trade_date_metadata": "1973-02-21",
+      "structural_pass": true,
+      "issues": [],
+      "descriptive_flags": [],
+      "dividend_dates": 40,
+      "split_events": [
+        {
+          "date": "2020-10-27",
+          "ratio": 4.0
+        }
+      ],
+      "corporate_action_verification": "Pending independent event/date and price/volume adjustment checks; event presence alone does not prove correct adjustment.",
+      "model_ready": false
+    },
+    {
+      "symbol": "SO",
+      "rows": 2513,
+      "first_date": "2016-07-22",
+      "last_date": "2026-07-22",
+      "first_trade_date_metadata": "1981-12-31",
+      "structural_pass": true,
+      "issues": [],
+      "descriptive_flags": [],
+      "dividend_dates": 40,
+      "split_events": [],
+      "corporate_action_verification": "Pending independent event/date and price/volume adjustment checks; event presence alone does not prove correct adjustment.",
+      "model_ready": false
+    },
+    {
+      "symbol": "AMT",
+      "rows": 2513,
+      "first_date": "2016-07-22",
+      "last_date": "2026-07-22",
+      "first_trade_date_metadata": "1998-02-27",
+      "structural_pass": true,
+      "issues": [],
+      "descriptive_flags": [],
+      "dividend_dates": 40,
+      "split_events": [],
+      "corporate_action_verification": "Pending independent event/date and price/volume adjustment checks; event presence alone does not prove correct adjustment.",
+      "model_ready": false
+    },
+    {
+      "symbol": "SPG",
+      "rows": 2513,
+      "first_date": "2016-07-22",
+      "last_date": "2026-07-22",
+      "first_trade_date_metadata": "1993-12-14",
+      "structural_pass": true,
+      "issues": [],
+      "descriptive_flags": [],
+      "dividend_dates": 40,
+      "split_events": [],
+      "corporate_action_verification": "Pending independent event/date and price/volume adjustment checks; event presence alone does not prove correct adjustment.",
+      "model_ready": false
+    }
+  ]
+}

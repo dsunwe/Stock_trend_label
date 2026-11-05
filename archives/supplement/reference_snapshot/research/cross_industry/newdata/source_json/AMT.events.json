@@ -1,0 +1,322 @@
+[
+  {
+    "kind": "dividends",
+    "market_date": "2016-09-28",
+    "provider_record": {
+      "amount": 0.55,
+      "date": 1475069400
+    }
+  },
+  {
+    "kind": "dividends",
+    "market_date": "2016-12-23",
+    "provider_record": {
+      "amount": 0.58,
+      "date": 1482503400
+    }
+  },
+  {
+    "kind": "dividends",
+    "market_date": "2017-04-10",
+    "provider_record": {
+      "amount": 0.62,
+      "date": 1491831000
+    }
+  },
+  {
+    "kind": "dividends",
+    "market_date": "2017-06-15",
+    "provider_record": {
+      "amount": 0.64,
+      "date": 1497533400
+    }
+  },
+  {
+    "kind": "dividends",
+    "market_date": "2017-09-28",
+    "provider_record": {
+      "amount": 0.66,
+      "date": 1506605400
+    }
+  },
+  {
+    "kind": "dividends",
+    "market_date": "2017-12-27",
+    "provider_record": {
+      "amount": 0.7,
+      "date": 1514385000
+    }
+  },
+  {
+    "kind": "dividends",
+    "market_date": "2018-04-10",
+    "provider_record": {
+      "amount": 0.75,
+      "date": 1523367000
+    }
+  },
+  {
+    "kind": "dividends",
+    "market_date": "2018-06-18",
+    "provider_record": {
+      "amount": 0.77,
+      "date": 1529328600
+    }
+  },
+  {
+    "kind": "dividends",
+    "market_date": "2018-09-27",
+    "provider_record": {
+      "amount": 0.79,
+      "date": 1538055000
+    }
+  },
+  {
+    "kind": "dividends",
+    "market_date": "2018-12-26",
+    "provider_record": {
+      "amount": 0.84,
+      "date": 1545834600
+    }
+  },
+  {
+    "kind": "dividends",
+    "market_date": "2019-04-10",
+    "provider_record": {
+      "amount": 0.9,
+      "date": 1554903000
+    }
+  },
+  {
+    "kind": "dividends",
+    "market_date": "2019-06-18",
+    "provider_record": {
+      "amount": 0.92,
+      "date": 1560864600
+    }
+  },
+  {
+    "kind": "dividends",
+    "market_date": "2019-09-26",
+    "provider_record": {
+      "amount": 0.95,
+      "date": 1569504600
+    }
+  },
+  {
+    "kind": "dividends",
+    "market_date": "2019-12-26",
+    "provider_record": {
+      "amount": 1.01,
+      "date": 1577370600
+    }
+  },
+  {
+    "kind": "dividends",
+    "market_date": "2020-04-13",
+    "provider_record": {
+      "amount": 1.08,
+      "date": 1586784600
+    }
+  },
+  {
+    "kind": "dividends",
+    "market_date": "2020-06-18",
+    "provider_record": {
+      "amount": 1.1,
+      "date": 1592487000
+    }
+  },
+  {
+    "kind": "dividends",
+    "market_date": "2020-09-25",
+    "provider_record": {
+      "amount": 1.14,
+      "date": 1601040600
+    }
+  },
+  {
+    "kind": "dividends",
+    "market_date": "2020-12-24",
+    "provider_record": {
+      "amount": 1.21,
+      "date": 1608820200
+    }
+  },
+  {
+    "kind": "dividends",
+    "market_date": "2021-04-12",
+    "provider_record": {
+      "amount": 1.24,
+      "date": 1618234200
+    }
+  },
+  {
+    "kind": "dividends",
+    "market_date": "2021-06-17",
+    "provider_record": {
+      "amount": 1.27,
+      "date": 1623936600
+    }
+  },
+  {
+    "kind": "dividends",
+    "market_date": "2021-09-27",
+    "provider_record": {
+      "amount": 1.31,
+      "date": 1632749400
+    }
+  },
+  {
+    "kind": "dividends",
+    "market_date": "2021-12-23",
+    "provider_record": {
+      "amount": 1.39,
+      "date": 1640269800
+    }
+  },
+  {
+    "kind": "dividends",
+    "market_date": "2022-04-12",
+    "provider_record": {
+      "amount": 1.4,
+      "date": 1649770200
+    }
+  },
+  {
+    "kind": "dividends",
+    "market_date": "2022-06-16",
+    "provider_record": {
+      "amount": 1.43,
+      "date": 1655386200
+    }
+  },
+  {
+    "kind": "dividends",
+    "market_date": "2022-10-07",
+    "provider_record": {
+      "amount": 1.47,
+      "date": 1665149400
+    }
+  },
+  {
+    "kind": "dividends",
+    "market_date": "2022-12-27",
+    "provider_record": {
+      "amount": 1.56,
+      "date": 1672151400
+    }
+  },
+  {
+    "kind": "dividends",
+    "market_date": "2023-04-13",
+    "provider_record": {
+      "amount": 1.56,
+      "date": 1681392600
+    }
+  },
+  {
+    "kind": "dividends",
+    "market_date": "2023-06-15",
+    "provider_record": {
+      "amount": 1.57,
+      "date": 1686835800
+    }
+  },
+  {
+    "kind": "dividends",
+    "market_date": "2023-10-10",
+    "provider_record": {
+      "amount": 1.62,
+      "date": 1696944600
+    }
+  },
+  {
+    "kind": "dividends",
+    "market_date": "2023-12-27",
+    "provider_record": {
+      "amount": 1.7,
+      "date": 1703687400
+    }
+  },
+  {
+    "kind": "dividends",
+    "market_date": "2024-04-11",
+    "provider_record": {
+      "amount": 1.62,
+      "date": 1712842200
+    }
+  },
+  {
+    "kind": "dividends",
+    "market_date": "2024-06-14",
+    "provider_record": {
+      "amount": 1.62,
+      "date": 1718371800
+    }
+  },
+  {
+    "kind": "dividends",
+    "market_date": "2024-10-09",
+    "provider_record": {
+      "amount": 1.62,
+      "date": 1728480600
+    }
+  },
+  {
+    "kind": "dividends",
+    "market_date": "2024-12-27",
+    "provider_record": {
+      "amount": 1.62,
+      "date": 1735309800
+    }
+  },
+  {
+    "kind": "dividends",
+    "market_date": "2025-04-11",
+    "provider_record": {
+      "amount": 1.7,
+      "date": 1744378200
+    }
+  },
+  {
+    "kind": "dividends",
+    "market_date": "2025-06-13",
+    "provider_record": {
+      "amount": 1.7,
+      "date": 1749821400
+    }
+  },
+  {
+    "kind": "dividends",
+    "market_date": "2025-09-30",
+    "provider_record": {
+      "amount": 1.7,
+      "date": 1759239000
+    }
+  },
+  {
+    "kind": "dividends",
+    "market_date": "2025-12-29",
+    "provider_record": {
+      "amount": 1.7,
+      "date": 1767018600
+    }
+  },
+  {
+    "kind": "dividends",
+    "market_date": "2026-04-14",
+    "provider_record": {
+      "amount": 1.79,
+      "date": 1776173400
+    }
+  },
+  {
+    "kind": "dividends",
+    "market_date": "2026-06-12",
+    "provider_record": {
+      "amount": 1.79,
+      "date": 1781271000
+    }
+  }
+]

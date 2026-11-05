@@ -1,0 +1,13 @@
+{
+  "symbol": "FCX",
+  "request_url": "https://query1.finance.yahoo.com/v8/finance/chart/FCX?period1=1469145600&period2=1784764800&interval=1d&events=div%2Csplits",
+  "retrieved_utc": "2026-10-21T13:34:57.658704+00:00",
+  "http_status": 200,
+  "content_type": "application/json;charset=utf-8",
+  "source_bytes": 278489,
+  "sha256": "f7b7dc5fb9c659ddce95de86109c351bf8a68222b2b6609abc685c4ced909e22",
+  "attempts": 1,
+  "earlier_attempt_errors": [],
+  "cache_reused": false,
+  "source_path": "newdata/source_json/FCX.json"
+}

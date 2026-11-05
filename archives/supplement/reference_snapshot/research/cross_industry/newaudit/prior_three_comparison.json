@@ -1,0 +1,137 @@
+[
+  {
+    "symbol": "AAPL",
+    "prior_path": "data/raw/AAPL_raw_2016_2026.csv",
+    "prior_sha256": "45c4d8fc8029c726e5f10a588f48e943939e5d51c640b8b50cc6cf00dd0b948d",
+    "shared_dates": 2513,
+    "new_to_prior_close_ratio_min": 0.9999999434117379,
+    "new_to_prior_close_ratio_median": 1.0,
+    "new_to_prior_close_ratio_max": 1.0007316117514304,
+    "absolute_price_difference_max": 0.07000244140624545,
+    "absolute_relative_difference_median": 2.1360168522832623e-08,
+    "absolute_relative_difference_99pct": 5.3428320567761046e-08,
+    "checkpoints": [
+      {
+        "date": "2016-07-22",
+        "new_close": 24.665000915527344,
+        "prior_close": 24.665,
+        "ratio": 1.0000000371184814
+      },
+      {
+        "date": "2019-01-22",
+        "new_close": 38.32500076293945,
+        "prior_close": 38.325,
+        "ratio": 1.000000019907096
+      },
+      {
+        "date": "2021-07-20",
+        "new_close": 146.14999389648438,
+        "prior_close": 146.15,
+        "ratio": 0.9999999582380046
+      },
+      {
+        "date": "2024-01-18",
+        "new_close": 188.6300048828125,
+        "prior_close": 188.63,
+        "ratio": 1.0000000258856625
+      },
+      {
+        "date": "2026-07-22",
+        "new_close": 325.8900146484375,
+        "prior_close": 325.89,
+        "ratio": 1.0000000449490243
+      }
+    ],
+    "interpretation": "Descriptive provider/snapshot comparison only. Differences do not by themselves establish either provider's accuracy or adjustment convention."
+  },
+  {
+    "symbol": "NVDA",
+    "prior_path": "data/raw/NVDA_raw_2016_2026.csv",
+    "prior_sha256": "d7b0ecf5bc6137f2b64a3d01aa3dcdfd9b6fe86c8c6a9214fdc6cbabb99bdb01",
+    "shared_dates": 2513,
+    "new_to_prior_close_ratio_min": 0.9999634195985869,
+    "new_to_prior_close_ratio_median": 0.999999991259152,
+    "new_to_prior_close_ratio_max": 1.000231938939318,
+    "absolute_price_difference_max": 0.004996337890617042,
+    "absolute_relative_difference_median": 2.7189914320047137e-08,
+    "absolute_relative_difference_99pct": 3.047897761682796e-05,
+    "checkpoints": [
+      {
+        "date": "2016-07-22",
+        "new_close": 1.3667500019073486,
+        "prior_close": 1.3668,
+        "ratio": 0.9999634195985869
+      },
+      {
+        "date": "2019-01-22",
+        "new_close": 3.719249963760376,
+        "prior_close": 3.7193,
+        "ratio": 0.999986546866447
+      },
+      {
+        "date": "2021-07-20",
+        "new_close": 18.61199951171875,
+        "prior_close": 18.612,
+        "ratio": 0.9999999737652456
+      },
+      {
+        "date": "2024-01-18",
+        "new_close": 57.106998443603516,
+        "prior_close": 57.107,
+        "ratio": 0.9999999727459596
+      },
+      {
+        "date": "2026-07-22",
+        "new_close": 212.05999755859375,
+        "prior_close": 212.06,
+        "ratio": 0.9999999884871911
+      }
+    ],
+    "interpretation": "Descriptive provider/snapshot comparison only. Differences do not by themselves establish either provider's accuracy or adjustment convention."
+  },
+  {
+    "symbol": "TSLA",
+    "prior_path": "data/raw/TSLA_raw_2016_2026.csv",
+    "prior_sha256": "94ff115f6b0f7aa98546d3876e3524a6d9cd1089f775c557c7ac6948b343e647",
+    "shared_dates": 2513,
+    "new_to_prior_close_ratio_min": 0.9999972941757432,
+    "new_to_prior_close_ratio_median": 1.0000000053723401,
+    "new_to_prior_close_ratio_max": 1.0000224722655635,
+    "absolute_price_difference_max": 0.004998168945320458,
+    "absolute_relative_difference_median": 3.346225674327741e-08,
+    "absolute_relative_difference_99pct": 2.5751130225515346e-06,
+    "checkpoints": [
+      {
+        "date": "2016-07-22",
+        "new_close": 14.817999839782715,
+        "prior_close": 14.818,
+        "ratio": 0.999999989187658
+      },
+      {
+        "date": "2019-01-22",
+        "new_close": 19.92799949645996,
+        "prior_close": 19.928,
+        "ratio": 0.9999999747320333
+      },
+      {
+        "date": "2021-07-20",
+        "new_close": 220.1666717529297,
+        "prior_close": 220.1666,
+        "ratio": 1.0000003259028831
+      },
+      {
+        "date": "2024-01-18",
+        "new_close": 211.8800048828125,
+        "prior_close": 211.88,
+        "ratio": 1.0000000230451789
+      },
+      {
+        "date": "2026-07-22",
+        "new_close": 374.010009765625,
+        "prior_close": 374.01,
+        "ratio": 1.0000000261105986
+      }
+    ],
+    "interpretation": "Descriptive provider/snapshot comparison only. Differences do not by themselves establish either provider's accuracy or adjustment convention."
+  }
+]

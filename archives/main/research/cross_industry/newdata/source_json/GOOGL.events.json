@@ -1,0 +1,84 @@
+[
+  {
+    "kind": "dividends",
+    "market_date": "2024-06-10",
+    "provider_record": {
+      "amount": 0.2,
+      "date": 1718026200
+    }
+  },
+  {
+    "kind": "dividends",
+    "market_date": "2024-09-09",
+    "provider_record": {
+      "amount": 0.2,
+      "date": 1725888600
+    }
+  },
+  {
+    "kind": "dividends",
+    "market_date": "2024-12-09",
+    "provider_record": {
+      "amount": 0.2,
+      "date": 1733754600
+    }
+  },
+  {
+    "kind": "dividends",
+    "market_date": "2025-03-10",
+    "provider_record": {
+      "amount": 0.2,
+      "date": 1741613400
+    }
+  },
+  {
+    "kind": "dividends",
+    "market_date": "2025-06-09",
+    "provider_record": {
+      "amount": 0.21,
+      "date": 1749475800
+    }
+  },
+  {
+    "kind": "dividends",
+    "market_date": "2025-09-08",
+    "provider_record": {
+      "amount": 0.21,
+      "date": 1757338200
+    }
+  },
+  {
+    "kind": "dividends",
+    "market_date": "2025-12-08",
+    "provider_record": {
+      "amount": 0.21,
+      "date": 1765204200
+    }
+  },
+  {
+    "kind": "dividends",
+    "market_date": "2026-03-09",
+    "provider_record": {
+      "amount": 0.21,
+      "date": 1773063000
+    }
+  },
+  {
+    "kind": "dividends",
+    "market_date": "2026-06-08",
+    "provider_record": {
+      "amount": 0.22,
+      "date": 1780925400
+    }
+  },
+  {
+    "kind": "splits",
+    "market_date": "2022-07-18",
+    "provider_record": {
+      "date": 1658151000,
+      "numerator": 20.0,
+      "denominator": 1.0,
+      "splitRatio": "20:1"
+    }
+  }
+]

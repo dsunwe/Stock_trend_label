@@ -1,0 +1,13 @@
+{
+  "symbol": "CAT",
+  "request_url": "https://query1.finance.yahoo.com/v8/finance/chart/CAT?period1=1469145600&period2=1784764800&interval=1d&events=div%2Csplits",
+  "retrieved_utc": "2026-10-21T13:34:39.946446+00:00",
+  "http_status": 200,
+  "content_type": "application/json;charset=utf-8",
+  "source_bytes": 270662,
+  "sha256": "d0d9c17ac0f8c5f738ab649aa4af9d0759f0c6f23ad04b47234d5fb95193c31f",
+  "attempts": 1,
+  "earlier_attempt_errors": [],
+  "cache_reused": false,
+  "source_path": "newdata/source_json/CAT.json"
+}

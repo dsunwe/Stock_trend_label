@@ -1,0 +1,288 @@
+{
+  "study": "Twenty-five-stock retrospective evaluation of incremental technical-feature value under two trend-label definitions",
+  "status": "Design fixed before new model performance; 25-stock data audit completed; training engine implementation and model fitting have not started.",
+  "sample_manifest": "sample_manifest.json",
+  "data": {
+    "raw_start": "2016-07-22",
+    "raw_end_inclusive": "2026-07-22",
+    "primary_price": "Yahoo SourceClose: split-adjusted closing prices, without dividend total-return adjustment. All nine recorded split dates and ratios cross-checked against issuer records; price continuity independently checked. No second split adjustment.",
+    "volume": "Use the frozen Yahoo provider-delivered Volume unchanged for all 25 assets. Split-window diagnostics are documented; they do not fully certify original share-count units. No split or dividend factor is applied again. Rebuild Volume_Ratio from this series; never mix old Nasdaq volumes with new prices.",
+    "retain": [
+      "Date",
+      "Open",
+      "High",
+      "Low",
+      "Close",
+      "AdjClose",
+      "Volume",
+      "split_events",
+      "dividend_events",
+      "download_metadata",
+      "source_hashes"
+    ],
+    "adjusted_close_scope": "Retain for audit; not a second primary outcome and not an automatically scheduled experimental matrix. Any later adjusted-price sensitivity must be labeled separately and its plan recorded before those scores are examined.",
+    "calendar": "All 25 snapshots exactly match the 2513 sessions of exchange_calendars 4.13.2 XNYS from 2016-07-22 through 2026-07-22. No imputation, interpolation, outlier deletion or sample replacement was required.",
+    "common_dates": "All 25 assets, labels, input sets and methods use the same evaluation-origin dates. Compute feature windows and forward labels on the full audited trading calendar before selecting eligible origins.",
+    "old_three": "Rebuild AAPL, NVDA and TSLA from the same provider snapshot and date window as the new stocks; do not mix their previous model scores or price convention into the new results.",
+    "provider": "Yahoo Finance chart historical daily data; use one recorded snapshot and identical conventions for all 25 assets",
+    "normalized_columns": {
+      "Date": "Date",
+      "Open": "SourceOpen",
+      "High": "SourceHigh",
+      "Low": "SourceLow",
+      "Close": "SourceClose",
+      "Volume": "Volume",
+      "AdjClose": "AdjClose"
+    },
+    "audit_references": [
+      "newaudit/data_audit.json",
+      "newaudit/independent_validation.json",
+      "corporate_action_sources.json"
+    ],
+    "data_quality_scope": "Data conversion, calendar, internal consistency, and recorded split-event verification passed. This does not certify each vendor price/volume against exchange tape or exhaustively verify all corporate actions."
+  },
+  "labels": {
+    "mean_past": "L1[t] = 1[mean(C[t+1],...,C[t+5]) > mean(C[t-4],...,C[t])]",
+    "mean_current": "L2[t] = 1[mean(C[t+1],...,C[t+5]) > C[t]]",
+    "tie": "An exact equality is class 0 for both labels",
+    "information_cutoff": "After close on origin date t",
+    "actual_label_end": "Trading session t+5 for both labels",
+    "administrative_boundary": "Retain the prior conservative t+6 endpoint for eligibility and train/test-boundary checks, although actual label availability is t+5; this preserves the previous calendar design."
+  },
+  "features": {
+    "Daily_Return": "C[t]/C[t-1]-1",
+    "Momentum_5": "C[t]/C[t-5]-1",
+    "EMA8_13_State": "1[EMA8(C)[t] > EMA13(C)[t]]; pandas ewm(span=8 or 13, adjust=False), initialized at raw_start",
+    "Volatility_20": "Sample standard deviation (ddof=1) of the most recent 20 daily simple returns, including t",
+    "Drawdown": "C[t]/max(C[raw_start:t])-1; expanding maximum has the same initialization date for every asset",
+    "Volume_Ratio": "Volume[t]/mean(Volume[t-9:t])",
+    "selection": "Exactly these six origin-day variables; no lag tensor, feature search, additional indicators or cross-asset pooling."
+  },
+  "inputs": {
+    "L1_S": "C[t]/mean(C[t-4:t])-1",
+    "L2_S": "Exactly zero as an algebraic known-price component under the stated zero-drift independent-increment reference model; not an assertion that real returns have zero conditional mean",
+    "main_M0": "S only",
+    "main_M1": "S plus the six technical features",
+    "L2_M0": "Exact class-balanced intercept-only comparator: p_up=0.5, class=1 under the fixed threshold. Shared by LR and XGBoost, with no redundant hyperparameter search. BA=0.5 when both test classes are present.",
+    "sensitivity_scope": "L1 only, both algorithms, all 25 assets; secondary evidence reported separately. L2 has only the main comparison.",
+    "sensitivity_LR_L1_M0": "Train-fitted cubic spline of S with four training-quantile knots, include_bias=false, constant extrapolation, plus log(max(Volatility_20,1e-12))",
+    "sensitivity_LR_L1_M1": "Exactly the same spline and log-volatility representation plus the other five technical features; raw Volatility_20 is not duplicated",
+    "sensitivity_XGB_L1_M0": "S plus log(max(Volatility_20,1e-12))",
+    "sensitivity_XGB_L1_M1": "S plus the same log-volatility control plus the other five technical features",
+    "sensitivity_meaning": "Incremental value of five remaining technical variables beyond a volatility-augmented control. Volatility is an additional empirical control, not the label's known additive price component. More flexible controls are not assumed to perform better."
+  },
+  "calendar_design": {
+    "warmup_origin_start": "2016-10-03",
+    "development_origins": [
+      "2016-10-03",
+      "2024-11-15"
+    ],
+    "development_expected_rows": 2045,
+    "retrospective_audit_origins": [
+      "2024-11-26",
+      "2026-07-14"
+    ],
+    "retrospective_audit_expected_rows": 406,
+    "outer_folds": [
+      {
+        "fold": 1,
+        "train_start": "2016-10-03",
+        "train_end": "2019-11-19",
+        "train_rows": 789,
+        "test_start": "2019-11-29",
+        "test_end": "2020-11-24",
+        "test_rows": 250
+      },
+      {
+        "fold": 2,
+        "train_start": "2016-10-03",
+        "train_end": "2020-11-16",
+        "train_rows": 1039,
+        "test_start": "2020-11-25",
+        "test_end": "2021-11-22",
+        "test_rows": 250
+      },
+      {
+        "fold": 3,
+        "train_start": "2016-10-03",
+        "train_end": "2021-11-12",
+        "train_rows": 1289,
+        "test_start": "2021-11-23",
+        "test_end": "2022-11-18",
+        "test_rows": 250
+      },
+      {
+        "fold": 4,
+        "train_start": "2016-10-03",
+        "train_end": "2022-11-10",
+        "train_rows": 1539,
+        "test_start": "2022-11-21",
+        "test_end": "2023-11-17",
+        "test_rows": 250
+      },
+      {
+        "fold": 5,
+        "train_start": "2016-10-03",
+        "train_end": "2023-11-09",
+        "train_rows": 1789,
+        "test_start": "2023-11-20",
+        "test_end": "2024-11-15",
+        "test_rows": 250
+      }
+    ],
+    "purge": "Six origin rows between training and validation/test; assert max(training t+6 date) < min(validation/test origin date) for every inner and outer split",
+    "inner_splits": {
+      "type": "Expanding-window TimeSeriesSplit on each outer training subset",
+      "n_splits": 3,
+      "test_size": 125,
+      "gap": 6
+    },
+    "audit_refit": "Run the same inner procedure on the full 2045-row development set, refit on that set, then predict all 406 audit dates once without audit early stopping or retuning",
+    "calendar_mismatch": "Expected counts are acceptance checks, not permission to fabricate or drop dates. Resolve and document discrepancies before freezing the final protocol."
+  },
+  "training": {
+    "per_task": "Independent model fitting for each asset, label, representation, input set and outer fold",
+    "candidate_order": "Listed order, selected by maximum mean inner-fold Balanced Accuracy; ties within 1e-12 choose the first candidate",
+    "fairness": "M0 and M1 receive the same four-candidate grid, inner folds, metric and computational settings within an algorithm. Select their parameters independently using training-only data. The exact L2 constant comparator is an explicit exception because it has no tunable features.",
+    "threshold": 0.5,
+    "seed": 42,
+    "median_imputation": "Fit within the current training fold only. Raw-price/calendar missingness must already have been resolved by audit; no imputation of targets. Reject an all-missing input column.",
+    "LR_scaling": "StandardScaler fitted only on the training subset, after any training-fitted spline transform",
+    "XGB_scaling": "No scaling; train-only imputation if necessary",
+    "class_weighting": "At every fit recompute balanced sample weights n/(2*n_class) from that fit's training labels; LR may use equivalent class_weight=balanced; XGB uses these sample weights and scale_pos_weight=1",
+    "LR": {
+      "candidates": [
+        {
+          "C": 0.005
+        },
+        {
+          "C": 0.05
+        },
+        {
+          "C": 0.5
+        },
+        {
+          "C": 5.0
+        }
+      ],
+      "fixed": {
+        "penalty": "l2",
+        "solver": "liblinear",
+        "max_iter": 5000,
+        "random_state": 42
+      }
+    },
+    "XGBoost": {
+      "candidates": [
+        {
+          "max_depth": 1,
+          "reg_lambda": 10.0
+        },
+        {
+          "max_depth": 2,
+          "reg_lambda": 10.0
+        },
+        {
+          "max_depth": 2,
+          "reg_lambda": 1.0
+        },
+        {
+          "max_depth": 3,
+          "reg_lambda": 10.0
+        }
+      ],
+      "fixed": {
+        "n_estimators": 200,
+        "learning_rate": 0.03,
+        "min_child_weight": 10,
+        "subsample": 1.0,
+        "colsample_bytree": 1.0,
+        "reg_alpha": 0.0,
+        "gamma": 0.0,
+        "objective": "binary:logistic",
+        "eval_metric": "logloss",
+        "tree_method": "hist",
+        "max_bin": 256,
+        "n_jobs": 1,
+        "random_state": 42,
+        "scale_pos_weight": 1.0
+      },
+      "early_stopping": "Disabled; candidate tree counts are fixed and neither validation nor test supplies stopping information",
+      "sampling_rationale": "Use all columns and rows: subsampling would otherwise remove the single control variable in a dimension-dependent way, and stochastic replicate training is outside the bounded scope."
+    },
+    "fit_checks": "Both classes must be present in each training and evaluation fold; verify LR convergence, fitted preprocessing boundaries and replay of saved estimators before accepting results."
+  },
+  "statistics": {
+    "primary_metric": "Balanced Accuracy",
+    "secondary_point_metrics": [
+      "Accuracy",
+      "Macro F1",
+      "ROC-AUC"
+    ],
+    "increment": "Delta[a,label,model,period] = BA(M1) - BA(M0) on paired dates",
+    "label_contrast": "Delta[L1] - Delta[L2]; this is a comparison of task-specific incremental scores, not a causal decomposition and not evidence that labels have identical difficulty",
+    "reporting_sets": [
+      "All 25 stocks",
+      "Original 3 stocks",
+      "Additional 22 stocks"
+    ],
+    "aggregate": "Compute BA per asset within each period first, then arithmetic mean of per-asset increments. Never flatten stock-day rows into a single IID sample. Development OOF predictions concatenate the five disjoint test folds within each asset.",
+    "generalization_tests": "Additional 22 stocks: four model-by-label mean increments plus two model-specific label contrasts, separately for development OOF and retrospective audit; one Holm family of 12 tests across these main aggregate claims",
+    "all25_and_original3": "Always report the same point estimates and pointwise confidence intervals as descriptive companion summaries; do not select a different headline sample after seeing results",
+    "individual_stocks": "Report paired increments and pointwise intervals as descriptive heterogeneity; do not headline counts of p<0.05 or infer market prevalence",
+    "sensitivity_tests": "Volatility-augmented L1 controls: additional-22 mean increments for two models and two periods; separate Holm family of 4 explicitly secondary tests. All25/original3 remain descriptive companions.",
+    "bootstrap": "Paired circular moving-block resampling of evaluation dates within each development outer test fold; audit is one contiguous segment. Use identical sampled date indices across assets, labels, models and input sets. Recompute asset-specific BA and aggregate increments within every draw.",
+    "primary_block_length": 20,
+    "primary_replicates": 2000,
+    "sensitivity_block_lengths": [
+      10,
+      40
+    ],
+    "sensitivity_replicates": 1000,
+    "interval": "Pointwise 95% percentile interval; these intervals are not simultaneous or multiplicity-adjusted",
+    "null_test": "Approximate centered two-sided bootstrap test: p = (1 + sum_{b=1}^B 1[abs(Delta_star[b] - Delta_hat) >= abs(Delta_hat)]) / (B + 1). Delta_hat is the observed aggregate contrast; Delta_star is the same paired aggregate contrast recomputed on the valid joint date resample. This is the formula in research/label_study/statistics.py::inference, called by the incremental pilot; it is an approximate resampling test, not an exact randomization test.",
+    "invalid_draws": "For a given period and block length, reject the entire joint draw if any of the 25 assets under either label lacks either outcome class in the resampled period. Use the same retained draws for every model, representation and sample summary. Never convert undefined BA to 0.5.",
+    "uncertainty_scope": "Conditional on the fixed selected stocks, trained models and chosen protocol; no refit within bootstrap, no population-of-stocks sampling inference, no independence assumption across stocks",
+    "non_significance": "Failure to reject is not equivalence or proof of no predictive information. Report effect sizes and compatible positive gains in intervals.",
+    "bootstrap_seed_base": 20261021,
+    "bootstrap_seed_rule": "First eight SHA256 digest bytes, little-endian unsigned integer, of UTF-8 compact JSON [\"cross-industry-bootstrap-v1\",20261021,period,block_length]; use numpy.random.default_rng(seed). Do not include asset, label, model, representation or reporting set in the seed because their draws must be paired.",
+    "bootstrap_attempt_cap": "At most 10*B attempted joint draws per period and block length, including rejected draws. Retain the first B valid joint draws; require exactly B valid draws. If the cap is reached before B valid draws, fail this inferential run and report the failure rather than output statistics using fewer draws.",
+    "bootstrap_draw_order": "Generate candidate joint draws in increasing replicate order, and within each candidate generate circular block starts in increasing outer-fold order; audit has one segment. Record requested B, attempted draws, rejected draws, retained B and actual seed."
+  },
+  "execution_gates": [
+    "Data and sample acceptance recorded in data_readiness.json; use only hashes frozen in freeze_manifest.json.",
+    "Independently verify prepared labels, feature formulas and every inner/outer temporal boundary before fitting.",
+    "Record training-engine code and environment hashes at launch; refuse mismatched input hashes.",
+    "Validate the implementation on the original three under the fixed protocol without choosing settings or sample membership from observed new performance.",
+    "If a concrete implementation bug requires an amendment, version the reason and rerun every affected task consistently.",
+    "Execute all 25 stocks and all predefined comparisons; preserve all prior experiments and report all fixed sample summaries."
+  ],
+  "limits": [
+    "Known-component decomposition is prior work, not the paper's new theorem",
+    "Six specific technical features and two bounded model families do not represent all technical analysis or all learning algorithms",
+    "Current surviving large stocks form a purposive sample, with survivorship and selection limitations",
+    "Shared historical periods have already been examined in the original stocks; this is a retrospective extension, not a prospective untouched time holdout",
+    "Class-weighted model scores are not assumed calibrated probabilities",
+    "No trading-profit inference, sector-level generality claim or acceptance guarantee follows from these experiments"
+  ],
+  "planned_fit_budget": {
+    "outer_tasks_per_asset": 6,
+    "candidates_per_algorithm": 4,
+    "inner_folds": 3,
+    "fits_per_tuned_task": 13,
+    "main_tuned_tasks": 900,
+    "L1_sensitivity_tuned_tasks": 600,
+    "total_tuned_tasks": 1500,
+    "total_fits": 19500,
+    "LR_fits": 9750,
+    "XGBoost_fits": 9750,
+    "exact_L2_constant_comparators": 150,
+    "formula": "25 assets * 6 outer tasks * 2 algorithms * (3 main tuned input-label tasks + 2 L1 sensitivity input tasks) * (4 candidates * 3 inner folds + 1 final fit). Constant L2 M0 is cached per asset/outer task and reported for both algorithms."
+  },
+  "design_fixed_utc": "2026-10-21T13:39:25.962968+00:00",
+  "contextual_baselines": {
+    "L1_known_component_rule": "Predict 1 iff S > 0; equal-to-zero predicts 0. No fitted parameters. Report BA for context, outside primary M1-minus-M0 significance claims.",
+    "training_majority": "Predict the majority label of each outer training set; ties choose 1. Descriptive context only.",
+    "L2_constant": "The already-defined main constant M0 is its context comparator; do not relabel the L1 rule as an L2 mechanical benchmark."
+  }
+}

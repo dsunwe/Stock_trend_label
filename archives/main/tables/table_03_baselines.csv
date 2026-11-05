@@ -1,0 +1,5 @@
+Label,Baseline,SavedModel,ReportingSet,StockCount,Source,DevelopmentBA_pct,DevelopmentBA_raw,AuditBA_pct,AuditBA_raw
+L1,Close > SMA5 rule (contextual),KnownComponentRule,all25,25,context_scores.csv,69.996,0.6999643144741537,69.431,0.6943129366052294
+L1,Fitted S-only LR M0,LR,all25,25,aggregate_scores.csv,70.042,0.7004187080172818,69.515,0.695153468037651
+L1,Fitted S-only XGBoost M0,XGBoost,all25,25,aggregate_scores.csv,69.601,0.6960110483668918,69.471,0.6947071232189088
+L2,Constant p_up=0.5 M0 (both algorithms),LR;XGBoost,all25,25,aggregate_scores.csv,50.000,0.5,50.000,0.5

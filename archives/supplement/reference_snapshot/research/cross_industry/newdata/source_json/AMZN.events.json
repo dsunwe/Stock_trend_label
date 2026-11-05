@@ -1,0 +1,12 @@
+[
+  {
+    "kind": "splits",
+    "market_date": "2022-06-06",
+    "provider_record": {
+      "date": 1654522200,
+      "numerator": 20.0,
+      "denominator": 1.0,
+      "splitRatio": "20:1"
+    }
+  }
+]

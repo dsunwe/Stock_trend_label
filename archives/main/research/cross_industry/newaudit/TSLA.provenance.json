@@ -1,0 +1,33 @@
+{
+  "symbol": "TSLA",
+  "request_url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?period1=1469145600&period2=1784764800&interval=1d&events=div%2Csplits",
+  "retrieved_utc": "2026-10-21T13:34:12.061400+00:00",
+  "http_status": 200,
+  "content_type": "application/json;charset=utf-8",
+  "source_bytes": 277710,
+  "sha256": "fd01d0878e90d4de07c1d4f385a3821f1dc8cdf47934be61f6e40c59c416a5a8",
+  "attempts": 1,
+  "earlier_attempt_errors": [],
+  "cache_reused": true,
+  "source_path": "newdata/source_json/TSLA.json",
+  "normalized_path": "newdata/normalized/TSLA.csv",
+  "normalized_sha256": "378d8485fc35000bdf485a0457200637eb1621dda433cd9dfef38b4f12f040d8",
+  "events_path": "newdata/source_json/TSLA.events.json",
+  "event_count": 2,
+  "source_meta": {
+    "currency": "USD",
+    "symbol": "TSLA",
+    "exchangeName": "NMS",
+    "fullExchangeName": "NasdaqGS",
+    "instrumentType": "EQUITY",
+    "firstTradeDate": 1277818200,
+    "exchangeTimezoneName": "America/New_York",
+    "priceHint": 2,
+    "longName": "Tesla, Inc.",
+    "shortName": "Tesla, Inc."
+  },
+  "normalization": "Provider arrays copied without imputation, filtering, winsorization or row deletion; New York session dates from timestamps; adjusted OHLC = source OHLC * AdjClose/SourceClose.",
+  "source_price_interpretation": "Source OHLC and Volume are retained as delivered. Yahoo describes historical Close as split-adjusted and AdjClose as split/dividend-adjusted. Do not apply stock splits a second time.",
+  "derived_ohlc_limit": "Adjusted OHLC is an algebraic rescaling using the daily close adjustment factor, not observed executable historical quotes.",
+  "rights_note": "Source prices are retained for the user's private academic analysis; no public redistribution or licensing permission is inferred from API access."
+}

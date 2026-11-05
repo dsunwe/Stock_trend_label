@@ -1,0 +1,13 @@
+{
+  "symbol": "XOM",
+  "request_url": "https://query1.finance.yahoo.com/v8/finance/chart/XOM?period1=1469145600&period2=1784764800&interval=1d&events=div%2Csplits",
+  "retrieved_utc": "2026-10-21T13:34:49.290935+00:00",
+  "http_status": 200,
+  "content_type": "application/json;charset=utf-8",
+  "source_bytes": 275917,
+  "sha256": "0e1c1bc014c319c953770dea2e5df392333a0a6afc13ecdca7653174dc831d1f",
+  "attempts": 1,
+  "earlier_attempt_errors": [],
+  "cache_reused": false,
+  "source_path": "newdata/source_json/XOM.json"
+}

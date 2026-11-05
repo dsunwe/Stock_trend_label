@@ -1,0 +1,569 @@
+{
+  "protocol_id": "capstone2_l2_s_supplement_v1",
+  "title": "Retrospective supplemental comparison of S versus S plus six features under L2, with matched-input cross-label contrasts",
+  "status": {
+    "stage": "implementation_reviewed_and_frozen_not_executed",
+    "draft_created_utc": "2026-10-21T18:48:53.775848+00:00",
+    "frozen_utc": "2026-10-21T19:03:53.862866+00:00",
+    "protocol_frozen": true,
+    "new_model_fits_performed": 0,
+    "this_round_scope": "Implement and review the supplemental training and statistics code, verify inputs and runtime without fitting, and freeze the analysis and implementation before any new supplemental model fit."
+  },
+  "research_status": {
+    "classification": "Retrospective, post-hoc supplemental analysis planned after seeing the original results but before any new supplemental model fit.",
+    "not_preregistration": true,
+    "known_information": "The original 25-stock results, both historical periods, original main/secondary tests, and post-hoc per-fold descriptions have already been inspected.",
+    "freeze_meaning": "A later timestamped freeze constrains the new matrix and its reporting only. It does not turn the existing study or historical audit into an untouched confirmatory evaluation.",
+    "new_fit_start_requires": "Finalize and hash this specification, implementation and runtime; record all changes before the first new supplemental model is fitted."
+  },
+  "question": {
+    "primary_supplemental_question": "Do the six fixed origin-day features add BA beyond a fitted S-only comparator under L2?",
+    "cross_label_question": "How does this L2 increment compare with the original L1 S-to-S+F increment on the same stocks and dates?",
+    "motivation": "Reduce the original cross-label asymmetry in input/reference information; do not infer a causal effect of changing a label."
+  },
+  "reference_package": {
+    "path": "reference_snapshot",
+    "read_only": true,
+    "source_fingerprints_sha256": {
+      "research/cross_industry/protocol.json": "bb3e2abe3301ca457d23404ddebacefe8c46794968ab4111865726d69702d9ac",
+      "research/cross_industry/sample_manifest.json": "75059e687bc2949bd87fc0e5ec39197a8da689007697401ac5ccc4872d3c1b8e",
+      "research/cross_industry/freeze_manifest.json": "27a625b45bb04349afedfe04b1632331981d176a0d6a0e20437979c01a9f79bf",
+      "research/cross_industry/prepare_inputs.py": "dbe5ed0159ac0da36534cabbf46e67df18edb1f64c19f37975426fe12a2bb5b3",
+      "research/cross_industry/run_experiment.py": "4b78d91b3ce3e57969f7b337e411e4886a0f01dc449b45d73e4f517fa4b97067",
+      "research/cross_industry/summarize_experiment.py": "c824d396676793a67e8957db60fe746cf41633e4c61e4de050b5b0fa5ced22b8",
+      "research/cross_industry/requirements.txt": "498d1a6f1145645e257cbaa586386f5795af511a5d58e7005bb1c7b008811845",
+      "saved_run/all_predictions.csv": "74796016e7b5858d96ef490c897fdd82f9d6314a3db06d121a136835e3dacbb8",
+      "saved_run/run_summary.json": "c7eb29bc5218aff8408792829b5408d2c08480694a1521265fdeb251e05bf8fa",
+      "saved_statistics/metadata.json": "80ab2ec4671cba301119c931afbd3f9ec764c225bf81d1935b9991c771add59f",
+      "saved_statistics/aggregate_effects.csv": "6e6d3d17d50dffcdfd927fb610d0fa1b9e6e1f3883408858cc8ead0cc1c6c9c7",
+      "saved_statistics/draw_indices_development_block20.npz": "e9f492c8d52ebdf659b5e2b70d0a4ea0f9de05a60663e7d8d921fd696f19cca3",
+      "saved_statistics/bootstrap_effects_development_block20.npz": "6178eb730be6f61daacf8b7d4986837ad4f77600be02a8bd07bf80be1deb1972",
+      "saved_statistics/draw_indices_development_block10.npz": "ca0bbb5ed2bd18f77bae524789f84b65b1991e16d584fb4774a83a22fcb8b9f7",
+      "saved_statistics/bootstrap_effects_development_block10.npz": "a2365d5bec81c590c902aa7f5defeb508f8ac84c056bc1f5a6c6b68985b7d694",
+      "saved_statistics/draw_indices_development_block40.npz": "337646eb1fb803322c6ed0351050e5ccb64b95ba8b4562e15cecfbdede4c407b",
+      "saved_statistics/bootstrap_effects_development_block40.npz": "0ee8d9b0f7227460f2ae11e05942639e0867c143e96213201b65a1bb39aaf038",
+      "saved_statistics/draw_indices_audit_block20.npz": "0947a7a4e34db34f04625899ca3ee84a513e94affa06f2926aeb52c0cff4e8b0",
+      "saved_statistics/bootstrap_effects_audit_block20.npz": "4a50ba6a7f4f3a2beee4fe56bf5450f55b6c717f9ee843f4ac1f67c61941c96c",
+      "saved_statistics/draw_indices_audit_block10.npz": "bbd5845af43ca6ca7a9d3a89d39e2da9848b1dc1045ffe5e58ca6f26e348b5dd",
+      "saved_statistics/bootstrap_effects_audit_block10.npz": "a4b186a93e700b3e1c3581159ea4e7281c5f3c8276725749cf643e6f2214f15f",
+      "saved_statistics/draw_indices_audit_block40.npz": "af5abc93a56044bd3df9609befbf41574129bd6ebe4c6db107b010123f52529a",
+      "saved_statistics/bootstrap_effects_audit_block40.npz": "b420b87193d4625741190cd0619003e357fac7915fc56de695592c8f67c11309",
+      "saved_run/run_manifest.json": "aa97c3a4324723788a7456f6a01b5f2230fc98d9f70f296edf3f82ec01c1cfeb"
+    },
+    "model_inputs": "Use the 25 existing newdata/model_inputs CSV files; each must match the original freeze manifest. Do not redownload prices or recompute eligibility."
+  },
+  "sample": {
+    "all_assets": [
+      "AAPL",
+      "NVDA",
+      "TSLA",
+      "MSFT",
+      "CSCO",
+      "GOOGL",
+      "VZ",
+      "AMZN",
+      "HD",
+      "PG",
+      "KO",
+      "UNH",
+      "AMGN",
+      "JPM",
+      "GS",
+      "CAT",
+      "UNP",
+      "XOM",
+      "CVX",
+      "SHW",
+      "FCX",
+      "NEE",
+      "SO",
+      "AMT",
+      "SPG"
+    ],
+    "original_assets": [
+      "AAPL",
+      "NVDA",
+      "TSLA"
+    ],
+    "additional_assets": [
+      "MSFT",
+      "CSCO",
+      "GOOGL",
+      "VZ",
+      "AMZN",
+      "HD",
+      "PG",
+      "KO",
+      "UNH",
+      "AMGN",
+      "JPM",
+      "GS",
+      "CAT",
+      "UNP",
+      "XOM",
+      "CVX",
+      "SHW",
+      "FCX",
+      "NEE",
+      "SO",
+      "AMT",
+      "SPG"
+    ],
+    "n_assets": 25,
+    "primary_inference_group": "additional22",
+    "descriptive_groups": [
+      "original3",
+      "all25"
+    ],
+    "selection_method": "Purposive sector-coverage sample of surviving US-listed stocks; not random, historically ranked, or representative of the full market.",
+    "no_outcome_based_exclusion": true,
+    "sector_weighting": "Equal-asset aggregation. The additional22 happen to contain two names per sector; do not treat the sample as random sector or market sampling."
+  },
+  "data_and_labels": {
+    "data": {
+      "raw_start": "2016-07-22",
+      "raw_end_inclusive": "2026-07-22",
+      "primary_price": "Yahoo SourceClose: split-adjusted closing prices, without dividend total-return adjustment. All nine recorded split dates and ratios cross-checked against issuer records; price continuity independently checked. No second split adjustment.",
+      "volume": "Use the frozen Yahoo provider-delivered Volume unchanged for all 25 assets. Split-window diagnostics are documented; they do not fully certify original share-count units. No split or dividend factor is applied again. Rebuild Volume_Ratio from this series; never mix old Nasdaq volumes with new prices.",
+      "retain": [
+        "Date",
+        "Open",
+        "High",
+        "Low",
+        "Close",
+        "AdjClose",
+        "Volume",
+        "split_events",
+        "dividend_events",
+        "download_metadata",
+        "source_hashes"
+      ],
+      "adjusted_close_scope": "Retain for audit; not a second primary outcome and not an automatically scheduled experimental matrix. Any later adjusted-price sensitivity must be labeled separately and its plan recorded before those scores are examined.",
+      "calendar": "All 25 snapshots exactly match the 2513 sessions of exchange_calendars 4.13.2 XNYS from 2016-07-22 through 2026-07-22. No imputation, interpolation, outlier deletion or sample replacement was required.",
+      "common_dates": "All 25 assets, labels, input sets and methods use the same evaluation-origin dates. Compute feature windows and forward labels on the full audited trading calendar before selecting eligible origins.",
+      "old_three": "Rebuild AAPL, NVDA and TSLA from the same provider snapshot and date window as the new stocks; do not mix their previous model scores or price convention into the new results.",
+      "provider": "Yahoo Finance chart historical daily data; use one recorded snapshot and identical conventions for all 25 assets",
+      "normalized_columns": {
+        "Date": "Date",
+        "Open": "SourceOpen",
+        "High": "SourceHigh",
+        "Low": "SourceLow",
+        "Close": "SourceClose",
+        "Volume": "Volume",
+        "AdjClose": "AdjClose"
+      },
+      "audit_references": [
+        "newaudit/data_audit.json",
+        "newaudit/independent_validation.json",
+        "corporate_action_sources.json"
+      ],
+      "data_quality_scope": "Data conversion, calendar, internal consistency, and recorded split-event verification passed. This does not certify each vendor price/volume against exchange tape or exhaustively verify all corporate actions."
+    },
+    "labels": {
+      "mean_past": "L1[t] = 1[mean(C[t+1],...,C[t+5]) > mean(C[t-4],...,C[t])]",
+      "mean_current": "L2[t] = 1[mean(C[t+1],...,C[t+5]) > C[t]]",
+      "tie": "An exact equality is class 0 for both labels",
+      "information_cutoff": "After close on origin date t",
+      "actual_label_end": "Trading session t+5 for both labels",
+      "administrative_boundary": "Retain the prior conservative t+6 endpoint for eligibility and train/test-boundary checks, although actual label availability is t+5; this preserves the previous calendar design."
+    },
+    "origin_rows_per_asset": 2457,
+    "phase_rows": {
+      "development_pool": 2045,
+      "boundary_purge": 6,
+      "audit": 406
+    },
+    "model_input_parser": "Use float_precision=round_trip for archived model-input CSVs; keep their dates, labels, endpoints and numeric fields unchanged."
+  },
+  "features": {
+    "Daily_Return": "C[t]/C[t-1]-1",
+    "Momentum_5": "C[t]/C[t-5]-1",
+    "EMA8_13_State": "1[EMA8(C)[t] > EMA13(C)[t]]; pandas ewm(span=8 or 13, adjust=False), initialized at raw_start",
+    "Volatility_20": "Sample standard deviation (ddof=1) of the most recent 20 daily simple returns, including t",
+    "Drawdown": "C[t]/max(C[raw_start:t])-1; expanding maximum has the same initialization date for every asset",
+    "Volume_Ratio": "Volume[t]/mean(Volume[t-9:t])",
+    "selection": "Exactly these six origin-day variables; no lag tensor, feature search, additional indicators or cross-asset pooling."
+  },
+  "new_model_matrix": {
+    "label": "L2",
+    "representation_id": "supplement_L2_S",
+    "models": [
+      "LR",
+      "XGBoost"
+    ],
+    "input_sets": {
+      "M0": [
+        "S"
+      ],
+      "M1": [
+        "S",
+        "Daily_Return",
+        "Momentum_5",
+        "EMA8_13_State",
+        "Volatility_20",
+        "Drawdown",
+        "Volume_Ratio"
+      ]
+    },
+    "S_definition": "C[t]/mean(C[t-4], C[t-3], C[t-2], C[t-1], C[t])-1, read from archived S column, not the zero S_L2 column.",
+    "S_interpretation": "An observed empirical price-deviation predictor under L2, not the known additive component of the L2 target.",
+    "raw_input_change": "The original raw_input maps label L2 to S_L2=0. A separate supplemental adapter must explicitly use S for both new L2 models; do not modify the frozen function.",
+    "both_inputs_are_new_fits": true,
+    "no_spline_or_logvolatility_control": true
+  },
+  "retained_original_results": {
+    "original_L2": "Retain the original constant M0 and original M1 with zero S_L2 as the published main L2 comparison. Do not rename, replace, or reinterpret them as the new S-based models.",
+    "original_L1": "Reuse saved main L1 M0(S) and M1(S+F) predictions from the original all_predictions.csv; do not refit L1 or choose a different historical L1 specification.",
+    "original_main_family": "Keep the original 12 main additional22 tests, p-values, intervals and role unchanged.",
+    "original_secondary_family": "Keep the separate original four-test L1 volatility-control family unchanged.",
+    "preserve_original_audit_status": true
+  },
+  "calendar_design": {
+    "warmup_origin_start": "2016-10-03",
+    "development_origins": [
+      "2016-10-03",
+      "2024-11-15"
+    ],
+    "development_expected_rows": 2045,
+    "retrospective_audit_origins": [
+      "2024-11-26",
+      "2026-07-14"
+    ],
+    "retrospective_audit_expected_rows": 406,
+    "outer_folds": [
+      {
+        "fold": 1,
+        "train_start": "2016-10-03",
+        "train_end": "2019-11-19",
+        "train_rows": 789,
+        "test_start": "2019-11-29",
+        "test_end": "2020-11-24",
+        "test_rows": 250
+      },
+      {
+        "fold": 2,
+        "train_start": "2016-10-03",
+        "train_end": "2020-11-16",
+        "train_rows": 1039,
+        "test_start": "2020-11-25",
+        "test_end": "2021-11-22",
+        "test_rows": 250
+      },
+      {
+        "fold": 3,
+        "train_start": "2016-10-03",
+        "train_end": "2021-11-12",
+        "train_rows": 1289,
+        "test_start": "2021-11-23",
+        "test_end": "2022-11-18",
+        "test_rows": 250
+      },
+      {
+        "fold": 4,
+        "train_start": "2016-10-03",
+        "train_end": "2022-11-10",
+        "train_rows": 1539,
+        "test_start": "2022-11-21",
+        "test_end": "2023-11-17",
+        "test_rows": 250
+      },
+      {
+        "fold": 5,
+        "train_start": "2016-10-03",
+        "train_end": "2023-11-09",
+        "train_rows": 1789,
+        "test_start": "2023-11-20",
+        "test_end": "2024-11-15",
+        "test_rows": 250
+      }
+    ],
+    "purge": "Six origin rows between training and validation/test; assert max(training t+6 date) < min(validation/test origin date) for every inner and outer split",
+    "inner_splits": {
+      "type": "Expanding-window TimeSeriesSplit on each outer training subset",
+      "n_splits": 3,
+      "test_size": 125,
+      "gap": 6
+    },
+    "audit_refit": "Run the same inner procedure on the full 2045-row development set, refit on that set, then predict all 406 audit dates once without audit early stopping or retuning",
+    "calendar_mismatch": "Expected counts are acceptance checks, not permission to fabricate or drop dates. Resolve and document discrepancies before freezing the final protocol."
+  },
+  "training": {
+    "per_task": "Independent new fit for each asset, L2, model, supplemental input M0 or M1, and outer fold.",
+    "candidate_order": "Listed order, selected by maximum mean inner-fold Balanced Accuracy; ties within 1e-12 choose the first candidate",
+    "fairness": "Both new L2 inputs receive the same four-candidate grid, training-only inner folds, score and computational settings within a learner. Select independently. Both are fitted; there is no constant-comparator exception in the new supplemental matrix.",
+    "threshold": 0.5,
+    "seed": 42,
+    "median_imputation": "Fit within the current training fold only. Raw-price/calendar missingness must already have been resolved by audit; no imputation of targets. Reject an all-missing input column.",
+    "LR_scaling": "Train-only StandardScaler after train-only median imputation; no spline transform in this supplement.",
+    "XGB_scaling": "No scaling; train-only imputation if necessary",
+    "class_weighting": "At every fit recompute balanced sample weights n/(2*n_class) from that fit's training labels; LR may use equivalent class_weight=balanced; XGB uses these sample weights and scale_pos_weight=1",
+    "LR": {
+      "candidates": [
+        {
+          "C": 0.005
+        },
+        {
+          "C": 0.05
+        },
+        {
+          "C": 0.5
+        },
+        {
+          "C": 5.0
+        }
+      ],
+      "fixed": {
+        "penalty": "l2",
+        "solver": "liblinear",
+        "max_iter": 5000,
+        "random_state": 42
+      }
+    },
+    "XGBoost": {
+      "candidates": [
+        {
+          "max_depth": 1,
+          "reg_lambda": 10.0
+        },
+        {
+          "max_depth": 2,
+          "reg_lambda": 10.0
+        },
+        {
+          "max_depth": 2,
+          "reg_lambda": 1.0
+        },
+        {
+          "max_depth": 3,
+          "reg_lambda": 10.0
+        }
+      ],
+      "fixed": {
+        "n_estimators": 200,
+        "learning_rate": 0.03,
+        "min_child_weight": 10,
+        "subsample": 1.0,
+        "colsample_bytree": 1.0,
+        "reg_alpha": 0.0,
+        "gamma": 0.0,
+        "objective": "binary:logistic",
+        "eval_metric": "logloss",
+        "tree_method": "hist",
+        "max_bin": 256,
+        "n_jobs": 1,
+        "random_state": 42,
+        "scale_pos_weight": 1.0
+      },
+      "early_stopping": "Disabled; candidate tree counts are fixed and neither validation nor test supplies stopping information",
+      "sampling_rationale": "Use all columns and rows: subsampling would otherwise remove the single control variable in a dimension-dependent way, and stochastic replicate training is outside the bounded scope."
+    },
+    "fit_checks": "Both classes must be present in each training and evaluation fold; verify LR convergence, fitted preprocessing boundaries and replay of saved estimators before accepting results."
+  },
+  "planned_fit_budget": {
+    "assets": 25,
+    "outer_tasks_per_asset": 6,
+    "development_folds": 5,
+    "audit_tasks": 1,
+    "algorithms": 2,
+    "new_inputs_per_algorithm": 2,
+    "tuned_tasks": 600,
+    "candidates_per_task": 4,
+    "inner_folds": 3,
+    "fits_per_task": 13,
+    "total_new_fits": 7800,
+    "LR_new_fits": 3900,
+    "XGBoost_new_fits": 3900,
+    "new_constant_tasks": 0,
+    "L1_refits": 0,
+    "formula": "25 * (5 + 1) * 2 * 2 * (4 * 3 + 1) = 7800",
+    "new_prediction_rows": 165600,
+    "new_metric_cells": 200,
+    "prediction_formula": "25 * (1250 + 406) * 2 algorithms * 2 inputs = 165600 rows; 25 * 2 periods * 2 algorithms * 2 inputs = 200 cells."
+  },
+  "statistics": {
+    "primary_metric": "BalancedAccuracy",
+    "secondary_descriptive_metrics": [
+      "Accuracy",
+      "MacroF1",
+      "ROCAUC",
+      "ActualPositiveShare",
+      "PredictedPositiveShare"
+    ],
+    "L2_increment_formula": "Delta_L2_S[a,m,p] = BA_L2(new M1 S+F) - BA_L2(new M0 S).",
+    "cross_label_formula": "Gamma[a,m,p] = {BA_L1(original M1 S+F)-BA_L1(original M0 S)} - Delta_L2_S[a,m,p].",
+    "aggregation": "Compute each asset contrast on identical dates, then arithmetic mean across the reporting set. For development, concatenate the five OOF test folds within each asset before computing BA. Never average the five fold BAs to substitute for this estimand.",
+    "new_family_id": "posthoc_L2_S_supplement_8",
+    "new_family_size": 8,
+    "tests": [
+      {
+        "test_id": "L2_increment_S_control__development__LR",
+        "reporting_set": "additional22",
+        "effect": "L2_increment_S_control",
+        "period": "development",
+        "model": "LR",
+        "null": "The specified fixed-stock conditional mean contrast (Delta_L2_S or Gamma) equals zero.",
+        "alternative": "two-sided"
+      },
+      {
+        "test_id": "L2_increment_S_control__development__XGBoost",
+        "reporting_set": "additional22",
+        "effect": "L2_increment_S_control",
+        "period": "development",
+        "model": "XGBoost",
+        "null": "The specified fixed-stock conditional mean contrast (Delta_L2_S or Gamma) equals zero.",
+        "alternative": "two-sided"
+      },
+      {
+        "test_id": "L2_increment_S_control__audit__LR",
+        "reporting_set": "additional22",
+        "effect": "L2_increment_S_control",
+        "period": "audit",
+        "model": "LR",
+        "null": "The specified fixed-stock conditional mean contrast (Delta_L2_S or Gamma) equals zero.",
+        "alternative": "two-sided"
+      },
+      {
+        "test_id": "L2_increment_S_control__audit__XGBoost",
+        "reporting_set": "additional22",
+        "effect": "L2_increment_S_control",
+        "period": "audit",
+        "model": "XGBoost",
+        "null": "The specified fixed-stock conditional mean contrast (Delta_L2_S or Gamma) equals zero.",
+        "alternative": "two-sided"
+      },
+      {
+        "test_id": "matched_input_L1_minus_L2__development__LR",
+        "reporting_set": "additional22",
+        "effect": "matched_input_L1_minus_L2",
+        "period": "development",
+        "model": "LR",
+        "null": "The specified fixed-stock conditional mean contrast (Delta_L2_S or Gamma) equals zero.",
+        "alternative": "two-sided"
+      },
+      {
+        "test_id": "matched_input_L1_minus_L2__development__XGBoost",
+        "reporting_set": "additional22",
+        "effect": "matched_input_L1_minus_L2",
+        "period": "development",
+        "model": "XGBoost",
+        "null": "The specified fixed-stock conditional mean contrast (Delta_L2_S or Gamma) equals zero.",
+        "alternative": "two-sided"
+      },
+      {
+        "test_id": "matched_input_L1_minus_L2__audit__LR",
+        "reporting_set": "additional22",
+        "effect": "matched_input_L1_minus_L2",
+        "period": "audit",
+        "model": "LR",
+        "null": "The specified fixed-stock conditional mean contrast (Delta_L2_S or Gamma) equals zero.",
+        "alternative": "two-sided"
+      },
+      {
+        "test_id": "matched_input_L1_minus_L2__audit__XGBoost",
+        "reporting_set": "additional22",
+        "effect": "matched_input_L1_minus_L2",
+        "period": "audit",
+        "model": "XGBoost",
+        "null": "The specified fixed-stock conditional mean contrast (Delta_L2_S or Gamma) equals zero.",
+        "alternative": "two-sided"
+      }
+    ],
+    "multiplicity": "One Holm family of all eight additional22 supplemental tests across both periods and both effect types. Apply separately at each stated block length; block20 is primary and block10/40 are sensitivity checks, not extra opportunities to claim success.",
+    "family_scope": "No joint 20-test FWER control is claimed for the original12 plus supplemental8; the original secondary4 are also separate. The new family does not adjust for the historical process that motivated this post-hoc supplement.",
+    "resampling": "Reuse, without modification, the six original saved joint date-index arrays after checking their hashes, dates, folds, asset order and labels. No fresh date draws or new seed are needed for this supplement.",
+    "primary_block_length": 20,
+    "primary_replicates": 2000,
+    "sensitivity_blocks": [
+      {
+        "block_length": 10,
+        "replicates": 1000
+      },
+      {
+        "block_length": 40,
+        "replicates": 1000
+      }
+    ],
+    "block_rules": "Original paired circular blocks: within each 250-origin development fold; audit is one 406-origin segment. All stocks, labels, methods and input sets share each draw.",
+    "class_checks": "Labels and calendars are unchanged, so the saved class-valid draws remain valid. Verify both classes in all 25 asset-label periods on every retained draw. Any mismatch fails validation; do not replace draws opportunistically.",
+    "paired_cross_label_draws": "For each period/block/draw/asset/model, subtract the new L2 increment from the corresponding saved original main L1 increment. Match by assets and effect_keys, not assumed array positions. Do not subtract CI endpoints or use independently resampled L1 and L2 distributions.",
+    "reuse_L1_bootstrap_effects": "Select effect_keys equal to [main, LR or XGBoost, L1, increment] in each original bootstrap_effects NPZ, align assets, and use the matching points and effects arrays. Verify against original point summaries; preserve the archived arrays.",
+    "interval": "Pointwise 95% percentile interval; not simultaneous, not multiplicity-adjusted.",
+    "null_test": "Approximate centered two-sided bootstrap test: p = (1 + sum_b 1[abs(d_star[b] - d_hat) >= abs(d_hat)]) / (B + 1), using the original implementation in research/cross_industry/summarize_experiment.py::inference. It is an approximate resampling test, not an exact randomization test.",
+    "pvalue_recalculation": "Compute new raw p-values from each new L2 or Gamma distribution, then recompute only the supplemental8 Holm values. Do not reuse old cross-label p-values or combine old/new significance flags.",
+    "inferential_role": "Additional22 only. All25, original3, per-asset and per-fold outputs are descriptive, with no p-value-based stock selection or independent-stock sign tests.",
+    "uncertainty_scope": "Conditional on selected surviving stocks, the original and new fitted predictions, and this chosen retrospective protocol; no refit bootstrap, market-population uncertainty, simultaneous coverage, causal relabeling effect, equivalence claim, probability calibration or profit inference."
+  },
+  "environment": {
+    "python": "3.12.14",
+    "requirements_exact": [
+      "numpy==2.3.5",
+      "pandas==2.2.3",
+      "scipy==1.17.0",
+      "scikit-learn==1.8.0",
+      "xgboost==3.0.5",
+      "joblib==1.5.3",
+      "exchange-calendars==4.13.2"
+    ],
+    "training_environment_gate": "Check every required runtime version before fitting; the recovered-input verification alone did not certify a full training environment. Record platform, package versions, seeds and thread settings. No package substitution or silent grid change.",
+    "record_original_run_identity": true
+  },
+  "isolated_execution_layout": {
+    "proposed_root": ".",
+    "create_only_when_implementation_starts": false,
+    "must_not_exist_or_must_match_exact_run_identity": true,
+    "reference_snapshot": "A verified read-only byte copy is bundled at reference_snapshot/, containing the original research/cross_industry, saved_run and saved_statistics trees.",
+    "new_paths": [
+      "protocol/supplement_protocol.json",
+      "supplement_freeze_manifest.json",
+      "code/train_l2_s_supplement.py",
+      "code/preflight_l2_s_supplement.py",
+      "code/summarize_l2_s_supplement.py",
+      "runs/<run_fingerprint>/tasks/",
+      "runs/<run_fingerprint>/all_predictions.csv",
+      "statistics/<run_fingerprint>/",
+      "verification/"
+    ],
+    "code_strategy": "A separate adapter reuses or copies audited helper logic with explicit provenance, never edits the frozen tree. The training matrix/input builder and summary schemas must explicitly accept only this supplemental matrix. Do not call the original main driver to launch extra tasks.",
+    "ledger_schema": "Retain the original field names; label=L2 and Representation=supplement_L2_S distinguish new predictions. Use separate ledgers/directories. Any combined analysis view includes source experiment identity.",
+    "original_summarizer_constraint": "The original load_predictions/apply_holm drivers assume the full original matrix and family sizes12/4. Do not silently alter or reuse those drivers for this subset; use a new wrapper that calls compatible calculation helpers and explicitly validates 200 cells/8 tests.",
+    "resume_policy": "Resume only exact completed checkpoints with matching protocol, source, input, runtime and model/prediction hashes; otherwise use a new versioned run directory."
+  },
+  "acceptance_and_reporting": {
+    "before_first_new_fit": [
+      "Finalize this draft and record a timestamped immutable freeze; keep this draft and all later amendments.",
+      "Hash supplemental implementation, original references and copied inputs; confirm original package unchanged.",
+      "Validate the S-column mapping, exact feature order, task count, chronological splits and train-only transformations without evaluating new model performance.",
+      "Confirm complete pinned runtime, numerical settings and expected budget."
+    ],
+    "after_execution": [
+      "Require all600 tuned tasks,7800 recorded fits and165600 prediction rows before aggregate inference.",
+      "Verify both classes, dates, labels, folds, thresholds, task uniqueness, preprocessing provenance, LR convergence and exact saved-estimator prediction replay.",
+      "Verify common saved draw indices and original L1 alignment; require full8-test families at each block length.",
+      "Report all eight primary-block results and all planned block sensitivities; include negative and nonsignificant findings.",
+      "Retain serialized new estimators, metadata, parameters, fit counts, predictions, derived effects and hashes separately.",
+      "Report any failure or amendment and rerun affected tasks consistently; never suppress tasks by performance."
+    ],
+    "planned_tables": [
+      "New L2 S-control M0/M1 scores, increments, pointwise CIs and supplemental8 Holm p-values.",
+      "Matched-input L1-minus-L2 contrasts with pointwise CIs and the same supplemental8 Holm p-values.",
+      "Block10/20/40 sensitivity and all25/original3 descriptive companion summaries."
+    ],
+    "not_part_of_this_protocol": [
+      "New labels, stocks, features, lag tensors or LSTM training.",
+      "Expanded hyperparameter search, threshold optimization or audit-based model selection.",
+      "Formal equivalence testing or a SESOI chosen from the observed confidence bounds.",
+      "Profitability, causal label effects, universal technical-analysis conclusions or a claimed independently replicated L1 model fit.",
+      "New tests comparing original L2 constant-based results with new S-based results; any such optional comparisons remain descriptive unless separately planned and labeled."
+    ]
+  },
+  "implementation_record": {
+    "reviewed_files": [
+      "code/train_l2_s_supplement.py",
+      "code/preflight_l2_s_supplement.py",
+      "code/summarize_l2_s_supplement.py"
+    ],
+    "code_review": "Independent static review of the training and statistics adapters completed before freeze. No supplemental model was fitted or scored.",
+    "preflight_scope": "Data, source, input mapping, dates, split reconstruction, task counts and declared runtime. Fitted convergence and serialized-estimator replay remain post-fit checks.",
+    "synthetic_statistics_scope": "Artificial-array checks of paired BA, equal-stock aggregation, index/key alignment, same-draw subtraction and eight-test Holm arithmetic; no real supplemental result."
+  }
+}

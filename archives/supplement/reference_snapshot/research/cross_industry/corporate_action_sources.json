@@ -1,0 +1,25 @@
+{
+  "review_date": "2026-10-21",
+  "scope": "Cross-check all nine split events present in the downloaded study-window snapshots against issuer announcements or issuer SEC filings. Dates below are the first split-adjusted trading dates, which can differ from record, distribution and legal effective dates.",
+  "split_events": [
+    {"symbol": "AAPL", "date": "2020-08-31", "ratio": 4, "source": "https://www.apple.com/newsroom/2020/07/apple-reports-third-quarter-results/"},
+    {"symbol": "NVDA", "date": "2021-07-20", "ratio": 4, "source": "https://nvidianews.nvidia.com/news/nvidia-announces-four-for-one-stock-split-pending-stockholder-approval-at-annual-meeting-set-for-june-3"},
+    {"symbol": "NVDA", "date": "2024-06-10", "ratio": 10, "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000144/nvda-20240607.htm"},
+    {"symbol": "TSLA", "date": "2020-08-31", "ratio": 5, "source": "https://ir.tesla.com/press-release/tesla-announces-five-one-stock-split"},
+    {"symbol": "TSLA", "date": "2022-08-25", "ratio": 3, "source": "https://ir.tesla.com/press-release/tesla-announces-three-one-stock-split"},
+    {"symbol": "AMZN", "date": "2022-06-06", "ratio": 20, "source": "https://www.sec.gov/Archives/edgar/data/1018724/000110465922065872/tm2215904d1_8k.htm"},
+    {"symbol": "GOOGL", "date": "2022-07-18", "ratio": 20, "source": "https://www.sec.gov/Archives/edgar/data/1652044/000119312522167375/d294315d8k.htm"},
+    {"symbol": "NEE", "date": "2020-10-27", "ratio": 4, "source": "https://www.sec.gov/Archives/edgar/data/753308/000075330820000165/nee8-kdated09x14x2020.htm"},
+    {"symbol": "SHW", "date": "2021-04-01", "ratio": 3, "source": "https://investors.sherwin-williams.com/press-releases/press-release-details/2021/Sherwin-Williams-Announces-Three-for-One-Stock-Split/default.aspx"}
+  ],
+  "price_definition_sources": [
+    {"field": "SourceClose", "meaning": "Yahoo historical Close is described as adjusted for stock splits.", "source": "https://ca.finance.yahoo.com/quote/AAPL/history/"},
+    {"field": "AdjClose", "meaning": "Yahoo adjusted close incorporates applicable splits and dividend distributions.", "source": "https://in.help.yahoo.com/kb/adjusted-close-sln28256.html"}
+  ],
+  "limits": [
+    "Verification covers the provider-recorded split events in this window; it is not an independent exhaustive security-master audit of all possible corporate actions.",
+    "Dividend event amounts are checked against provider adjustment-factor transitions, not independently against every issuer announcement.",
+    "Price continuity and volume-window diagnostics are consistency checks; they do not independently certify every historical quote or volume observation.",
+    "Retain provider-delivered Volume without applying split or dividend factors again. Describe it as provider-delivered volume rather than independently verified original share counts."
+  ]
+}

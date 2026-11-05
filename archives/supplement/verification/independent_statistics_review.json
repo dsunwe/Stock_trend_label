@@ -1,0 +1,259 @@
+{
+  "passed": true,
+  "review_type": "independent completed-results numerical validation",
+  "created_utc": "2026-10-21T19:22:08.294486+00:00",
+  "run_fingerprint": "7a98666b2a2fd9b0c2cbd7f76e50f3d72f64d9e73714aad230c4c2def1f84245",
+  "script_sha256": "a1a2257b94c9496da8e20175b58237b77623b0637b3b560f65dff07de65738b9",
+  "frozen_code_modified": false,
+  "model_fits_performed": 0,
+  "production_statistics_driver_executed": false,
+  "new_bootstrap_draws_generated": 0,
+  "input_hashes": {
+    "statistics_metadata": "61478794f525d626e14f3e6dd6c2503d6ccc23ad0260d5782bd89d4a67cf2404",
+    "predictions": "63d143ef9ff0a4d604d7cbd926e6dabd43f8e0fe405f2044acc3c3b3471d110d",
+    "protocol": "f59eddc3ae3fcb75488beaaa36a6b201f4aef21860f303a2a0708de4fbe0599f",
+    "freeze": "b5ba3d158ddff00adae79a1a1e606388743b3fa4da823131074f091b7834c833"
+  },
+  "counts": {
+    "new_prediction_rows": 165600,
+    "asset_metric_cells": 200,
+    "fold_metric_cells": 600,
+    "aggregate_metric_cells": 24,
+    "aggregate_effect_rows": 72,
+    "asset_effect_rows": 600,
+    "fold_effect_rows": 600,
+    "raw_pvalues_and_Holm_values_independently_recomputed": 24,
+    "aggregate_CIs_recomputed": 72,
+    "asset_CIs_recomputed": 600,
+    "saved_supplementary_distribution_values_checked": 800000
+  },
+  "maximum_absolute_errors": {
+    "L2_direct_bootstrap": 2.0122792321330962e-16,
+    "L1_direct_bootstrap": 2.220446049250313e-16,
+    "Gamma_direct_bootstrap": 3.5388358909926865e-16
+  },
+  "checks_passed": [
+    "frozen protocol/code/reference hashes and output hashes",
+    "complete new prediction schema and fixed 0.5 threshold",
+    "all original/new calendars and labels match frozen model inputs",
+    "all 200 asset and 600 fold cells: six metrics independently recomputed",
+    "24 equal-asset aggregate metric cells",
+    "development period BA computed on concatenated OOF rows",
+    "all original L1 and new L2 point effects from prediction ledgers",
+    "600 descriptive fold effects",
+    "six unchanged joint index archives and within-fold dates",
+    "both classes on every retained asset/model draw",
+    "all original L1 and new L2 bootstrap effects from direct indexed confusion counts",
+    "all Gamma points and draws exactly original L1 minus paired new L2",
+    "all 72 aggregate and 600 asset percentile CIs",
+    "24 centered two-sided bootstrap p-values",
+    "24 independently recomputed Holm values, eight per block",
+    "all25/original3/asset/fold outputs have no inferential p-values",
+    "original archived sources/families unchanged"
+  ],
+  "draw_checks": [
+    {
+      "period": "development",
+      "block_length": 20,
+      "replicates": 2000,
+      "L2_direct_resample_max_abs_error": 1.97758476261356e-16,
+      "L1_direct_resample_max_abs_error": 2.0816681711721685e-16,
+      "Gamma_direct_resample_max_abs_error": 3.226585665316861e-16,
+      "Gamma_saved_subtraction_exact": true
+    },
+    {
+      "period": "development",
+      "block_length": 10,
+      "replicates": 1000,
+      "L2_direct_resample_max_abs_error": 1.942890293094024e-16,
+      "L1_direct_resample_max_abs_error": 2.1510571102112408e-16,
+      "Gamma_direct_resample_max_abs_error": 3.0531133177191805e-16,
+      "Gamma_saved_subtraction_exact": true
+    },
+    {
+      "period": "development",
+      "block_length": 40,
+      "replicates": 1000,
+      "L2_direct_resample_max_abs_error": 1.97758476261356e-16,
+      "L1_direct_resample_max_abs_error": 2.1163626406917047e-16,
+      "Gamma_direct_resample_max_abs_error": 3.400058012914542e-16,
+      "Gamma_saved_subtraction_exact": true
+    },
+    {
+      "period": "audit",
+      "block_length": 20,
+      "replicates": 2000,
+      "L2_direct_resample_max_abs_error": 1.942890293094024e-16,
+      "L1_direct_resample_max_abs_error": 2.220446049250313e-16,
+      "Gamma_direct_resample_max_abs_error": 3.5388358909926865e-16,
+      "Gamma_saved_subtraction_exact": true
+    },
+    {
+      "period": "audit",
+      "block_length": 10,
+      "replicates": 1000,
+      "L2_direct_resample_max_abs_error": 1.8735013540549517e-16,
+      "L1_direct_resample_max_abs_error": 2.0556473190325164e-16,
+      "Gamma_direct_resample_max_abs_error": 3.0531133177191805e-16,
+      "Gamma_saved_subtraction_exact": true
+    },
+    {
+      "period": "audit",
+      "block_length": 40,
+      "replicates": 1000,
+      "L2_direct_resample_max_abs_error": 2.0122792321330962e-16,
+      "L1_direct_resample_max_abs_error": 2.0903417885520525e-16,
+      "Gamma_direct_resample_max_abs_error": 3.3306690738754696e-16,
+      "Gamma_saved_subtraction_exact": true
+    }
+  ],
+  "Holm_families": [
+    {
+      "block_length": 20,
+      "family_size": 8,
+      "significant_count": 0,
+      "minimum_HolmP": 0.5077461269365318
+    },
+    {
+      "block_length": 10,
+      "family_size": 8,
+      "significant_count": 0,
+      "minimum_HolmP": 0.6793206793206793
+    },
+    {
+      "block_length": 40,
+      "family_size": 8,
+      "significant_count": 0,
+      "minimum_HolmP": 0.24775224775224775
+    }
+  ],
+  "primary_results": [
+    {
+      "period": "development",
+      "model": "LR",
+      "effect": "L2_increment_S_control",
+      "estimate_percentage_points": -0.11780625504847499,
+      "pointwise_CI_percentage_points": [
+        -1.1560055907595934,
+        0.8748587414551706
+      ],
+      "raw_bootstrap_p": 0.8195902048975512,
+      "Holm_p": 1.0,
+      "significant_Holm05": false
+    },
+    {
+      "period": "development",
+      "model": "XGBoost",
+      "effect": "L2_increment_S_control",
+      "estimate_percentage_points": -0.3521997834487828,
+      "pointwise_CI_percentage_points": [
+        -1.417317630929407,
+        0.7639523995671902
+      ],
+      "raw_bootstrap_p": 0.5232383808095952,
+      "Holm_p": 1.0,
+      "significant_Holm05": false
+    },
+    {
+      "period": "development",
+      "model": "LR",
+      "effect": "matched_input_L1_minus_L2",
+      "estimate_percentage_points": -0.9291671144719231,
+      "pointwise_CI_percentage_points": [
+        -1.8786136369448787,
+        0.08168691966941308
+      ],
+      "raw_bootstrap_p": 0.06346826586706647,
+      "Holm_p": 0.5077461269365318,
+      "significant_Holm05": false
+    },
+    {
+      "period": "development",
+      "model": "XGBoost",
+      "effect": "matched_input_L1_minus_L2",
+      "estimate_percentage_points": -0.24344434106115834,
+      "pointwise_CI_percentage_points": [
+        -1.254615382409493,
+        0.7616344214437831
+      ],
+      "raw_bootstrap_p": 0.6376811594202898,
+      "Holm_p": 1.0,
+      "significant_Holm05": false
+    },
+    {
+      "period": "audit",
+      "model": "LR",
+      "effect": "L2_increment_S_control",
+      "estimate_percentage_points": 0.14277470178158982,
+      "pointwise_CI_percentage_points": [
+        -1.800195718467388,
+        1.9427905405638812
+      ],
+      "raw_bootstrap_p": 0.8875562218890555,
+      "Holm_p": 1.0,
+      "significant_Holm05": false
+    },
+    {
+      "period": "audit",
+      "model": "XGBoost",
+      "effect": "L2_increment_S_control",
+      "estimate_percentage_points": 0.4426839929148249,
+      "pointwise_CI_percentage_points": [
+        -1.0912113339521123,
+        1.8769550247543665
+      ],
+      "raw_bootstrap_p": 0.5552223888055972,
+      "Holm_p": 1.0,
+      "significant_Holm05": false
+    },
+    {
+      "period": "audit",
+      "model": "LR",
+      "effect": "matched_input_L1_minus_L2",
+      "estimate_percentage_points": -0.28765700717896764,
+      "pointwise_CI_percentage_points": [
+        -2.058140720017767,
+        1.6189488149882465
+      ],
+      "raw_bootstrap_p": 0.776111944027986,
+      "Holm_p": 1.0,
+      "significant_Holm05": false
+    },
+    {
+      "period": "audit",
+      "model": "XGBoost",
+      "effect": "matched_input_L1_minus_L2",
+      "estimate_percentage_points": -0.5373596193866154,
+      "pointwise_CI_percentage_points": [
+        -1.9133540247550922,
+        0.9126844690886704
+      ],
+      "raw_bootstrap_p": 0.4472763618190905,
+      "Holm_p": 1.0,
+      "significant_Holm05": false
+    }
+  ],
+  "additional22_pointwise_intervals_excluding_zero": [
+    {
+      "period": "development",
+      "model": "LR",
+      "effect": "matched_input_L1_minus_L2",
+      "block_length": 40,
+      "pointwise_CI_percentage_points": [
+        -1.7444842466467012,
+        -0.13595425631307834
+      ],
+      "raw_bootstrap_p": 0.030969030969030968,
+      "Holm_p": 0.24775224775224775,
+      "significant_Holm05": false
+    }
+  ],
+  "interpretation": {
+    "new_L2_increment": "Effect of adding six features to fitted empirical S baseline under L2; all four block20 tests have Holm p=1.",
+    "Gamma": "Difference of increments (original main L1 minus new empirical-S L2); not a difference of absolute model BA or a causal label effect.",
+    "uncertainty": "Pointwise percentile intervals; fixed-stock/fitted-prediction conditional, post-hoc retrospective supplement.",
+    "negative_results": "Non-significance does not establish equivalence, absence of information in S, or absence of any technical-feature predictability.",
+    "multiplicity": "Supplemental8 alone, separately by block; no combined original12-plus-supplement8 FWER claim.",
+    "sensitivity_interval_caution": "Block40 development LR Gamma has a pointwise interval below zero and raw p about 0.031, but Holm p about 0.248. All Holm-adjusted tests remain nonsignificant; do not claim all sensitivity intervals include zero."
+  }
+}

@@ -1,0 +1,4 @@
+newdata/
+newaudit/
+__pycache__/
+*.log

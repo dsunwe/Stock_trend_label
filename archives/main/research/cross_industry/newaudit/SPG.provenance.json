@@ -1,0 +1,33 @@
+{
+  "symbol": "SPG",
+  "request_url": "https://query1.finance.yahoo.com/v8/finance/chart/SPG?period1=1469145600&period2=1784764800&interval=1d&events=div%2Csplits",
+  "retrieved_utc": "2026-10-21T13:35:07.069902+00:00",
+  "http_status": 200,
+  "content_type": "application/json;charset=utf-8",
+  "source_bytes": 274348,
+  "sha256": "a23ff3660c8da92dd315c8a92615966d131ee1e43f1eaf3e7677e58bb85dded2",
+  "attempts": 1,
+  "earlier_attempt_errors": [],
+  "cache_reused": true,
+  "source_path": "newdata/source_json/SPG.json",
+  "normalized_path": "newdata/normalized/SPG.csv",
+  "normalized_sha256": "945f2aaa26a20781202304e64804286442e687a8614699064fb80817a8bbf9ba",
+  "events_path": "newdata/source_json/SPG.events.json",
+  "event_count": 40,
+  "source_meta": {
+    "currency": "USD",
+    "symbol": "SPG",
+    "exchangeName": "NYQ",
+    "fullExchangeName": "NYSE",
+    "instrumentType": "EQUITY",
+    "firstTradeDate": 755879400,
+    "exchangeTimezoneName": "America/New_York",
+    "priceHint": 2,
+    "longName": "Simon Property Group, Inc.",
+    "shortName": "Simon Property Group, Inc."
+  },
+  "normalization": "Provider arrays copied without imputation, filtering, winsorization or row deletion; New York session dates from timestamps; adjusted OHLC = source OHLC * AdjClose/SourceClose.",
+  "source_price_interpretation": "Source OHLC and Volume are retained as delivered. Yahoo describes historical Close as split-adjusted and AdjClose as split/dividend-adjusted. Do not apply stock splits a second time.",
+  "derived_ohlc_limit": "Adjusted OHLC is an algebraic rescaling using the daily close adjustment factor, not observed executable historical quotes.",
+  "rights_note": "Source prices are retained for the user's private academic analysis; no public redistribution or licensing permission is inferred from API access."
+}

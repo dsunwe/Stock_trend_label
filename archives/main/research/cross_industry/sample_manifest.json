@@ -1,0 +1,44 @@
+{
+  "study": "Cross-industry evaluation of incremental technical-feature value under alternative trend labels",
+  "selection_date": "2026-10-21",
+  "status": "User-approved 25-asset selection; historical data quality and full experimental protocol remain to be finalized before model fitting",
+  "user_decision": "Include all 22 proposed expansion stocks and the original AAPL, NVDA and TSLA in the same updated experimental design.",
+  "selection_method": "Purposive sector-coverage sample of surviving US-listed stocks; not random, historically ranked, or representative of the full market.",
+  "sector_convention": "Sector categories used for sample organization at selection time; not point-in-time historical sector assignments.",
+  "original_assets": ["AAPL", "NVDA", "TSLA"],
+  "expansion_assets": ["MSFT", "CSCO", "GOOGL", "VZ", "AMZN", "HD", "PG", "KO", "UNH", "AMGN", "JPM", "GS", "CAT", "UNP", "XOM", "CVX", "SHW", "FCX", "NEE", "SO", "AMT", "SPG"],
+  "all_assets": ["AAPL", "NVDA", "TSLA", "MSFT", "CSCO", "GOOGL", "VZ", "AMZN", "HD", "PG", "KO", "UNH", "AMGN", "JPM", "GS", "CAT", "UNP", "XOM", "CVX", "SHW", "FCX", "NEE", "SO", "AMT", "SPG"],
+  "sectors": {
+    "Information Technology": ["AAPL", "NVDA", "MSFT", "CSCO"],
+    "Communication Services": ["GOOGL", "VZ"],
+    "Consumer Discretionary": ["TSLA", "AMZN", "HD"],
+    "Consumer Staples": ["PG", "KO"],
+    "Health Care": ["UNH", "AMGN"],
+    "Financials": ["JPM", "GS"],
+    "Industrials": ["CAT", "UNP"],
+    "Energy": ["XOM", "CVX"],
+    "Materials": ["SHW", "FCX"],
+    "Utilities": ["NEE", "SO"],
+    "Real Estate": ["AMT", "SPG"]
+  },
+  "experimental_inclusion": {
+    "all_25": "Apply the same updated LR/XGBoost, label, feature and temporal-evaluation protocol to all 25 assets, including the original three. Previous pilot scores must not substitute for reruns under a changed protocol.",
+    "immutable_previous_work": "Retain earlier experiments and outputs as prior evidence; write new results separately.",
+    "current_run_status": "No expanded experiment has been run as part of this selection decision."
+  },
+  "reporting_sets": [
+    {"name": "All 25 assets", "purpose": "Overall results for the complete selected research sample, including the original project assets."},
+    {"name": "Original 3 assets", "purpose": "Development-case results under the updated common protocol, with any differences from prior pilots explained."},
+    {"name": "Additional 22 assets", "purpose": "Check whether findings extend beyond the previously examined assets; do not call the shared historical time period prospectively untouched."}
+  ],
+  "constraints": [
+    "Use compatible price, volume and corporate-action conventions, a documented common date policy and identical evaluation rules across groups.",
+    "The original three are included in the experiment but cannot be relabeled as previously unseen validation assets.",
+    "Do not exclude or replace stocks based on predictive performance, significance, negative findings or market volatility.",
+    "Finalize data-quality eligibility and any justified, logged sample changes before fitting models or inspecting new performance results.",
+    "Report all three predefined sample summaries without choosing the headline sample after observing results.",
+    "Do not treat observations across correlated stocks and dates as independent; specify joint temporal inference in the full protocol.",
+    "The 22-asset expansion has two stocks per sector; the full 25-asset set has four IT stocks and three Consumer Discretionary stocks. Equal-stock averages are not equal-sector averages for the full set."
+  ],
+  "next_step": "Audit historical data coverage and corporate actions for the 25-asset sample, then finalize the common protocol before fitting models."
+}

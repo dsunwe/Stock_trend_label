@@ -1,0 +1,30 @@
+{
+  "decided_utc": "2026-10-21T13:40:24.677176+00:00",
+  "decision": "Accepted frozen 25-stock data snapshot for implementation of the fixed experimental protocol",
+  "all_25_retained": true,
+  "data_accepted": true,
+  "training_started": false,
+  "sample_replacements": [],
+  "raw_window": [
+    "2016-07-22",
+    "2026-07-22"
+  ],
+  "assets": 25,
+  "sessions_per_asset": 2513,
+  "total_price_rows": 62825,
+  "independent_checks": 328,
+  "independent_failures": 0,
+  "recorded_split_events_verified_against_issuer_sources": 9,
+  "dividend_factor_consistency_checks": 878,
+  "primary_price_column": "SourceClose",
+  "primary_volume_column": "Volume",
+  "action": "Use these columns unchanged for all25; build all six features anew; retain alternate price columns only for audit.",
+  "earlier_stage_status": "The downloader data_audit.json model_ready=false describes the initial structural-only gate. This decision follows independent review and issuer split verification; model implementation still needs validation.",
+  "accepted_limits": [
+    "Provider volume is used as delivered; its complete historical share-count semantics cannot be independently proved by a continuity diagnostic.",
+    "The original three show some volume differences between the old Nasdaq snapshot and this Yahoo snapshot. Do not attribute all later score changes solely to tuning; do not splice old features into new data.",
+    "Dividend checks compare fields from one provider; not every issuer dividend announcement has been independently verified.",
+    "No model predictions or performance were examined for this decision.",
+    "Original three remain development cases; additional22 broaden asset coverage but do not remove survivorship bias or make historical periods prospective."
+  ]
+}

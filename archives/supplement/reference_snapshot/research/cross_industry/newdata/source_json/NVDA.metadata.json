@@ -1,0 +1,13 @@
+{
+  "symbol": "NVDA",
+  "request_url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?period1=1469145600&period2=1784764800&interval=1d&events=div%2Csplits",
+  "retrieved_utc": "2026-10-21T13:34:12.210993+00:00",
+  "http_status": 200,
+  "content_type": "application/json;charset=utf-8",
+  "source_bytes": 283962,
+  "sha256": "4490b4d5ba30f75410e7df129ec0d02459d6ad780464c6cca97004641b27722d",
+  "attempts": 1,
+  "earlier_attempt_errors": [],
+  "cache_reused": false,
+  "source_path": "newdata/source_json/NVDA.json"
+}

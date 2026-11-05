@@ -1,0 +1,9 @@
+ReportingSet,Period,Representation,Model,Label,M0BA_pct,M1BA_pct,DeltaBA_pp,CI95Low_pp,CI95High_pp,HolmP,HolmFamilySize,SignificantHolm05,BlockLength,Replicates
+additional22,development,main,LR,L1,70.019,68.972,-1.047,-1.471,-0.609,0.005997001499250375,12,True,20,2000
+additional22,development,main,LR,L2,50.000,50.311,0.311,-0.803,1.444,1.0,12,False,20,2000
+additional22,development,main,XGBoost,L1,69.622,69.026,-0.596,-0.967,-0.199,0.0384807596201899,12,True,20,2000
+additional22,development,main,XGBoost,L2,50.000,50.087,0.087,-0.850,1.175,1.0,12,False,20,2000
+additional22,audit,main,LR,L1,69.641,69.496,-0.145,-0.770,0.448,1.0,12,False,20,2000
+additional22,audit,main,LR,L2,50.000,51.126,1.126,-0.151,2.620,0.9395302348825587,12,False,20,2000
+additional22,audit,main,XGBoost,L1,69.716,69.621,-0.095,-0.559,0.363,1.0,12,False,20,2000
+additional22,audit,main,XGBoost,L2,50.000,50.383,0.383,-0.753,1.667,1.0,12,False,20,2000

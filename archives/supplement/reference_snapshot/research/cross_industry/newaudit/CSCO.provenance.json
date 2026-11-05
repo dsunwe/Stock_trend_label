@@ -1,0 +1,33 @@
+{
+  "symbol": "CSCO",
+  "request_url": "https://query1.finance.yahoo.com/v8/finance/chart/CSCO?period1=1469145600&period2=1784764800&interval=1d&events=div%2Csplits",
+  "retrieved_utc": "2026-10-21T13:34:21.745800+00:00",
+  "http_status": 200,
+  "content_type": "application/json;charset=utf-8",
+  "source_bytes": 276804,
+  "sha256": "6869c2597b19a8aaf641e048bbfdf4d825887ae4fccb3d37e58d2a02718e8eaa",
+  "attempts": 1,
+  "earlier_attempt_errors": [],
+  "cache_reused": true,
+  "source_path": "newdata/source_json/CSCO.json",
+  "normalized_path": "newdata/normalized/CSCO.csv",
+  "normalized_sha256": "cc5a1deeccb1859a76f38d1df364fab11b831272aaedb5d1eb57790ecf562fff",
+  "events_path": "newdata/source_json/CSCO.events.json",
+  "event_count": 40,
+  "source_meta": {
+    "currency": "USD",
+    "symbol": "CSCO",
+    "exchangeName": "NMS",
+    "fullExchangeName": "NasdaqGS",
+    "instrumentType": "EQUITY",
+    "firstTradeDate": 635178600,
+    "exchangeTimezoneName": "America/New_York",
+    "priceHint": 2,
+    "longName": "Cisco Systems, Inc.",
+    "shortName": "Cisco Systems, Inc."
+  },
+  "normalization": "Provider arrays copied without imputation, filtering, winsorization or row deletion; New York session dates from timestamps; adjusted OHLC = source OHLC * AdjClose/SourceClose.",
+  "source_price_interpretation": "Source OHLC and Volume are retained as delivered. Yahoo describes historical Close as split-adjusted and AdjClose as split/dividend-adjusted. Do not apply stock splits a second time.",
+  "derived_ohlc_limit": "Adjusted OHLC is an algebraic rescaling using the daily close adjustment factor, not observed executable historical quotes.",
+  "rights_note": "Source prices are retained for the user's private academic analysis; no public redistribution or licensing permission is inferred from API access."
+}

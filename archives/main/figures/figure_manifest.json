@@ -1,0 +1,33 @@
+{
+  "generator": "scripts/plot_primary_effects.py",
+  "matplotlib_version": "3.10.8",
+  "source": {
+    "path": "saved_statistics/aggregate_effects.csv",
+    "sha256": "6e6d3d17d50dffcdfd927fb610d0fa1b9e6e1f3883408858cc8ead0cc1c6c9c7"
+  },
+  "source_rows": 8,
+  "point_and_interval_conversion": "100 times saved values; no display rounding before plotting",
+  "marker_rule": "Asterisk iff saved HolmP < 0.05; family size must equal 12",
+  "new_inference_performed": false,
+  "common_x_limits_pp": [
+    -2.0,
+    3.0
+  ],
+  "outputs": {
+    "figure1_primary_increments.png": {
+      "sha256": "9250d6de8657bd70d92a1cf8baf900b3a21aea6d4b66fdd0cbbac940339c477c"
+    },
+    "figure1_primary_increments.pdf": {
+      "sha256": "e917722d984739ff2d55f29f2f5f340f32d7a5781a552132b427902529f16b09"
+    },
+    "figure1_primary_increments.svg": {
+      "sha256": "284c2f0b1245d80f8378b92f28fa087a824177508cf8c82454cacbf1464e2791"
+    },
+    "figure1_primary_increments_caption.txt": {
+      "sha256": "db130e0756c409f66cf231673ff5e9e034752ed4b46c9e6f37434ed65259ebd4"
+    },
+    "figure1_primary_increments_source.csv": {
+      "sha256": "e91ecd5783eca3ae1c57275a46c6b1735158fa8bde0fc008d5da726e48858673"
+    }
+  }
+}

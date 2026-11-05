@@ -1,0 +1,1010 @@
+{
+  "format_version": 2,
+  "scope": "Study source, input data snapshot, saved predictions and statistics, tables and figures.",
+  "files": {
+    "data/raw/AAPL_raw_2016_2026.csv": {
+      "sha256": "45c4d8fc8029c726e5f10a588f48e943939e5d51c640b8b50cc6cf00dd0b948d",
+      "bytes": 143519
+    },
+    "data/raw/NVDA_raw_2016_2026.csv": {
+      "sha256": "d7b0ecf5bc6137f2b64a3d01aa3dcdfd9b6fe86c8c6a9214fdc6cbabb99bdb01",
+      "bytes": 142657
+    },
+    "data/raw/TSLA_raw_2016_2026.csv": {
+      "sha256": "94ff115f6b0f7aa98546d3876e3524a6d9cd1089f775c557c7ac6948b343e647",
+      "bytes": 147652
+    },
+    "figures/figure1_primary_increments.pdf": {
+      "sha256": "e917722d984739ff2d55f29f2f5f340f32d7a5781a552132b427902529f16b09",
+      "bytes": 25008
+    },
+    "figures/figure1_primary_increments.png": {
+      "sha256": "9250d6de8657bd70d92a1cf8baf900b3a21aea6d4b66fdd0cbbac940339c477c",
+      "bytes": 165607
+    },
+    "figures/figure1_primary_increments.svg": {
+      "sha256": "284c2f0b1245d80f8378b92f28fa087a824177508cf8c82454cacbf1464e2791",
+      "bytes": 73721
+    },
+    "figures/figure1_primary_increments_caption.txt": {
+      "sha256": "db130e0756c409f66cf231673ff5e9e034752ed4b46c9e6f37434ed65259ebd4",
+      "bytes": 1098
+    },
+    "figures/figure1_primary_increments_source.csv": {
+      "sha256": "e91ecd5783eca3ae1c57275a46c6b1735158fa8bde0fc008d5da726e48858673",
+      "bytes": 1648
+    },
+    "figures/figure_manifest.json": {
+      "sha256": "56aaef6196734a7af312a2d849d7ab49cf8125451ab1601acbdeb82f9ad82784",
+      "bytes": 1207
+    },
+    "requirements_figures.txt": {
+      "sha256": "12a0a7bc6e1b1254c2f593a250e6ccff4dbd3cf0b27d6819696a9db86f4e530d",
+      "bytes": 19
+    },
+    "research/cross_industry/.gitignore": {
+      "sha256": "23532b01939883d6507630ebfb3f72ec2de88376f25341ea614f63288365f4d1",
+      "bytes": 38
+    },
+    "research/cross_industry/README.md": {
+      "sha256": "9459ba77818187621f20d631f756208dc04c3edce6a85dc16635f3f58240ba4f",
+      "bytes": 2837
+    },
+    "research/cross_industry/build_data_report.py": {
+      "sha256": "433da5a2872fc805a354b71cdababf41bb233b0d666dbd912e38d0b791d03ba7",
+      "bytes": 9600
+    },
+    "research/cross_industry/corporate_action_sources.json": {
+      "sha256": "77a9f1cb941d8a157cf8b1d1785a8578712526f42cdea25603fd3cb86846ae3f",
+      "bytes": 2905
+    },
+    "research/cross_industry/data_readiness.json": {
+      "sha256": "1534ad240ca120e07bc8b317c8c38a9b0472dc272f757b99b698fd77c3054c2c",
+      "bytes": 1776
+    },
+    "research/cross_industry/fetch_data.py": {
+      "sha256": "cd5f4514f3c0c3e12499fdbd5ae1b411298ecf6c084dea65fcd2e01877e2db14",
+      "bytes": 20177
+    },
+    "research/cross_industry/freeze_manifest.json": {
+      "sha256": "27a625b45bb04349afedfe04b1632331981d176a0d6a0e20437979c01a9f79bf",
+      "bytes": 29551
+    },
+    "research/cross_industry/methodology_notes.md": {
+      "sha256": "2bbbde8cbb8c8ce50f35d79da478d87018ad2f0b320aae3153c336e843be8997",
+      "bytes": 7245
+    },
+    "research/cross_industry/newaudit/AAPL.audit.json": {
+      "sha256": "ef6cb98f1de5c7bc04a4769ac140001382b31aa932dfb08ac682c98da77f5a09",
+      "bytes": 506
+    },
+    "research/cross_industry/newaudit/AAPL.provenance.json": {
+      "sha256": "bce30a176da6dd3bd512473f932e3abe6890ce1924ad47b091b29c6688583d7d",
+      "bytes": 1808
+    },
+    "research/cross_industry/newaudit/AMGN.audit.json": {
+      "sha256": "f4db9dd9affca63f6e559f0f1a2e86d5ef419d79eb0f77d48154ee45e157bb80",
+      "bytes": 444
+    },
+    "research/cross_industry/newaudit/AMGN.provenance.json": {
+      "sha256": "f03479ae181343e7f1e83db9c0ddf796641fb2dd92a4a634ad7d9f2f6be6be38",
+      "bytes": 1808
+    },
+    "research/cross_industry/newaudit/AMT.audit.json": {
+      "sha256": "fafc3334399da301ef59c0c9b723ca489a232cc813294ccd64f6cce8fdcdfce7",
+      "bytes": 443
+    },
+    "research/cross_industry/newaudit/AMT.provenance.json": {
+      "sha256": "8f1bd0e088b96ccb2e3ab16fe6a0577bcb2502dfd0e3511bdfa903a5f1175f45",
+      "bytes": 1835
+    },
+    "research/cross_industry/newaudit/AMZN.audit.json": {
+      "sha256": "51e173659383189a3fe138e913893d80f157e26019b69b07cd286ce72ce217c8",
+      "bytes": 506
+    },
+    "research/cross_industry/newaudit/AMZN.provenance.json": {
+      "sha256": "7178941bd99958d16d41d9c07f0a14cd851c5eb58c464de994e571c3106a1e18",
+      "bytes": 1819
+    },
+    "research/cross_industry/newaudit/CAT.audit.json": {
+      "sha256": "c5382e9213d949e2eef93b0a3497d752f40cb5cfd8849be6826d00d1a8c0bae9",
+      "bytes": 443
+    },
+    "research/cross_industry/newaudit/CAT.provenance.json": {
+      "sha256": "e87081b7d61e30130fe6b4e7cec7fc6be18b50e5efb6fc10566491e3ba94d606",
+      "bytes": 1812
+    },
+    "research/cross_industry/newaudit/CSCO.audit.json": {
+      "sha256": "b458bdffa86aa389bf57196a50177cbaedcd1fc91bfcb352bd0385011aaa0e1d",
+      "bytes": 444
+    },
+    "research/cross_industry/newaudit/CSCO.provenance.json": {
+      "sha256": "e479b656a0fbbfba8bcf8abc6e436bd192db1cfd3c07338c26cff1083690c483",
+      "bytes": 1826
+    },
+    "research/cross_industry/newaudit/CVX.audit.json": {
+      "sha256": "c86019fdc88dfc47c8815502f0065aa17bbd5584f53565674f6540e6a472fe60",
+      "bytes": 443
+    },
+    "research/cross_industry/newaudit/CVX.provenance.json": {
+      "sha256": "e4742fa4aac4be8a3f56702d5e515dbd2437486c30fde7e566009505fecbaeb2",
+      "bytes": 1817
+    },
+    "research/cross_industry/newaudit/FCX.audit.json": {
+      "sha256": "f5a1571986681d141cfbed3fd4a16901cd56372311adea1bec40cb460082265f",
+      "bytes": 443
+    },
+    "research/cross_industry/newaudit/FCX.provenance.json": {
+      "sha256": "a750cf434ecdf23e2dbbd0a1d45bc8bc1fa91b5967c0f94d21b5891456d1e561",
+      "bytes": 1821
+    },
+    "research/cross_industry/newaudit/GOOGL.audit.json": {
+      "sha256": "65ad31151219c4f6f037fdaf824aa5e7dbc281e85600aa46aadb6be844c550a1",
+      "bytes": 507
+    },
+    "research/cross_industry/newaudit/GOOGL.provenance.json": {
+      "sha256": "590ccfe0638194f5113a621ca81491bb170b87b55d287deaac7ad5d3c9d221a9",
+      "bytes": 1821
+    },
+    "research/cross_industry/newaudit/GS.audit.json": {
+      "sha256": "85a8e9185dbe496cfd6d0b2b9a663b40d90b388b798a135c805017e8a9ede60e",
+      "bytes": 442
+    },
+    "research/cross_industry/newaudit/GS.provenance.json": {
+      "sha256": "cc16713b2bb640ebc804553aa99210f01909e7b57f89195127654440d7f5b456",
+      "bytes": 1832
+    },
+    "research/cross_industry/newaudit/HD.audit.json": {
+      "sha256": "eebe8cd8928f53d561293a7a49b9bc82d62719fbdc271e0e0a2c1566afa2f9cd",
+      "bytes": 442
+    },
+    "research/cross_industry/newaudit/HD.provenance.json": {
+      "sha256": "5fc0ee9b27f30530d9f6513e4c0be740454620ee25ad479bea79ff313449cbb6",
+      "bytes": 1814
+    },
+    "research/cross_industry/newaudit/JPM.audit.json": {
+      "sha256": "8210bb3e714a46524076d83926bc14cb4697828b1dc1ca3f67ba88b2ec887b59",
+      "bytes": 443
+    },
+    "research/cross_industry/newaudit/JPM.provenance.json": {
+      "sha256": "83442779ec763ef774c70318be8564eb02e6c62d51901498afcba25a68cfeed7",
+      "bytes": 1819
+    },
+    "research/cross_industry/newaudit/KO.audit.json": {
+      "sha256": "77cd4f812c7189f0cd0958eefa307c03eb4b364d49e199b77e8fb18357b98346",
+      "bytes": 442
+    },
+    "research/cross_industry/newaudit/KO.provenance.json": {
+      "sha256": "f4599559f618c172b7c93fe330b4dd54acf104d8a0b617d89cbc6457b112278b",
+      "bytes": 1817
+    },
+    "research/cross_industry/newaudit/MSFT.audit.json": {
+      "sha256": "ee96336a11c96e0a76147975c49af9b4e7b7ff448536c44ca1510b7b4a94f7e2",
+      "bytes": 444
+    },
+    "research/cross_industry/newaudit/MSFT.provenance.json": {
+      "sha256": "e6340fad8fa31465971e6495b792eb6fc28669459c5b5e82c24d8d3fffefdd4d",
+      "bytes": 1830
+    },
+    "research/cross_industry/newaudit/NEE.audit.json": {
+      "sha256": "3aa0bfb0386da2ad71464fe14392c5e64d02ecbea84ac4b53fa4a5fa2325bfbc",
+      "bytes": 505
+    },
+    "research/cross_industry/newaudit/NEE.provenance.json": {
+      "sha256": "4e4338697356c5100b08970c58aacc61edbc4d597e77afa8404a05d698757471",
+      "bytes": 1817
+    },
+    "research/cross_industry/newaudit/NVDA.audit.json": {
+      "sha256": "cc07f54db0c47dd71fb9eb5a519feab89318ad5d396bddd73c119a6667b57419",
+      "bytes": 567
+    },
+    "research/cross_industry/newaudit/NVDA.provenance.json": {
+      "sha256": "5dbedeff8b848e31f74a750fea30be3781b6a4d36c2c5a23103d14f7403f0964",
+      "bytes": 1824
+    },
+    "research/cross_industry/newaudit/PG.audit.json": {
+      "sha256": "35372ff5d56872640699bb75a0f96f8f9e3de89f7fee69bd3f1025a21ac3c57c",
+      "bytes": 442
+    },
+    "research/cross_industry/newaudit/PG.provenance.json": {
+      "sha256": "1896769dd45a719cf8d8fcb52ab0c52c5e7b978a47dafd39041672be4d2b48af",
+      "bytes": 1831
+    },
+    "research/cross_industry/newaudit/SHW.audit.json": {
+      "sha256": "ad4ce6ad9de0d50de5d2d2a777ecaa68e8e9ad72bc5bd8186a16014239e96b1b",
+      "bytes": 505
+    },
+    "research/cross_industry/newaudit/SHW.provenance.json": {
+      "sha256": "bc65a0a5075ca4b1ccc3d22a320a1196de643216f0280297aacafadd6c0a6a69",
+      "bytes": 1836
+    },
+    "research/cross_industry/newaudit/SO.audit.json": {
+      "sha256": "b717c205bbdb4fd0c695372dc7a92ade724d5c30c3dd4e81dc2cf4947c6e3fa1",
+      "bytes": 442
+    },
+    "research/cross_industry/newaudit/SO.provenance.json": {
+      "sha256": "927bbbebe2643e8d0a03d020d3ec647571db313034c9e9e556eaa7938da2e2fc",
+      "bytes": 1814
+    },
+    "research/cross_industry/newaudit/SPG.audit.json": {
+      "sha256": "29fe5487b1683df99b9975d9d2e3aaf6a6bb06226178cd8fa5a2a4aa32c43500",
+      "bytes": 443
+    },
+    "research/cross_industry/newaudit/SPG.provenance.json": {
+      "sha256": "060f591dc27ab7f2417e510244c8899fd6560150eb120f7de2265587980155ea",
+      "bytes": 1830
+    },
+    "research/cross_industry/newaudit/TSLA.audit.json": {
+      "sha256": "7baf9c52c88dd1a3f48b736796a4425413c541f36598d66ddb1fddeca4ea1dfd",
+      "bytes": 565
+    },
+    "research/cross_industry/newaudit/TSLA.provenance.json": {
+      "sha256": "6d5a8dde306cfd1a847bea5c3fa321c99add6a9c6d3a4a2a3ce5922b8bd096ba",
+      "bytes": 1810
+    },
+    "research/cross_industry/newaudit/UNH.audit.json": {
+      "sha256": "1474fa9ce76183b2db5ca1db9a71672a79196cf6e36eea8794ed58f40b2c5b76",
+      "bytes": 443
+    },
+    "research/cross_industry/newaudit/UNH.provenance.json": {
+      "sha256": "1b4ea282e722af6e4324a518aaafc5dae06f4e9f7fd9e1824df66925a210b560",
+      "bytes": 1840
+    },
+    "research/cross_industry/newaudit/UNP.audit.json": {
+      "sha256": "0d5e5013bab12d2c69b9b1e667cdabb90afca6d5031b950f0580b7d40f58295f",
+      "bytes": 443
+    },
+    "research/cross_industry/newaudit/UNP.provenance.json": {
+      "sha256": "698aa868b80f696cf884249763eef5ff37fd30a9bc7a492a22cf4d5f59a7b897",
+      "bytes": 1828
+    },
+    "research/cross_industry/newaudit/VZ.audit.json": {
+      "sha256": "3510c0809d8b88a83bfb9d11dcac7cd83410d6f946572d0d9b61b5aaabb0c8d3",
+      "bytes": 442
+    },
+    "research/cross_industry/newaudit/VZ.provenance.json": {
+      "sha256": "f581469425a3672ed650c00eec582631f717131c87ef1d3b7e913db5aece9d18",
+      "bytes": 1826
+    },
+    "research/cross_industry/newaudit/XOM.audit.json": {
+      "sha256": "3e18b85cb4d6dbffd1bb62f2863c463f54ff06480a8aabaac782e662ebf4b4be",
+      "bytes": 443
+    },
+    "research/cross_industry/newaudit/XOM.provenance.json": {
+      "sha256": "4931a8fec61342fb10353129f616b0b71c494821867e68a75638ea9f0ff7671f",
+      "bytes": 1841
+    },
+    "research/cross_industry/newaudit/data_audit.json": {
+      "sha256": "f9562276ffe4d7bd937f8a809854a7a91da670e413a53c61136df66247e3a273",
+      "bytes": 14212
+    },
+    "research/cross_industry/newaudit/design_validation.json": {
+      "sha256": "975c1cf3fc7d767a9c572e0df36025f186a07f027b8f4fc7860614cb4af5504e",
+      "bytes": 903416
+    },
+    "research/cross_industry/newaudit/independent_validation.json": {
+      "sha256": "0b9d7f706fb732c60b5170d7311a45c54ca0da39ff269090203fd9aee3e860de",
+      "bytes": 61657
+    },
+    "research/cross_industry/newaudit/prior_three_comparison.json": {
+      "sha256": "c7e475bf9ff0a9c64edd23ba5f460e13a14f620ebe44df44fb4873bb309596b4",
+      "bytes": 4562
+    },
+    "research/cross_industry/newaudit/run_started.json": {
+      "sha256": "dfec81b296e1b2146028685271d29ba1f038d310382c7f398cec5fc51c2fdcd7",
+      "bytes": 522
+    },
+    "research/cross_industry/newaudit/source_manifest.json": {
+      "sha256": "23fb2cfd45b54109ab6ee0f50413057943f52c2ad40112625276e5b2b71138f0",
+      "bytes": 49454
+    },
+    "research/cross_industry/newdata/model_inputs/AAPL.csv": {
+      "sha256": "f4efdee5df60170018f343f1d47317f82cdff0dacd2eb9fadad2baa29fe5a139",
+      "bytes": 532025
+    },
+    "research/cross_industry/newdata/model_inputs/AMGN.csv": {
+      "sha256": "68cd50863941660af54addd4437d3a5d3a097ed2e86d5cd4e9e8468a31c0dc2f",
+      "bytes": 532843
+    },
+    "research/cross_industry/newdata/model_inputs/AMT.csv": {
+      "sha256": "fde0f54cf28ee43f4154df017d4ad524f3c0919631099d0e4fcf36fa0ca52a0e",
+      "bytes": 530414
+    },
+    "research/cross_industry/newdata/model_inputs/AMZN.csv": {
+      "sha256": "3c8a3bcf8caeca9f00e61bef325f2d3c6b816cfeec1cc81328b4ad4a2b291ab7",
+      "bytes": 532702
+    },
+    "research/cross_industry/newdata/model_inputs/CAT.csv": {
+      "sha256": "dddc831f47e48775589e72367acb98834cdb7ba222be3be739d5cf4416444b2e",
+      "bytes": 528704
+    },
+    "research/cross_industry/newdata/model_inputs/CSCO.csv": {
+      "sha256": "a95475efb21d8ac2d442662453878749ed57644cfb709cb83056ebcbe898f8d5",
+      "bytes": 533821
+    },
+    "research/cross_industry/newdata/model_inputs/CVX.csv": {
+      "sha256": "e10559ddf6ec76e615e74efff84f4463942253f13896ae001bcb925cea1018c2",
+      "bytes": 532478
+    },
+    "research/cross_industry/newdata/model_inputs/FCX.csv": {
+      "sha256": "c6bf436f4264b8cabe38e031bc91006967b261c267eb49e18c228ca2682c4e84",
+      "bytes": 530988
+    },
+    "research/cross_industry/newdata/model_inputs/GOOGL.csv": {
+      "sha256": "e5a87e78a59a0d5e3288102ee425b0b1ef77a517c320d86c465a209df2e38d92",
+      "bytes": 532070
+    },
+    "research/cross_industry/newdata/model_inputs/GS.csv": {
+      "sha256": "0c07602b7fe017f0cf542235ff823180b3cd97ced47a868bfb046e68a133a52d",
+      "bytes": 529003
+    },
+    "research/cross_industry/newdata/model_inputs/HD.csv": {
+      "sha256": "0404e723a526865f33c3e26034338ed04f8d0db877c071205c704f33b010375b",
+      "bytes": 530938
+    },
+    "research/cross_industry/newdata/model_inputs/JPM.csv": {
+      "sha256": "7a3b23634d4f6e508bd84437678df26259e9207901df57d74a6595b31a93a00f",
+      "bytes": 531501
+    },
+    "research/cross_industry/newdata/model_inputs/KO.csv": {
+      "sha256": "08bf212a2e85b4e63900a76634f7cd60c9b25eec436649c857277036f00d3332",
+      "bytes": 536786
+    },
+    "research/cross_industry/newdata/model_inputs/MSFT.csv": {
+      "sha256": "1ddb3be41750733d58797aeebf162c8340402db009c385603521df26d30676cc",
+      "bytes": 531064
+    },
+    "research/cross_industry/newdata/model_inputs/NEE.csv": {
+      "sha256": "f0fa87d67d04434ec3dc31ab99c07e3f11d6ad8548493675ed8293d1321863f3",
+      "bytes": 531343
+    },
+    "research/cross_industry/newdata/model_inputs/NVDA.csv": {
+      "sha256": "edba2168151ab64a9fabf293649cfaf57be132aa37a833ca7677ecbfadc15a59",
+      "bytes": 532150
+    },
+    "research/cross_industry/newdata/model_inputs/PG.csv": {
+      "sha256": "bb433d51b1ce16655801938f7546d3af4b3d47b2fbf5d4705d1dd451ebca266e",
+      "bytes": 534224
+    },
+    "research/cross_industry/newdata/model_inputs/SHW.csv": {
+      "sha256": "1ce391cbe6380e8687ac62a1f7e9c2d7b685a32b08f61659b6bbd16ec84ec2bf",
+      "bytes": 530238
+    },
+    "research/cross_industry/newdata/model_inputs/SO.csv": {
+      "sha256": "ed4e7095579a562928f1c7519c6ab66e6dd787509eaacd2e76a975327ab35c79",
+      "bytes": 533119
+    },
+    "research/cross_industry/newdata/model_inputs/SPG.csv": {
+      "sha256": "2245457097bb94c1df79abfb65d9391d63551ebf44b8a70b419c493c4d3cf276",
+      "bytes": 531935
+    },
+    "research/cross_industry/newdata/model_inputs/TSLA.csv": {
+      "sha256": "8198148127b24c7a452b85e5c648271a8a9e2337ac9973228746970e1be39710",
+      "bytes": 532387
+    },
+    "research/cross_industry/newdata/model_inputs/UNH.csv": {
+      "sha256": "e7c72bf05d5fc869cb8a7cabf9024714f5e6fbc19ca57ac92c0dbff52b776470",
+      "bytes": 529759
+    },
+    "research/cross_industry/newdata/model_inputs/UNP.csv": {
+      "sha256": "fb54d32ecdb1a5721c6718950503f5f584642668b580c221a54862eadc64acff",
+      "bytes": 531311
+    },
+    "research/cross_industry/newdata/model_inputs/VZ.csv": {
+      "sha256": "e04be902f7f29ca7b2a12670a836e84d77606f40923d24d4d4f3c4f4a4464cc5",
+      "bytes": 536400
+    },
+    "research/cross_industry/newdata/model_inputs/XOM.csv": {
+      "sha256": "7f5f3a73481d4635240fb0ea962f63d60682533ace0c9a6a6a2d6f44867bedaf",
+      "bytes": 534323
+    },
+    "research/cross_industry/newdata/normalized/AAPL.csv": {
+      "sha256": "a64276e5448bbcd5be9c0b1ceddf6f845238a00cb4043c25a1a2393e98cbeebc",
+      "bytes": 558314
+    },
+    "research/cross_industry/newdata/normalized/AMGN.csv": {
+      "sha256": "f6d4e0c6aef0bae14d8addc4964dbeb142df592da03b6fef508099fac4aedfb8",
+      "bytes": 554869
+    },
+    "research/cross_industry/newdata/normalized/AMT.csv": {
+      "sha256": "5ee45217f0d79a6dc27dcd3fab071c6d06c9dab9adab5394e8fe44100ac75d26",
+      "bytes": 556933
+    },
+    "research/cross_industry/newdata/normalized/AMZN.csv": {
+      "sha256": "61a4290c19cdb3e9ff2201b08b3b0290d55486496f830d64f6d274d142539d66",
+      "bytes": 509704
+    },
+    "research/cross_industry/newdata/normalized/CAT.csv": {
+      "sha256": "b26ac93608c37b96eaa53fa06601715c35e22f86583660882cd302e699e6ceda",
+      "bytes": 550766
+    },
+    "research/cross_industry/newdata/normalized/CSCO.csv": {
+      "sha256": "cc5a1deeccb1859a76f38d1df364fab11b831272aaedb5d1eb57790ecf562fff",
+      "bytes": 554984
+    },
+    "research/cross_industry/newdata/normalized/CVX.csv": {
+      "sha256": "8e51e1cf4e6a84601ca9bab764f68fd346d1b2b315610575eec483ae4b25dd09",
+      "bytes": 554821
+    },
+    "research/cross_industry/newdata/normalized/FCX.csv": {
+      "sha256": "cd11e89890870fd193a44bc7be5524dfeae0d60ffecd0b32986e72e2fbcd6bf2",
+      "bytes": 558573
+    },
+    "research/cross_industry/newdata/normalized/GOOGL.csv": {
+      "sha256": "d2293f3b8e65ef358747c054e1c71b4ce80fa3771da1936aa0f14890074b1dfc",
+      "bytes": 557145
+    },
+    "research/cross_industry/newdata/normalized/GS.csv": {
+      "sha256": "64d99382bf3e65ac1dc2a43039c27897c70925efe229e154646cdb7a67a12955",
+      "bytes": 546264
+    },
+    "research/cross_industry/newdata/normalized/HD.csv": {
+      "sha256": "ae2dcffbcb60ab7a568f8e9811b2a817313f448cbd225fa653ce7b5b8c0c590a",
+      "bytes": 551316
+    },
+    "research/cross_industry/newdata/normalized/JPM.csv": {
+      "sha256": "16eaf56f943a7f36cb79aca8c2ac6e0b753beb5e87ec0c9aa396ecd787d7e267",
+      "bytes": 554756
+    },
+    "research/cross_industry/newdata/normalized/KO.csv": {
+      "sha256": "bd78dee0d0f84c21fca3991bdd1c0f9e8a9bfed758e45201576ac6e475993410",
+      "bytes": 552059
+    },
+    "research/cross_industry/newdata/normalized/MSFT.csv": {
+      "sha256": "49b043505075abb72739d6b0b65bac5d5c03e8dd7cc38589c64de68b255b04bc",
+      "bytes": 553830
+    },
+    "research/cross_industry/newdata/normalized/NEE.csv": {
+      "sha256": "c45b8d4e0d1eb2fa69fd95dc1972f7b3f491f0ecb4f08ef41d008cd7c8260681",
+      "bytes": 547641
+    },
+    "research/cross_industry/newdata/normalized/NVDA.csv": {
+      "sha256": "e9bb97d5b985fc4cb6545e7e53bcdff395f7263ba568883d87f0e03e23e798af",
+      "bytes": 563829
+    },
+    "research/cross_industry/newdata/normalized/PG.csv": {
+      "sha256": "6615021af6432f0e0853b9e4cfe101ae590eef8fa0d587a0ad030522db8d7600",
+      "bytes": 556216
+    },
+    "research/cross_industry/newdata/normalized/SHW.csv": {
+      "sha256": "99a306f4c7581cfe91ed1934dd41e760a67501617062cbe8c987525f18000f05",
+      "bytes": 555267
+    },
+    "research/cross_industry/newdata/normalized/SO.csv": {
+      "sha256": "5f8469cb79aa14929740fcdf7fab74ceaf4e6912e8aa1e4cda3bfcdcd8d38fa9",
+      "bytes": 547312
+    },
+    "research/cross_industry/newdata/normalized/SPG.csv": {
+      "sha256": "945f2aaa26a20781202304e64804286442e687a8614699064fb80817a8bbf9ba",
+      "bytes": 554531
+    },
+    "research/cross_industry/newdata/normalized/TSLA.csv": {
+      "sha256": "378d8485fc35000bdf485a0457200637eb1621dda433cd9dfef38b4f12f040d8",
+      "bytes": 516002
+    },
+    "research/cross_industry/newdata/normalized/UNH.csv": {
+      "sha256": "92f14e1cd8c63a48a74ed3adbfbea3443a1ebc274db0b1b4dbad364d06153884",
+      "bytes": 547564
+    },
+    "research/cross_industry/newdata/normalized/UNP.csv": {
+      "sha256": "c0c28e3a6ee35ac841c0d398b9fecf5b0694b8cf034820b51c072e7ecdcb8c6e",
+      "bytes": 557107
+    },
+    "research/cross_industry/newdata/normalized/VZ.csv": {
+      "sha256": "891b67e01877e29e4e99bbfe3d858afaa40b69248eb6564029c76cf6ad129cf5",
+      "bytes": 555568
+    },
+    "research/cross_industry/newdata/normalized/XOM.csv": {
+      "sha256": "2a8f1231079f5ac29cf811a8ab061e3b7f965258830f25119ae381665b6cd147",
+      "bytes": 554630
+    },
+    "research/cross_industry/newdata/source_json/AAPL.events.json": {
+      "sha256": "b0d0730bab0d0c2f5d470e0716c8cbd3e1634ad76b5a7c2f5828441e343d3f0a",
+      "bytes": 6034
+    },
+    "research/cross_industry/newdata/source_json/AAPL.json": {
+      "sha256": "3315b581c3688146fea7456ba8765edff2a6af49472f15065b223b03cf91e915",
+      "bytes": 277968
+    },
+    "research/cross_industry/newdata/source_json/AAPL.metadata.json": {
+      "sha256": "7c636f26f3b8c807b2c8edcacd261a45aef570d65c0333427326d87000fa60bd",
+      "bytes": 527
+    },
+    "research/cross_industry/newdata/source_json/AMGN.events.json": {
+      "sha256": "4d870426c4fda4c22c8e243ca5da2f4889896dff2fc3d00168996debd05518ff",
+      "bytes": 5797
+    },
+    "research/cross_industry/newdata/source_json/AMGN.json": {
+      "sha256": "3ebb089bd5018ff2b7d63922246afc50ccba6ee58d88caf46feb3aa37842b2a1",
+      "bytes": 273501
+    },
+    "research/cross_industry/newdata/source_json/AMGN.metadata.json": {
+      "sha256": "3b4379c5a523c4503204b8a3384fd30625c7ab2b67d861cebb02e1077d6c6635",
+      "bytes": 527
+    },
+    "research/cross_industry/newdata/source_json/AMT.events.json": {
+      "sha256": "aa5921ba4ef309789379d1c9a91d387a632e8aba46144ab97812192417f23657",
+      "bytes": 5794
+    },
+    "research/cross_industry/newdata/source_json/AMT.json": {
+      "sha256": "f91d285e6cdd63ae44fcaad188c7466963002e63bebe93eaefd49c4719a371c3",
+      "bytes": 275217
+    },
+    "research/cross_industry/newdata/source_json/AMT.metadata.json": {
+      "sha256": "ebb2e27aa56e4652bf47735462304002410b68954743376789c4fbbcd2c77173",
+      "bytes": 524
+    },
+    "research/cross_industry/newdata/source_json/AMZN.events.json": {
+      "sha256": "c476ec1b4d1c23edc346d3023e736addfe0e8fe420a54a43ffc5bd79d7575d33",
+      "bytes": 202
+    },
+    "research/cross_industry/newdata/source_json/AMZN.json": {
+      "sha256": "1dddc35d9dd0d3065304b49e1fce4b76887259c3a7d6d7c3c8facfbde5b70a1d",
+      "bytes": 273777
+    },
+    "research/cross_industry/newdata/source_json/AMZN.metadata.json": {
+      "sha256": "3dd9bbc515ce3d15787ae64b88f6fef21f7c4d33ab9509e8a256c1aa1441c247",
+      "bytes": 527
+    },
+    "research/cross_industry/newdata/source_json/CAT.events.json": {
+      "sha256": "32ccdfa78cbc01a27e8059848135a63db4d82a6e47d96dcae0a998ee9c90c953",
+      "bytes": 5795
+    },
+    "research/cross_industry/newdata/source_json/CAT.json": {
+      "sha256": "d0d9c17ac0f8c5f738ab649aa4af9d0759f0c6f23ad04b47234d5fb95193c31f",
+      "bytes": 270662
+    },
+    "research/cross_industry/newdata/source_json/CAT.metadata.json": {
+      "sha256": "cbca681e33c3110aa0e8a65c8c09b0092dc1cc76e0188961ba20fcd143c31a64",
+      "bytes": 524
+    },
+    "research/cross_industry/newdata/source_json/CSCO.events.json": {
+      "sha256": "f9a62a73fbe65840389f9d58293a07d92753c27928a3cdecf04f3f2b758e7785",
+      "bytes": 5799
+    },
+    "research/cross_industry/newdata/source_json/CSCO.json": {
+      "sha256": "6869c2597b19a8aaf641e048bbfdf4d825887ae4fccb3d37e58d2a02718e8eaa",
+      "bytes": 276804
+    },
+    "research/cross_industry/newdata/source_json/CSCO.metadata.json": {
+      "sha256": "047d1efbda3c4624da21431cb3412b8267a0c6da2e89ce542964bd30f8218915",
+      "bytes": 527
+    },
+    "research/cross_industry/newdata/source_json/CVX.events.json": {
+      "sha256": "6d383c55f345f0b0b7a05ee85d1d311a65305cd61297d64b65eaddf40fd2ccc7",
+      "bytes": 5803
+    },
+    "research/cross_industry/newdata/source_json/CVX.json": {
+      "sha256": "7e4e7df014ce75ccc86fe5e9a8376e7965bb3ad270e4bdf73b5e479a851ec124",
+      "bytes": 277068
+    },
+    "research/cross_industry/newdata/source_json/CVX.metadata.json": {
+      "sha256": "d78fc43868a82acdfa5d45d9c0660b4c1175fde72f4885e1434b0c0952b4ef44",
+      "bytes": 524
+    },
+    "research/cross_industry/newdata/source_json/FCX.events.json": {
+      "sha256": "510ff94101a927ad26c401828af97e2b36403f3408f42f623f1b6dc55c727421",
+      "bytes": 4356
+    },
+    "research/cross_industry/newdata/source_json/FCX.json": {
+      "sha256": "f7b7dc5fb9c659ddce95de86109c351bf8a68222b2b6609abc685c4ced909e22",
+      "bytes": 278489
+    },
+    "research/cross_industry/newdata/source_json/FCX.metadata.json": {
+      "sha256": "b66eab146b3847f1717e3089de311830b7aef462e9964df99c7c04780413887d",
+      "bytes": 524
+    },
+    "research/cross_industry/newdata/source_json/GOOGL.events.json": {
+      "sha256": "c75f8e2b434b8207a132738f662b7ee4739a72e50e33cdf29deceb73fa347f32",
+      "bytes": 1503
+    },
+    "research/cross_industry/newdata/source_json/GOOGL.json": {
+      "sha256": "e19209176b0f19b0770383d3f0a2d6a33711a77a94f866d2bfb71bc3ee9b4e38",
+      "bytes": 276440
+    },
+    "research/cross_industry/newdata/source_json/GOOGL.metadata.json": {
+      "sha256": "7e3c11ddefa65bc85c838c1ea97c1a16236dbaf3e99107699dc12ddb1f4c7b84",
+      "bytes": 530
+    },
+    "research/cross_industry/newdata/source_json/GS.events.json": {
+      "sha256": "9ce5746b85312cc79e3e4922c5fcddbe7f7853abb96b2449cf8700fbb865315c",
+      "bytes": 5783
+    },
+    "research/cross_industry/newdata/source_json/GS.json": {
+      "sha256": "0bdd6e1685985abb392b4193a203d62975e8d1bae02fddd47a92668a7ab34d22",
+      "bytes": 266942
+    },
+    "research/cross_industry/newdata/source_json/GS.metadata.json": {
+      "sha256": "bcbc01b33ec8d90342d57144f974aa34acc29c9824818100216f6731171aedd3",
+      "bytes": 521
+    },
+    "research/cross_industry/newdata/source_json/HD.events.json": {
+      "sha256": "045d063d31eb6868fdab10f458c0670147c7cd8e70c0f39e8572a2225921c6cc",
+      "bytes": 5791
+    },
+    "research/cross_industry/newdata/source_json/HD.json": {
+      "sha256": "49e2077db310fa74243013a68534056d060a6f35500cabdb17d2d89b2e84fe4a",
+      "bytes": 270828
+    },
+    "research/cross_industry/newdata/source_json/HD.metadata.json": {
+      "sha256": "c16327c972ff76963c3f6eb2ae77e6e47a3a301a1de5c9adecd2ea3b909d1e47",
+      "bytes": 521
+    },
+    "research/cross_industry/newdata/source_json/JPM.events.json": {
+      "sha256": "095bb2523d957acc240c537119891c0a1dd41a0c2fd705a8a0446ee9b84de4b5",
+      "bytes": 5775
+    },
+    "research/cross_industry/newdata/source_json/JPM.json": {
+      "sha256": "9ceae5d46e10e5b5382338178c19f64951ae4a1a94c8bd4c96a14966b9fc330e",
+      "bytes": 275862
+    },
+    "research/cross_industry/newdata/source_json/JPM.metadata.json": {
+      "sha256": "6e212b08d282587261d0f69dd36805af35cdbda45fd017622035c1cd027a6887",
+      "bytes": 524
+    },
+    "research/cross_industry/newdata/source_json/KO.events.json": {
+      "sha256": "adca5ea63e220a15c531ecda45872c56409b6d228b31ba899bb40d23c44a82bd",
+      "bytes": 5803
+    },
+    "research/cross_industry/newdata/source_json/KO.json": {
+      "sha256": "40942413bf458106b4ef041d6984f3903829940fdf456edc56230f79a6c2e4ca",
+      "bytes": 274596
+    },
+    "research/cross_industry/newdata/source_json/KO.metadata.json": {
+      "sha256": "f1a34358b7cf8fac6e1fb88be2065e23f7feea2339b596f2ff93c70150d26270",
+      "bytes": 521
+    },
+    "research/cross_industry/newdata/source_json/MSFT.events.json": {
+      "sha256": "a03a810166fad88f5d01518ab2cf12c7ccdfba3b5117c6d8d274ec83207c16e5",
+      "bytes": 5803
+    },
+    "research/cross_industry/newdata/source_json/MSFT.json": {
+      "sha256": "8dc9f35707e8d8bc77dbd4d24e7de39cce106f3b6f5a2867aff80ce76349f4d2",
+      "bytes": 274837
+    },
+    "research/cross_industry/newdata/source_json/MSFT.metadata.json": {
+      "sha256": "4c30045963e46ec2d02f6ef0c3ea0174dcf295dcde7d9ba250d9f61ea01a1120",
+      "bytes": 527
+    },
+    "research/cross_industry/newdata/source_json/NEE.events.json": {
+      "sha256": "e12c4bb1d1d6f0b33c089469e6293cf2077ad4ab3296f6193a290247a46110f3",
+      "bytes": 6054
+    },
+    "research/cross_industry/newdata/source_json/NEE.json": {
+      "sha256": "5092ff69a190086c1b9bfea8cff87533e710e9b9a8e7a0340092f30e2cdc4b8d",
+      "bytes": 271028
+    },
+    "research/cross_industry/newdata/source_json/NEE.metadata.json": {
+      "sha256": "620320122aaf6dfed47156b5a345d5005dd1e781b9e87323bcc17d9d5cbec53f",
+      "bytes": 524
+    },
+    "research/cross_industry/newdata/source_json/NVDA.events.json": {
+      "sha256": "514d7dca49c007bb10c366c5eeed675ed67e630c8c2a66556be16e4c5bb395fe",
+      "bytes": 6245
+    },
+    "research/cross_industry/newdata/source_json/NVDA.json": {
+      "sha256": "4490b4d5ba30f75410e7df129ec0d02459d6ad780464c6cca97004641b27722d",
+      "bytes": 283962
+    },
+    "research/cross_industry/newdata/source_json/NVDA.metadata.json": {
+      "sha256": "fb66e46210ca94bb293bfa64cb4d6ad71cbea7773ef939051296eb303a1ae410",
+      "bytes": 527
+    },
+    "research/cross_industry/newdata/source_json/PG.events.json": {
+      "sha256": "11c64356bc0d538dd64a0ac0667132e4ec5fdc6fae9ac0ff111a889f21d4138c",
+      "bytes": 5687
+    },
+    "research/cross_industry/newdata/source_json/PG.json": {
+      "sha256": "3092ab130a11cd729125c6a9bd9afaba52bb2c526403fc34b13085d195cb57f8",
+      "bytes": 276185
+    },
+    "research/cross_industry/newdata/source_json/PG.metadata.json": {
+      "sha256": "298a7ec959db5c2b9ff23ec076067931ec9a066460464ed59f1e9d8a4fffb268",
+      "bytes": 521
+    },
+    "research/cross_industry/newdata/source_json/SHW.events.json": {
+      "sha256": "d3999b6efe49869e5e6ef52c254df4de516277ceaf3d523d4374f2725c561d54",
+      "bytes": 6066
+    },
+    "research/cross_industry/newdata/source_json/SHW.json": {
+      "sha256": "b9b2dacb0df3dbfed2e2772847d7f3b56d0aa9a024fed31ba17587ddf953e9a9",
+      "bytes": 274932
+    },
+    "research/cross_industry/newdata/source_json/SHW.metadata.json": {
+      "sha256": "6a3cfcb7328732d45bd4ac559adb49113b476606c0866325f8071bc61c012166",
+      "bytes": 524
+    },
+    "research/cross_industry/newdata/source_json/SO.events.json": {
+      "sha256": "7f96ce80fa47faef4f43ef2c914067c3edd78432c090da03469a69380dabb007",
+      "bytes": 5795
+    },
+    "research/cross_industry/newdata/source_json/SO.json": {
+      "sha256": "40825e3037ab13606042e8f78db6a527f1fbceed52450095e215272d44289d20",
+      "bytes": 270552
+    },
+    "research/cross_industry/newdata/source_json/SO.metadata.json": {
+      "sha256": "b3b74029efffd26ce656ea2fb554e90daea1916719791a578425c19213d81595",
+      "bytes": 521
+    },
+    "research/cross_industry/newdata/source_json/SPG.events.json": {
+      "sha256": "5cd21f37b78698b30552cc45613b5f648fdf5baf5ec5b8f81bec26ebbd4f634b",
+      "bytes": 5780
+    },
+    "research/cross_industry/newdata/source_json/SPG.json": {
+      "sha256": "a23ff3660c8da92dd315c8a92615966d131ee1e43f1eaf3e7677e58bb85dded2",
+      "bytes": 274348
+    },
+    "research/cross_industry/newdata/source_json/SPG.metadata.json": {
+      "sha256": "d83437917daac6991d8b775c2eab8f6fa412c22599b306c1311eeb2197728054",
+      "bytes": 524
+    },
+    "research/cross_industry/newdata/source_json/TSLA.events.json": {
+      "sha256": "f7a0a3e8e3f8fadb06e872db1dd4fe7f824e9616e85af9f5b3c00ff38bdf0780",
+      "bytes": 397
+    },
+    "research/cross_industry/newdata/source_json/TSLA.json": {
+      "sha256": "fd01d0878e90d4de07c1d4f385a3821f1dc8cdf47934be61f6e40c59c416a5a8",
+      "bytes": 277710
+    },
+    "research/cross_industry/newdata/source_json/TSLA.metadata.json": {
+      "sha256": "5d21f3270fa487ab4d9af00e6fe09d4595a8293ed3774b1ff8a2cc74801df1a0",
+      "bytes": 527
+    },
+    "research/cross_industry/newdata/source_json/UNH.events.json": {
+      "sha256": "b8ad8deb4788011425460ab38a8947302f2861a8141663cc59ceb217a667466d",
+      "bytes": 5798
+    },
+    "research/cross_industry/newdata/source_json/UNH.json": {
+      "sha256": "1748826605ebec123741540a4c03703ca3e2d4adea1e9c4d7d26ed2dc7e33f0f",
+      "bytes": 268002
+    },
+    "research/cross_industry/newdata/source_json/UNH.metadata.json": {
+      "sha256": "b71430ae3fa507f111178e0ec76e33caecb1e42f06d1164b0bd44e08164085b4",
+      "bytes": 524
+    },
+    "research/cross_industry/newdata/source_json/UNP.events.json": {
+      "sha256": "7ae268536f453dcbe08c783ca48712e93664568676835e6d95a7952f1d76af03",
+      "bytes": 5797
+    },
+    "research/cross_industry/newdata/source_json/UNP.json": {
+      "sha256": "eb52449eb9ebd683bbbf4dd81f467162f08802516aab8373a4cc61ec81705a21",
+      "bytes": 276048
+    },
+    "research/cross_industry/newdata/source_json/UNP.metadata.json": {
+      "sha256": "f75f0f370291b18c3749dc62a1845baa529dffc04eafce2af77eed50b9de6a61",
+      "bytes": 524
+    },
+    "research/cross_industry/newdata/source_json/VZ.events.json": {
+      "sha256": "a147990b740bb50c51f84ebff823fb52d61ef3e8c787b81fc6d8bcdb29e13373",
+      "bytes": 5833
+    },
+    "research/cross_industry/newdata/source_json/VZ.json": {
+      "sha256": "462bd25119a57db1fb69df64579753c8080e53952e697438d0bc380653b53e29",
+      "bytes": 276533
+    },
+    "research/cross_industry/newdata/source_json/VZ.metadata.json": {
+      "sha256": "028c50e0df18004f14c94ce6868b2dc6999139ecddef1e6f092ceb4d444a1460",
+      "bytes": 521
+    },
+    "research/cross_industry/newdata/source_json/XOM.events.json": {
+      "sha256": "c9924a6bcde344f3df652626244a42a767d9dece376cd38318de79d5978e8533",
+      "bytes": 5803
+    },
+    "research/cross_industry/newdata/source_json/XOM.json": {
+      "sha256": "0e1c1bc014c319c953770dea2e5df392333a0a6afc13ecdca7653174dc831d1f",
+      "bytes": 275917
+    },
+    "research/cross_industry/newdata/source_json/XOM.metadata.json": {
+      "sha256": "e9efb4fe96aa6543d3c6ff3e7f074270fb8e34fa9da33d3954ca46bc72c54527",
+      "bytes": 524
+    },
+    "research/cross_industry/package_results.py": {
+      "sha256": "03144a36eabe1e98a81fbd81e9cdc3304557ebb14c1f5a5f6876b617fdf27b96",
+      "bytes": 2906
+    },
+    "research/cross_industry/prepare_inputs.py": {
+      "sha256": "dbe5ed0159ac0da36534cabbf46e67df18edb1f64c19f37975426fe12a2bb5b3",
+      "bytes": 17314
+    },
+    "research/cross_industry/protocol.json": {
+      "sha256": "bb3e2abe3301ca457d23404ddebacefe8c46794968ab4111865726d69702d9ac",
+      "bytes": 17607
+    },
+    "research/cross_industry/requirements.txt": {
+      "sha256": "498d1a6f1145645e257cbaa586386f5795af511a5d58e7005bb1c7b008811845",
+      "bytes": 117
+    },
+    "research/cross_industry/run_experiment.py": {
+      "sha256": "4b78d91b3ce3e57969f7b337e411e4886a0f01dc449b45d73e4f517fa4b97067",
+      "bytes": 25090
+    },
+    "research/cross_industry/sample_manifest.json": {
+      "sha256": "75059e687bc2949bd87fc0e5ec39197a8da689007697401ac5ccc4872d3c1b8e",
+      "bytes": 3794
+    },
+    "research/cross_industry/summarize_experiment.py": {
+      "sha256": "c824d396676793a67e8957db60fe746cf41633e4c61e4de050b5b0fa5ced22b8",
+      "bytes": 28120
+    },
+    "research/cross_industry/test_run_experiment.py": {
+      "sha256": "7900e25450a8465e53443cd3066ad854a5d74170503a3e9ded044e322bb81be4",
+      "bytes": 4963
+    },
+    "research/cross_industry/test_statistics.py": {
+      "sha256": "5074784d6b539998d0fc5d380c317ccd26ff5d35fab964c772b1efadc6481e3c",
+      "bytes": 5521
+    },
+    "research/cross_industry/validate_data.py": {
+      "sha256": "9b58b80c970d269b49d2d7f05e4242128a602c71f4ad12529a1380cb10e4e90c",
+      "bytes": 13410
+    },
+    "research/cross_industry/validate_experiment.py": {
+      "sha256": "ed5f771912dff9d93c771f5de1497072f35b284437aeaabca1c0cbddd3f0b977",
+      "bytes": 25830
+    },
+    "saved_run/all_predictions.csv": {
+      "sha256": "74796016e7b5858d96ef490c897fdd82f9d6314a3db06d121a136835e3dacbb8",
+      "bytes": 33651984
+    },
+    "saved_run/context_predictions.csv": {
+      "sha256": "d005c36b81be012237c4d248397ee65af9184b68fc836025bd55e1ea6fbd1f2b",
+      "bytes": 8733290
+    },
+    "saved_run/independent_experiment_validation.json": {
+      "sha256": "62697ae8ae1ef72159f7b938b73863c75c04250f88ce0e65e9ba5f7f160b4954",
+      "bytes": 654
+    },
+    "saved_run/pilot_validation.json": {
+      "sha256": "8c96d913de134130466e2c2f8837f51c01a45dcc7b3dc744272708f99857de9f",
+      "bytes": 407
+    },
+    "saved_run/run_manifest.json": {
+      "sha256": "aa97c3a4324723788a7456f6a01b5f2230fc98d9f70f296edf3f82ec01c1cfeb",
+      "bytes": 1655
+    },
+    "saved_run/run_summary.json": {
+      "sha256": "c7eb29bc5218aff8408792829b5408d2c08480694a1521265fdeb251e05bf8fa",
+      "bytes": 855
+    },
+    "saved_statistics/aggregate_effects.csv": {
+      "sha256": "6e6d3d17d50dffcdfd927fb610d0fa1b9e6e1f3883408858cc8ead0cc1c6c9c7",
+      "bytes": 24020
+    },
+    "saved_statistics/aggregate_scores.csv": {
+      "sha256": "fd98e97628dee5efc75228f553ee696c1f2e07498b4670676310ea8d693d906d",
+      "bytes": 12285
+    },
+    "saved_statistics/asset_effects.csv": {
+      "sha256": "ed953558da81c548548168fa0a9636c02c04112f4151dbe11961af8fba9cd730",
+      "bytes": 181487
+    },
+    "saved_statistics/asset_scores.csv": {
+      "sha256": "e4567e861832a26fb56ffdaa73d37a76b47bec71a0456d2968d1c8cf27fc0b1f",
+      "bytes": 88597
+    },
+    "saved_statistics/bootstrap_effects_audit_block10.npz": {
+      "sha256": "a4b186a93e700b3e1c3581159ea4e7281c5f3c8276725749cf643e6f2214f15f",
+      "bytes": 1344449
+    },
+    "saved_statistics/bootstrap_effects_audit_block20.npz": {
+      "sha256": "4a50ba6a7f4f3a2beee4fe56bf5450f55b6c717f9ee843f4ac1f67c61941c96c",
+      "bytes": 2685004
+    },
+    "saved_statistics/bootstrap_effects_audit_block40.npz": {
+      "sha256": "b420b87193d4625741190cd0619003e357fac7915fc56de695592c8f67c11309",
+      "bytes": 1343834
+    },
+    "saved_statistics/bootstrap_effects_development_block10.npz": {
+      "sha256": "a2365d5bec81c590c902aa7f5defeb508f8ac84c056bc1f5a6c6b68985b7d694",
+      "bytes": 1520108
+    },
+    "saved_statistics/bootstrap_effects_development_block20.npz": {
+      "sha256": "6178eb730be6f61daacf8b7d4986837ad4f77600be02a8bd07bf80be1deb1972",
+      "bytes": 3036442
+    },
+    "saved_statistics/bootstrap_effects_development_block40.npz": {
+      "sha256": "0ee8d9b0f7227460f2ae11e05942639e0867c143e96213201b65a1bb39aaf038",
+      "bytes": 1519331
+    },
+    "saved_statistics/context_scores.csv": {
+      "sha256": "464d019ccaedfd4a94108bf0acbfa64b4987d07dae5a03cb79717a61d7ac5c5b",
+      "bytes": 19819
+    },
+    "saved_statistics/draw_indices_audit_block10.npz": {
+      "sha256": "bbd5845af43ca6ca7a9d3a89d39e2da9848b1dc1045ffe5e58ca6f26e348b5dd",
+      "bytes": 93620
+    },
+    "saved_statistics/draw_indices_audit_block20.npz": {
+      "sha256": "0947a7a4e34db34f04625899ca3ee84a513e94affa06f2926aeb52c0cff4e8b0",
+      "bytes": 110654
+    },
+    "saved_statistics/draw_indices_audit_block40.npz": {
+      "sha256": "af5abc93a56044bd3df9609befbf41574129bd6ebe4c6db107b010123f52529a",
+      "bytes": 37266
+    },
+    "saved_statistics/draw_indices_development_block10.npz": {
+      "sha256": "ca0bbb5ed2bd18f77bae524789f84b65b1991e16d584fb4774a83a22fcb8b9f7",
+      "bytes": 339804
+    },
+    "saved_statistics/draw_indices_development_block20.npz": {
+      "sha256": "e9f492c8d52ebdf659b5e2b70d0a4ea0f9de05a60663e7d8d921fd696f19cca3",
+      "bytes": 435798
+    },
+    "saved_statistics/draw_indices_development_block40.npz": {
+      "sha256": "337646eb1fb803322c6ed0351050e5ccb64b95ba8b4562e15cecfbdede4c407b",
+      "bytes": 139155
+    },
+    "saved_statistics/metadata.json": {
+      "sha256": "80ab2ec4671cba301119c931afbd3f9ec764c225bf81d1935b9991c771add59f",
+      "bytes": 8724
+    },
+    "scripts/plot_primary_effects.py": {
+      "sha256": "a3b9066219bee8353e86422b3848ae0bb4317e68fd958ea3962ff87832b225b1",
+      "bytes": 7665
+    },
+    "scripts/rebuild_paper_tables.py": {
+      "sha256": "268741f04aed9e3faf8040567aff90b1721f1d30215c7432e27673f0f7ecea64",
+      "bytes": 17259
+    },
+    "scripts/replay_saved_statistics.py": {
+      "sha256": "0f9106065391cbcf441f5088f6c732bf15ec04e5e966efb976416d4c8ac02836",
+      "bytes": 12733
+    },
+    "scripts/verify_package.py": {
+      "sha256": "4fc2cfd5efe117110f051218a041a53e00b13f6df8bd3cfbd71fd61eb6f1ae90",
+      "bytes": 1224
+    },
+    "scripts/verify_recovered_inputs.py": {
+      "sha256": "6259f69afc6719df30f6f8b7ea9e7099df5de32f5bc327d6da65abceb7760928",
+      "bytes": 17601
+    },
+    "tables/table_01_sample.csv": {
+      "sha256": "927196ce791fa8688657c93c8510b55fb65f8052d9e696931e679b82089c081d",
+      "bytes": 432
+    },
+    "tables/table_02_temporal_folds.csv": {
+      "sha256": "e306e5084b6acf44ec400f45a7568787a75309dfc82afe76cb0f2a5dfd133c4e",
+      "bytes": 462
+    },
+    "tables/table_03_baselines.csv": {
+      "sha256": "d3a987614e0e18c4cdc86b23f9c86fdbc18923339608f7863c8fde6cf0846473",
+      "bytes": 580
+    },
+    "tables/table_04_primary_increments.csv": {
+      "sha256": "265a3f14da44e5af7a46ec19db6b0d31db04ad6575300fa0b57531cf8da083e9",
+      "bytes": 928
+    },
+    "tables/table_05_label_contrasts.csv": {
+      "sha256": "8e5c16fdf6a17320e3e0bb0adfd77705d1635bb137359d37ac1d2d87a9356f32",
+      "bytes": 516
+    },
+    "tables/table_06_secondary_controls.csv": {
+      "sha256": "7eb5e6db7b1dc65825313acc27be24a963cc469e7ec7459ea622b73daa77a232",
+      "bytes": 578
+    },
+    "tables/table_S1_all_reporting_sets.csv": {
+      "sha256": "8f2b0140b3a4061479500f852de0126a5a9b29bef2337ce642629b2cdae2a91f",
+      "bytes": 5609
+    },
+    "tables/table_S2_block_sensitivity.csv": {
+      "sha256": "428431bfb6cc62a981c3463940b617750a8aa5ee650caf57b4ffe04e92817fc8",
+      "bytes": 12107
+    },
+    "tables/table_S3_asset_effects.csv": {
+      "sha256": "ed953558da81c548548168fa0a9636c02c04112f4151dbe11961af8fba9cd730",
+      "bytes": 181487
+    },
+    "tables/table_S4_source_scores.csv": {
+      "sha256": "fd98e97628dee5efc75228f553ee696c1f2e07498b4670676310ea8d693d906d",
+      "bytes": 12285
+    },
+    "tables/table_S5_context_scores.csv": {
+      "sha256": "464d019ccaedfd4a94108bf0acbfa64b4987d07dae5a03cb79717a61d7ac5c5b",
+      "bytes": 19819
+    },
+    "tables/table_manifest.json": {
+      "sha256": "f960d5343f6e4d64410ac2406928915ce1a71308d68f74398b7580f35b7e4ea5",
+      "bytes": 8180
+    }
+  }
+}

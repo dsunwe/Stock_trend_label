@@ -1,0 +1,33 @@
+{
+  "symbol": "FCX",
+  "request_url": "https://query1.finance.yahoo.com/v8/finance/chart/FCX?period1=1469145600&period2=1784764800&interval=1d&events=div%2Csplits",
+  "retrieved_utc": "2026-10-21T13:34:57.658704+00:00",
+  "http_status": 200,
+  "content_type": "application/json;charset=utf-8",
+  "source_bytes": 278489,
+  "sha256": "f7b7dc5fb9c659ddce95de86109c351bf8a68222b2b6609abc685c4ced909e22",
+  "attempts": 1,
+  "earlier_attempt_errors": [],
+  "cache_reused": true,
+  "source_path": "newdata/source_json/FCX.json",
+  "normalized_path": "newdata/normalized/FCX.csv",
+  "normalized_sha256": "cd11e89890870fd193a44bc7be5524dfeae0d60ffecd0b32986e72e2fbcd6bf2",
+  "events_path": "newdata/source_json/FCX.events.json",
+  "event_count": 30,
+  "source_meta": {
+    "currency": "USD",
+    "symbol": "FCX",
+    "exchangeName": "NYQ",
+    "fullExchangeName": "NYSE",
+    "instrumentType": "EQUITY",
+    "firstTradeDate": 805383000,
+    "exchangeTimezoneName": "America/New_York",
+    "priceHint": 2,
+    "longName": "Freeport-McMoRan Inc.",
+    "shortName": "Freeport-McMoRan, Inc."
+  },
+  "normalization": "Provider arrays copied without imputation, filtering, winsorization or row deletion; New York session dates from timestamps; adjusted OHLC = source OHLC * AdjClose/SourceClose.",
+  "source_price_interpretation": "Source OHLC and Volume are retained as delivered. Yahoo describes historical Close as split-adjusted and AdjClose as split/dividend-adjusted. Do not apply stock splits a second time.",
+  "derived_ohlc_limit": "Adjusted OHLC is an algebraic rescaling using the daily close adjustment factor, not observed executable historical quotes.",
+  "rights_note": "Source prices are retained for the user's private academic analysis; no public redistribution or licensing permission is inferred from API access."
+}

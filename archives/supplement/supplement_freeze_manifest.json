@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "protocol_path": "protocol/supplement_protocol.json",
+  "protocol_sha256": "f59eddc3ae3fcb75488beaaa36a6b201f4aef21860f303a2a0708de4fbe0599f",
+  "protocol_frozen": true,
+  "frozen_utc": "2026-10-21T19:03:53.862866+00:00",
+  "implementation_files": {
+    "code/train_l2_s_supplement.py": {
+      "sha256": "f263c92890c7ba56a258f55a5c89610acc4ce9ae286286209425e8717ff5b451",
+      "bytes": 35960
+    },
+    "code/preflight_l2_s_supplement.py": {
+      "sha256": "2ba1bc767c47d06c58db65b75cef479194119c87294a8f35a00e2a7d3a30c0fc",
+      "bytes": 418
+    },
+    "code/summarize_l2_s_supplement.py": {
+      "sha256": "e41668d6063eac5144dd6e772991ff62f0e96f0ca0be444386ca5f1e30f4f802",
+      "bytes": 35003
+    }
+  },
+  "environment": {
+    "python": "3.12.14",
+    "packages": {
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "scipy": "1.17.0",
+      "scikit-learn": "1.8.0",
+      "xgboost": "3.0.5",
+      "joblib": "1.5.3",
+      "exchange-calendars": "4.13.2"
+    }
+  },
+  "runtime_inventory_sha256": "c9224e91014c37d92e069366d9eee0a75755d789cd09aea9f19630e693fe0669",
+  "new_model_fits_performed_at_freeze": 0,
+  "research_status": "Post-hoc retrospective supplement planned after original results, frozen before any new supplemental fit; not whole-study preregistration."
+}

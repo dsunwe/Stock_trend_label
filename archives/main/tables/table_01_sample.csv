@@ -1,0 +1,12 @@
+Sector,OriginalTickers,AdditionalTickers,OriginalCount,AdditionalCount,TotalCount
+Information Technology,AAPL; NVDA,MSFT; CSCO,2,2,4
+Communication Services,,GOOGL; VZ,0,2,2
+Consumer Discretionary,TSLA,AMZN; HD,1,2,3
+Consumer Staples,,PG; KO,0,2,2
+Health Care,,UNH; AMGN,0,2,2
+Financials,,JPM; GS,0,2,2
+Industrials,,CAT; UNP,0,2,2
+Energy,,XOM; CVX,0,2,2
+Materials,,SHW; FCX,0,2,2
+Utilities,,NEE; SO,0,2,2
+Real Estate,,AMT; SPG,0,2,2

@@ -1,0 +1,23 @@
+{
+  "symbol": "TSLA",
+  "rows": 2513,
+  "first_date": "2016-07-22",
+  "last_date": "2026-07-22",
+  "first_trade_date_metadata": "2010-06-29",
+  "structural_pass": true,
+  "issues": [],
+  "descriptive_flags": [],
+  "dividend_dates": 0,
+  "split_events": [
+    {
+      "date": "2020-08-31",
+      "ratio": 5.0
+    },
+    {
+      "date": "2022-08-25",
+      "ratio": 3.0
+    }
+  ],
+  "corporate_action_verification": "Pending independent event/date and price/volume adjustment checks; event presence alone does not prove correct adjustment.",
+  "model_ready": false
+}

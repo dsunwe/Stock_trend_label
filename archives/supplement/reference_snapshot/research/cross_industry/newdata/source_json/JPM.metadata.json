@@ -1,0 +1,13 @@
+{
+  "symbol": "JPM",
+  "request_url": "https://query1.finance.yahoo.com/v8/finance/chart/JPM?period1=1469145600&period2=1784764800&interval=1d&events=div%2Csplits",
+  "retrieved_utc": "2026-10-21T13:34:39.744966+00:00",
+  "http_status": 200,
+  "content_type": "application/json;charset=utf-8",
+  "source_bytes": 275862,
+  "sha256": "9ceae5d46e10e5b5382338178c19f64951ae4a1a94c8bd4c96a14966b9fc330e",
+  "attempts": 1,
+  "earlier_attempt_errors": [],
+  "cache_reused": false,
+  "source_path": "newdata/source_json/JPM.json"
+}

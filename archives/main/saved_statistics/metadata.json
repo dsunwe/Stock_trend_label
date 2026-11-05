@@ -1,0 +1,243 @@
+{
+  "complete": true,
+  "created_utc": "2026-10-21T13:53:58.689312+00:00",
+  "protocol_sha256": "bb3e2abe3301ca457d23404ddebacefe8c46794968ab4111865726d69702d9ac",
+  "sample_sha256": "75059e687bc2949bd87fc0e5ec39197a8da689007697401ac5ccc4872d3c1b8e",
+  "freeze_manifest_sha256": "27a625b45bb04349afedfe04b1632331981d176a0d6a0e20437979c01a9f79bf",
+  "statistics_code_sha256": "c824d396676793a67e8957db60fe746cf41633e4c61e4de050b5b0fa5ced22b8",
+  "training_run_summary_sha256": "c7eb29bc5218aff8408792829b5408d2c08480694a1521265fdeb251e05bf8fa",
+  "predictions_sha256": "74796016e7b5858d96ef490c897fdd82f9d6314a3db06d121a136835e3dacbb8",
+  "context_predictions_sha256": "d005c36b81be012237c4d248397ee65af9184b68fc836025bd55e1ea6fbd1f2b",
+  "prediction_rows": 496800,
+  "metric_cells": 600,
+  "aggregate_effect_rows": 144,
+  "asset_effect_rows": 1200,
+  "context_cells": 150,
+  "bootstrap_metadata": [
+    {
+      "seed": 4774897490832871200,
+      "block_length": 20,
+      "requested_replicates": 2000,
+      "attempted_draws": 2000,
+      "rejected_draws": 0,
+      "retained_replicates": 2000,
+      "attempt_cap": 20000,
+      "dates": 1250,
+      "joint_label_cells": 50,
+      "segment_sizes": [
+        250,
+        250,
+        250,
+        250,
+        250
+      ],
+      "period": "development",
+      "indices_file": "draw_indices_development_block20.npz",
+      "indices_sha256": "e9f492c8d52ebdf659b5e2b70d0a4ea0f9de05a60663e7d8d921fd696f19cca3",
+      "effects_file": "bootstrap_effects_development_block20.npz",
+      "effects_sha256": "6178eb730be6f61daacf8b7d4986837ad4f77600be02a8bd07bf80be1deb1972"
+    },
+    {
+      "seed": 6625150772845609523,
+      "block_length": 10,
+      "requested_replicates": 1000,
+      "attempted_draws": 1000,
+      "rejected_draws": 0,
+      "retained_replicates": 1000,
+      "attempt_cap": 10000,
+      "dates": 1250,
+      "joint_label_cells": 50,
+      "segment_sizes": [
+        250,
+        250,
+        250,
+        250,
+        250
+      ],
+      "period": "development",
+      "indices_file": "draw_indices_development_block10.npz",
+      "indices_sha256": "ca0bbb5ed2bd18f77bae524789f84b65b1991e16d584fb4774a83a22fcb8b9f7",
+      "effects_file": "bootstrap_effects_development_block10.npz",
+      "effects_sha256": "a2365d5bec81c590c902aa7f5defeb508f8ac84c056bc1f5a6c6b68985b7d694"
+    },
+    {
+      "seed": 10977301894374105298,
+      "block_length": 40,
+      "requested_replicates": 1000,
+      "attempted_draws": 1000,
+      "rejected_draws": 0,
+      "retained_replicates": 1000,
+      "attempt_cap": 10000,
+      "dates": 1250,
+      "joint_label_cells": 50,
+      "segment_sizes": [
+        250,
+        250,
+        250,
+        250,
+        250
+      ],
+      "period": "development",
+      "indices_file": "draw_indices_development_block40.npz",
+      "indices_sha256": "337646eb1fb803322c6ed0351050e5ccb64b95ba8b4562e15cecfbdede4c407b",
+      "effects_file": "bootstrap_effects_development_block40.npz",
+      "effects_sha256": "0ee8d9b0f7227460f2ae11e05942639e0867c143e96213201b65a1bb39aaf038"
+    },
+    {
+      "seed": 7690719105591279461,
+      "block_length": 20,
+      "requested_replicates": 2000,
+      "attempted_draws": 2000,
+      "rejected_draws": 0,
+      "retained_replicates": 2000,
+      "attempt_cap": 20000,
+      "dates": 406,
+      "joint_label_cells": 50,
+      "segment_sizes": [
+        406
+      ],
+      "period": "audit",
+      "indices_file": "draw_indices_audit_block20.npz",
+      "indices_sha256": "0947a7a4e34db34f04625899ca3ee84a513e94affa06f2926aeb52c0cff4e8b0",
+      "effects_file": "bootstrap_effects_audit_block20.npz",
+      "effects_sha256": "4a50ba6a7f4f3a2beee4fe56bf5450f55b6c717f9ee843f4ac1f67c61941c96c"
+    },
+    {
+      "seed": 7172720495337909323,
+      "block_length": 10,
+      "requested_replicates": 1000,
+      "attempted_draws": 1000,
+      "rejected_draws": 0,
+      "retained_replicates": 1000,
+      "attempt_cap": 10000,
+      "dates": 406,
+      "joint_label_cells": 50,
+      "segment_sizes": [
+        406
+      ],
+      "period": "audit",
+      "indices_file": "draw_indices_audit_block10.npz",
+      "indices_sha256": "bbd5845af43ca6ca7a9d3a89d39e2da9848b1dc1045ffe5e58ca6f26e348b5dd",
+      "effects_file": "bootstrap_effects_audit_block10.npz",
+      "effects_sha256": "a4b186a93e700b3e1c3581159ea4e7281c5f3c8276725749cf643e6f2214f15f"
+    },
+    {
+      "seed": 12176910419570657986,
+      "block_length": 40,
+      "requested_replicates": 1000,
+      "attempted_draws": 1000,
+      "rejected_draws": 0,
+      "retained_replicates": 1000,
+      "attempt_cap": 10000,
+      "dates": 406,
+      "joint_label_cells": 50,
+      "segment_sizes": [
+        406
+      ],
+      "period": "audit",
+      "indices_file": "draw_indices_audit_block40.npz",
+      "indices_sha256": "af5abc93a56044bd3df9609befbf41574129bd6ebe4c6db107b010123f52529a",
+      "effects_file": "bootstrap_effects_audit_block40.npz",
+      "effects_sha256": "b420b87193d4625741190cd0619003e357fac7915fc56de695592c8f67c11309"
+    }
+  ],
+  "environment": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "platform": "Linux-6.18.55-x86_64-with-glibc2.39",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3"
+  },
+  "dimension_order": {
+    "bootstrap_effects": [
+      "replicate",
+      "asset",
+      "effect"
+    ],
+    "draw_indices": [
+      "replicate",
+      "evaluation_date_position"
+    ],
+    "effect_key_fields": [
+      "Representation",
+      "Model",
+      "Label",
+      "Effect"
+    ]
+  },
+  "interpretation": {
+    "metric_aggregation": "Compute per-asset BA, then average paired per-asset increments; no stock-day IID pooling",
+    "intervals": "Pointwise 95% percentile; not simultaneous and not multiplicity-adjusted",
+    "tests": "Approximate centered two-sided bootstrap; main additional22 Holm12 and secondary sensitivity Holm4, separately per block length",
+    "scope": "Conditional on fixed stocks and fitted predictions; no model refit, population-of-stocks inference, causal interpretation, equivalence claim or trading-profit inference"
+  },
+  "output_files": {
+    "aggregate_effects.csv": {
+      "sha256": "6e6d3d17d50dffcdfd927fb610d0fa1b9e6e1f3883408858cc8ead0cc1c6c9c7",
+      "bytes": 24020
+    },
+    "aggregate_scores.csv": {
+      "sha256": "fd98e97628dee5efc75228f553ee696c1f2e07498b4670676310ea8d693d906d",
+      "bytes": 12285
+    },
+    "asset_effects.csv": {
+      "sha256": "ed953558da81c548548168fa0a9636c02c04112f4151dbe11961af8fba9cd730",
+      "bytes": 181487
+    },
+    "asset_scores.csv": {
+      "sha256": "e4567e861832a26fb56ffdaa73d37a76b47bec71a0456d2968d1c8cf27fc0b1f",
+      "bytes": 88597
+    },
+    "bootstrap_effects_audit_block10.npz": {
+      "sha256": "a4b186a93e700b3e1c3581159ea4e7281c5f3c8276725749cf643e6f2214f15f",
+      "bytes": 1344449
+    },
+    "bootstrap_effects_audit_block20.npz": {
+      "sha256": "4a50ba6a7f4f3a2beee4fe56bf5450f55b6c717f9ee843f4ac1f67c61941c96c",
+      "bytes": 2685004
+    },
+    "bootstrap_effects_audit_block40.npz": {
+      "sha256": "b420b87193d4625741190cd0619003e357fac7915fc56de695592c8f67c11309",
+      "bytes": 1343834
+    },
+    "bootstrap_effects_development_block10.npz": {
+      "sha256": "a2365d5bec81c590c902aa7f5defeb508f8ac84c056bc1f5a6c6b68985b7d694",
+      "bytes": 1520108
+    },
+    "bootstrap_effects_development_block20.npz": {
+      "sha256": "6178eb730be6f61daacf8b7d4986837ad4f77600be02a8bd07bf80be1deb1972",
+      "bytes": 3036442
+    },
+    "bootstrap_effects_development_block40.npz": {
+      "sha256": "0ee8d9b0f7227460f2ae11e05942639e0867c143e96213201b65a1bb39aaf038",
+      "bytes": 1519331
+    },
+    "context_scores.csv": {
+      "sha256": "464d019ccaedfd4a94108bf0acbfa64b4987d07dae5a03cb79717a61d7ac5c5b",
+      "bytes": 19819
+    },
+    "draw_indices_audit_block10.npz": {
+      "sha256": "bbd5845af43ca6ca7a9d3a89d39e2da9848b1dc1045ffe5e58ca6f26e348b5dd",
+      "bytes": 93620
+    },
+    "draw_indices_audit_block20.npz": {
+      "sha256": "0947a7a4e34db34f04625899ca3ee84a513e94affa06f2926aeb52c0cff4e8b0",
+      "bytes": 110654
+    },
+    "draw_indices_audit_block40.npz": {
+      "sha256": "af5abc93a56044bd3df9609befbf41574129bd6ebe4c6db107b010123f52529a",
+      "bytes": 37266
+    },
+    "draw_indices_development_block10.npz": {
+      "sha256": "ca0bbb5ed2bd18f77bae524789f84b65b1991e16d584fb4774a83a22fcb8b9f7",
+      "bytes": 339804
+    },
+    "draw_indices_development_block20.npz": {
+      "sha256": "e9f492c8d52ebdf659b5e2b70d0a4ea0f9de05a60663e7d8d921fd696f19cca3",
+      "bytes": 435798
+    },
+    "draw_indices_development_block40.npz": {
+      "sha256": "337646eb1fb803322c6ed0351050e5ccb64b95ba8b4562e15cecfbdede4c407b",
+      "bytes": 139155
+    }
+  }
+}

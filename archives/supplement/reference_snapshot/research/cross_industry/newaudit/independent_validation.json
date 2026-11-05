@@ -1,0 +1,2465 @@
+{
+  "validated_utc": "2026-10-21T13:36:41.218019+00:00",
+  "validator_sha256": "9b58b80c970d269b49d2d7f05e4242128a602c71f4ad12529a1380cb10e4e90c",
+  "sample_sha256": "75059e687bc2949bd87fc0e5ec39197a8da689007697401ac5ccc4872d3c1b8e",
+  "independent_calendar": {
+    "package": "exchange_calendars",
+    "version": "4.13.2",
+    "exchange": "XNYS",
+    "start": "2016-07-22",
+    "end": "2026-07-22",
+    "sessions": 2513
+  },
+  "passed": true,
+  "checks": 328,
+  "failures": [],
+  "assets_validated": 25,
+  "rows_validated": 62825,
+  "assets": [
+    {
+      "symbol": "AAPL",
+      "rows": 2513,
+      "source_sha256": "3315b581c3688146fea7456ba8765edff2a6af49472f15065b223b03cf91e915",
+      "normalized_sha256": "a64276e5448bbcd5be9c0b1ceddf6f845238a00cb4043c25a1a2393e98cbeebc",
+      "split_diagnostics": [
+        {
+          "date": "2020-08-31",
+          "split_ratio": 4.0,
+          "close_ratio_across_event": 1.033912148279617,
+          "closer_to_continuous_than_unadjusted_split": true,
+          "median_5day_volume_after_over_before": 1.2029137131588765
+        }
+      ],
+      "dividend_diagnostic_count": 40,
+      "dividend_factor_max_relative_step_error": 4.169171416990025e-07,
+      "dividend_factor_errors_over_1e_4": [],
+      "non_dividend_factor_changes_over_5e_5": [],
+      "zero_volume_dates": [],
+      "prior_nasdaq_comparison": {
+        "old_sha256": "45c4d8fc8029c726e5f10a588f48e943939e5d51c640b8b50cc6cf00dd0b948d",
+        "matching_dates": 2513,
+        "median_new_old_close_ratio": 1.0,
+        "min_new_old_close_ratio": 0.9999999434117379,
+        "max_new_old_close_ratio": 1.0007316117514304,
+        "median_new_old_volume_ratio": 1.0000001434286239,
+        "min_new_old_volume_ratio": 0.9069564450714159,
+        "max_new_old_volume_ratio": 1.101392206491399,
+        "volume_difference_dates_over_1pct": 136,
+        "volume_difference_dates_over_5pct": 13,
+        "largest_volume_discrepancies": [
+          {
+            "date": "2018-11-01",
+            "new_volume": 233292800,
+            "old_volume": 211816280.0,
+            "relative_difference": 0.10139220649139902
+          },
+          {
+            "date": "2016-10-27",
+            "new_volume": 138248000,
+            "old_volume": 125584520.0,
+            "relative_difference": 0.10083631326536113
+          },
+          {
+            "date": "2019-10-22",
+            "new_volume": 82293600,
+            "old_volume": 90736000.0,
+            "relative_difference": -0.09304355492858407
+          },
+          {
+            "date": "2019-04-22",
+            "new_volume": 77758000,
+            "old_volume": 71367680.0,
+            "relative_difference": 0.08954081175120177
+          },
+          {
+            "date": "2017-01-20",
+            "new_volume": 130391600,
+            "old_volume": 119690600.0,
+            "relative_difference": 0.0894055172252457
+          }
+        ],
+        "interpretation": "Do not combine old-volume features with newly sourced prices. Snapshot/vendor discrepancies do not establish which record is correct; rebuild all six features consistently for the new experiment."
+      }
+    },
+    {
+      "symbol": "NVDA",
+      "rows": 2513,
+      "source_sha256": "4490b4d5ba30f75410e7df129ec0d02459d6ad780464c6cca97004641b27722d",
+      "normalized_sha256": "e9bb97d5b985fc4cb6545e7e53bcdff395f7263ba568883d87f0e03e23e798af",
+      "split_diagnostics": [
+        {
+          "date": "2021-07-20",
+          "split_ratio": 4.0,
+          "close_ratio_across_event": 0.9910674367392721,
+          "closer_to_continuous_than_unadjusted_split": true,
+          "median_5day_volume_after_over_before": 0.5881714024164312
+        },
+        {
+          "date": "2024-06-10",
+          "split_ratio": 10.0,
+          "close_ratio_across_event": 1.0074614554265338,
+          "closer_to_continuous_than_unadjusted_split": true,
+          "median_5day_volume_after_over_before": 0.6833952261902589
+        }
+      ],
+      "dividend_diagnostic_count": 40,
+      "dividend_factor_max_relative_step_error": 3.762033056187164e-07,
+      "dividend_factor_errors_over_1e_4": [],
+      "non_dividend_factor_changes_over_5e_5": [],
+      "zero_volume_dates": [],
+      "prior_nasdaq_comparison": {
+        "old_sha256": "d7b0ecf5bc6137f2b64a3d01aa3dcdfd9b6fe86c8c6a9214fdc6cbabb99bdb01",
+        "matching_dates": 2513,
+        "median_new_old_close_ratio": 0.999999991259152,
+        "min_new_old_close_ratio": 0.9999634195985869,
+        "max_new_old_close_ratio": 1.000231938939318,
+        "median_new_old_volume_ratio": 1.0,
+        "min_new_old_volume_ratio": 0.8606541115531813,
+        "max_new_old_volume_ratio": 1.1347866364653783,
+        "volume_difference_dates_over_1pct": 88,
+        "volume_difference_dates_over_5pct": 16,
+        "largest_volume_discrepancies": [
+          {
+            "date": "2019-08-15",
+            "new_volume": 477200000,
+            "old_volume": 554462000.0,
+            "relative_difference": -0.13934588844681872
+          },
+          {
+            "date": "2017-05-09",
+            "new_volume": 847672000,
+            "old_volume": 746988000.0,
+            "relative_difference": 0.13478663646537825
+          },
+          {
+            "date": "2018-11-15",
+            "new_volume": 840708000,
+            "old_volume": 742249200.0,
+            "relative_difference": 0.13264925041347309
+          },
+          {
+            "date": "2019-04-17",
+            "new_volume": 351004000,
+            "old_volume": 315738000.0,
+            "relative_difference": 0.11169387276792775
+          },
+          {
+            "date": "2019-04-18",
+            "new_volume": 380988000,
+            "old_volume": 351344520.0,
+            "relative_difference": 0.08437154505782529
+          }
+        ],
+        "interpretation": "Do not combine old-volume features with newly sourced prices. Snapshot/vendor discrepancies do not establish which record is correct; rebuild all six features consistently for the new experiment."
+      }
+    },
+    {
+      "symbol": "TSLA",
+      "rows": 2513,
+      "source_sha256": "fd01d0878e90d4de07c1d4f385a3821f1dc8cdf47934be61f6e40c59c416a5a8",
+      "normalized_sha256": "378d8485fc35000bdf485a0457200637eb1621dda433cd9dfef38b4f12f040d8",
+      "split_diagnostics": [
+        {
+          "date": "2020-08-31",
+          "split_ratio": 5.0,
+          "close_ratio_across_event": 1.1256890549105465,
+          "closer_to_continuous_than_unadjusted_split": true,
+          "median_5day_volume_after_over_before": 0.958712294902211
+        },
+        {
+          "date": "2022-08-25",
+          "split_ratio": 3.0,
+          "close_ratio_across_event": 0.9965443155932905,
+          "closer_to_continuous_than_unadjusted_split": true,
+          "median_5day_volume_after_over_before": 0.9100154034767848
+        }
+      ],
+      "dividend_diagnostic_count": 0,
+      "dividend_factor_max_relative_step_error": 0,
+      "dividend_factor_errors_over_1e_4": [],
+      "non_dividend_factor_changes_over_5e_5": [],
+      "zero_volume_dates": [],
+      "prior_nasdaq_comparison": {
+        "old_sha256": "94ff115f6b0f7aa98546d3876e3524a6d9cd1089f775c557c7ac6948b343e647",
+        "matching_dates": 2513,
+        "median_new_old_close_ratio": 1.0000000053723401,
+        "min_new_old_close_ratio": 0.9999972941757432,
+        "max_new_old_close_ratio": 1.0000224722655635,
+        "median_new_old_volume_ratio": 1.0,
+        "min_new_old_volume_ratio": 0.46906367647065117,
+        "max_new_old_volume_ratio": 1.1596324017118949,
+        "volume_difference_dates_over_1pct": 51,
+        "volume_difference_dates_over_5pct": 12,
+        "largest_volume_discrepancies": [
+          {
+            "date": "2019-10-23",
+            "new_volume": 78916500,
+            "old_volume": 168242616.0,
+            "relative_difference": -0.5309363235293488
+          },
+          {
+            "date": "2018-09-27",
+            "new_volume": 127636500,
+            "old_volume": 110066345.0,
+            "relative_difference": 0.15963240171189486
+          },
+          {
+            "date": "2018-08-01",
+            "new_volume": 151941000,
+            "old_volume": 131521419.0,
+            "relative_difference": 0.1552566962496047
+          },
+          {
+            "date": "2019-04-24",
+            "new_volume": 160912500,
+            "old_volume": 144855843.0,
+            "relative_difference": 0.11084576684973624
+          },
+          {
+            "date": "2019-10-02",
+            "new_volume": 84471000,
+            "old_volume": 93848173.0,
+            "relative_difference": -0.09991854609678974
+          }
+        ],
+        "interpretation": "Do not combine old-volume features with newly sourced prices. Snapshot/vendor discrepancies do not establish which record is correct; rebuild all six features consistently for the new experiment."
+      }
+    },
+    {
+      "symbol": "MSFT",
+      "rows": 2513,
+      "source_sha256": "8dc9f35707e8d8bc77dbd4d24e7de39cce106f3b6f5a2867aff80ce76349f4d2",
+      "normalized_sha256": "49b043505075abb72739d6b0b65bac5d5c03e8dd7cc38589c64de68b255b04bc",
+      "split_diagnostics": [],
+      "dividend_diagnostic_count": 40,
+      "dividend_factor_max_relative_step_error": 5.587994897915394e-07,
+      "dividend_factor_errors_over_1e_4": [],
+      "non_dividend_factor_changes_over_5e_5": [],
+      "zero_volume_dates": [],
+      "prior_nasdaq_comparison": null
+    },
+    {
+      "symbol": "CSCO",
+      "rows": 2513,
+      "source_sha256": "6869c2597b19a8aaf641e048bbfdf4d825887ae4fccb3d37e58d2a02718e8eaa",
+      "normalized_sha256": "cc5a1deeccb1859a76f38d1df364fab11b831272aaedb5d1eb57790ecf562fff",
+      "split_diagnostics": [],
+      "dividend_diagnostic_count": 40,
+      "dividend_factor_max_relative_step_error": 3.392932850232455e-07,
+      "dividend_factor_errors_over_1e_4": [],
+      "non_dividend_factor_changes_over_5e_5": [],
+      "zero_volume_dates": [],
+      "prior_nasdaq_comparison": null
+    },
+    {
+      "symbol": "GOOGL",
+      "rows": 2513,
+      "source_sha256": "e19209176b0f19b0770383d3f0a2d6a33711a77a94f866d2bfb71bc3ee9b4e38",
+      "normalized_sha256": "d2293f3b8e65ef358747c054e1c71b4ce80fa3771da1936aa0f14890074b1dfc",
+      "split_diagnostics": [
+        {
+          "date": "2022-07-18",
+          "split_ratio": 20.0,
+          "close_ratio_across_event": 0.975419940071941,
+          "closer_to_continuous_than_unadjusted_split": true,
+          "median_5day_volume_after_over_before": 0.9872148956869528
+        }
+      ],
+      "dividend_diagnostic_count": 9,
+      "dividend_factor_max_relative_step_error": 1.4911624002245105e-07,
+      "dividend_factor_errors_over_1e_4": [],
+      "non_dividend_factor_changes_over_5e_5": [],
+      "zero_volume_dates": [],
+      "prior_nasdaq_comparison": null
+    },
+    {
+      "symbol": "VZ",
+      "rows": 2513,
+      "source_sha256": "462bd25119a57db1fb69df64579753c8080e53952e697438d0bc380653b53e29",
+      "normalized_sha256": "891b67e01877e29e4e99bbfe3d858afaa40b69248eb6564029c76cf6ad129cf5",
+      "split_diagnostics": [],
+      "dividend_diagnostic_count": 40,
+      "dividend_factor_max_relative_step_error": 5.779190508370391e-07,
+      "dividend_factor_errors_over_1e_4": [],
+      "non_dividend_factor_changes_over_5e_5": [],
+      "zero_volume_dates": [],
+      "prior_nasdaq_comparison": null
+    },
+    {
+      "symbol": "AMZN",
+      "rows": 2513,
+      "source_sha256": "1dddc35d9dd0d3065304b49e1fce4b76887259c3a7d6d7c3c8facfbde5b70a1d",
+      "normalized_sha256": "61a4290c19cdb3e9ff2201b08b3b0290d55486496f830d64f6d274d142539d66",
+      "split_diagnostics": [
+        {
+          "date": "2022-06-06",
+          "split_ratio": 20.0,
+          "close_ratio_across_event": 1.019942807289224,
+          "closer_to_continuous_than_unadjusted_split": true,
+          "median_5day_volume_after_over_before": 0.8468247812251393
+        }
+      ],
+      "dividend_diagnostic_count": 0,
+      "dividend_factor_max_relative_step_error": 0,
+      "dividend_factor_errors_over_1e_4": [],
+      "non_dividend_factor_changes_over_5e_5": [],
+      "zero_volume_dates": [],
+      "prior_nasdaq_comparison": null
+    },
+    {
+      "symbol": "HD",
+      "rows": 2513,
+      "source_sha256": "49e2077db310fa74243013a68534056d060a6f35500cabdb17d2d89b2e84fe4a",
+      "normalized_sha256": "ae2dcffbcb60ab7a568f8e9811b2a817313f448cbd225fa653ce7b5b8c0c590a",
+      "split_diagnostics": [],
+      "dividend_diagnostic_count": 40,
+      "dividend_factor_max_relative_step_error": 4.411802401182996e-07,
+      "dividend_factor_errors_over_1e_4": [],
+      "non_dividend_factor_changes_over_5e_5": [],
+      "zero_volume_dates": [],
+      "prior_nasdaq_comparison": null
+    },
+    {
+      "symbol": "PG",
+      "rows": 2513,
+      "source_sha256": "3092ab130a11cd729125c6a9bd9afaba52bb2c526403fc34b13085d195cb57f8",
+      "normalized_sha256": "6615021af6432f0e0853b9e4cfe101ae590eef8fa0d587a0ad030522db8d7600",
+      "split_diagnostics": [],
+      "dividend_diagnostic_count": 39,
+      "dividend_factor_max_relative_step_error": 5.614697935474311e-07,
+      "dividend_factor_errors_over_1e_4": [],
+      "non_dividend_factor_changes_over_5e_5": [],
+      "zero_volume_dates": [],
+      "prior_nasdaq_comparison": null
+    },
+    {
+      "symbol": "KO",
+      "rows": 2513,
+      "source_sha256": "40942413bf458106b4ef041d6984f3903829940fdf456edc56230f79a6c2e4ca",
+      "normalized_sha256": "bd78dee0d0f84c21fca3991bdd1c0f9e8a9bfed758e45201576ac6e475993410",
+      "split_diagnostics": [],
+      "dividend_diagnostic_count": 40,
+      "dividend_factor_max_relative_step_error": 4.997181060062417e-07,
+      "dividend_factor_errors_over_1e_4": [],
+      "non_dividend_factor_changes_over_5e_5": [],
+      "zero_volume_dates": [],
+      "prior_nasdaq_comparison": null
+    },
+    {
+      "symbol": "UNH",
+      "rows": 2513,
+      "source_sha256": "1748826605ebec123741540a4c03703ca3e2d4adea1e9c4d7d26ed2dc7e33f0f",
+      "normalized_sha256": "92f14e1cd8c63a48a74ed3adbfbea3443a1ebc274db0b1b4dbad364d06153884",
+      "split_diagnostics": [],
+      "dividend_diagnostic_count": 40,
+      "dividend_factor_max_relative_step_error": 4.762574030703348e-07,
+      "dividend_factor_errors_over_1e_4": [],
+      "non_dividend_factor_changes_over_5e_5": [],
+      "zero_volume_dates": [],
+      "prior_nasdaq_comparison": null
+    },
+    {
+      "symbol": "AMGN",
+      "rows": 2513,
+      "source_sha256": "3ebb089bd5018ff2b7d63922246afc50ccba6ee58d88caf46feb3aa37842b2a1",
+      "normalized_sha256": "f6d4e0c6aef0bae14d8addc4964dbeb142df592da03b6fef508099fac4aedfb8",
+      "split_diagnostics": [],
+      "dividend_diagnostic_count": 40,
+      "dividend_factor_max_relative_step_error": 5.234069937465335e-07,
+      "dividend_factor_errors_over_1e_4": [],
+      "non_dividend_factor_changes_over_5e_5": [],
+      "zero_volume_dates": [],
+      "prior_nasdaq_comparison": null
+    },
+    {
+      "symbol": "JPM",
+      "rows": 2513,
+      "source_sha256": "9ceae5d46e10e5b5382338178c19f64951ae4a1a94c8bd4c96a14966b9fc330e",
+      "normalized_sha256": "16eaf56f943a7f36cb79aca8c2ac6e0b753beb5e87ec0c9aa396ecd787d7e267",
+      "split_diagnostics": [],
+      "dividend_diagnostic_count": 40,
+      "dividend_factor_max_relative_step_error": 4.56322399755571e-07,
+      "dividend_factor_errors_over_1e_4": [],
+      "non_dividend_factor_changes_over_5e_5": [],
+      "zero_volume_dates": [],
+      "prior_nasdaq_comparison": null
+    },
+    {
+      "symbol": "GS",
+      "rows": 2513,
+      "source_sha256": "0bdd6e1685985abb392b4193a203d62975e8d1bae02fddd47a92668a7ab34d22",
+      "normalized_sha256": "64d99382bf3e65ac1dc2a43039c27897c70925efe229e154646cdb7a67a12955",
+      "split_diagnostics": [],
+      "dividend_diagnostic_count": 40,
+      "dividend_factor_max_relative_step_error": 5.016999045093229e-07,
+      "dividend_factor_errors_over_1e_4": [],
+      "non_dividend_factor_changes_over_5e_5": [],
+      "zero_volume_dates": [],
+      "prior_nasdaq_comparison": null
+    },
+    {
+      "symbol": "CAT",
+      "rows": 2513,
+      "source_sha256": "d0d9c17ac0f8c5f738ab649aa4af9d0759f0c6f23ad04b47234d5fb95193c31f",
+      "normalized_sha256": "b26ac93608c37b96eaa53fa06601715c35e22f86583660882cd302e699e6ceda",
+      "split_diagnostics": [],
+      "dividend_diagnostic_count": 40,
+      "dividend_factor_max_relative_step_error": 5.08942745724994e-07,
+      "dividend_factor_errors_over_1e_4": [],
+      "non_dividend_factor_changes_over_5e_5": [],
+      "zero_volume_dates": [],
+      "prior_nasdaq_comparison": null
+    },
+    {
+      "symbol": "UNP",
+      "rows": 2513,
+      "source_sha256": "eb52449eb9ebd683bbbf4dd81f467162f08802516aab8373a4cc61ec81705a21",
+      "normalized_sha256": "c0c28e3a6ee35ac841c0d398b9fecf5b0694b8cf034820b51c072e7ecdcb8c6e",
+      "split_diagnostics": [],
+      "dividend_diagnostic_count": 40,
+      "dividend_factor_max_relative_step_error": 6.116029482861052e-07,
+      "dividend_factor_errors_over_1e_4": [],
+      "non_dividend_factor_changes_over_5e_5": [],
+      "zero_volume_dates": [],
+      "prior_nasdaq_comparison": null
+    },
+    {
+      "symbol": "XOM",
+      "rows": 2513,
+      "source_sha256": "0e1c1bc014c319c953770dea2e5df392333a0a6afc13ecdca7653174dc831d1f",
+      "normalized_sha256": "2a8f1231079f5ac29cf811a8ab061e3b7f965258830f25119ae381665b6cd147",
+      "split_diagnostics": [],
+      "dividend_diagnostic_count": 40,
+      "dividend_factor_max_relative_step_error": 3.7960393672875625e-07,
+      "dividend_factor_errors_over_1e_4": [],
+      "non_dividend_factor_changes_over_5e_5": [],
+      "zero_volume_dates": [],
+      "prior_nasdaq_comparison": null
+    },
+    {
+      "symbol": "CVX",
+      "rows": 2513,
+      "source_sha256": "7e4e7df014ce75ccc86fe5e9a8376e7965bb3ad270e4bdf73b5e479a851ec124",
+      "normalized_sha256": "8e51e1cf4e6a84601ca9bab764f68fd346d1b2b315610575eec483ae4b25dd09",
+      "split_diagnostics": [],
+      "dividend_diagnostic_count": 40,
+      "dividend_factor_max_relative_step_error": 3.3163820600812244e-07,
+      "dividend_factor_errors_over_1e_4": [],
+      "non_dividend_factor_changes_over_5e_5": [],
+      "zero_volume_dates": [],
+      "prior_nasdaq_comparison": null
+    },
+    {
+      "symbol": "SHW",
+      "rows": 2513,
+      "source_sha256": "b9b2dacb0df3dbfed2e2772847d7f3b56d0aa9a024fed31ba17587ddf953e9a9",
+      "normalized_sha256": "99a306f4c7581cfe91ed1934dd41e760a67501617062cbe8c987525f18000f05",
+      "split_diagnostics": [
+        {
+          "date": "2021-04-01",
+          "split_ratio": 3.0,
+          "close_ratio_across_event": 1.0152301744800327,
+          "closer_to_continuous_than_unadjusted_split": true,
+          "median_5day_volume_after_over_before": 1.116004540295119
+        }
+      ],
+      "dividend_diagnostic_count": 40,
+      "dividend_factor_max_relative_step_error": 3.1874281258836845e-07,
+      "dividend_factor_errors_over_1e_4": [],
+      "non_dividend_factor_changes_over_5e_5": [],
+      "zero_volume_dates": [],
+      "prior_nasdaq_comparison": null
+    },
+    {
+      "symbol": "FCX",
+      "rows": 2513,
+      "source_sha256": "f7b7dc5fb9c659ddce95de86109c351bf8a68222b2b6609abc685c4ced909e22",
+      "normalized_sha256": "cd11e89890870fd193a44bc7be5524dfeae0d60ffecd0b32986e72e2fbcd6bf2",
+      "split_diagnostics": [],
+      "dividend_diagnostic_count": 30,
+      "dividend_factor_max_relative_step_error": 2.3662610915131665e-07,
+      "dividend_factor_errors_over_1e_4": [],
+      "non_dividend_factor_changes_over_5e_5": [],
+      "zero_volume_dates": [],
+      "prior_nasdaq_comparison": null
+    },
+    {
+      "symbol": "NEE",
+      "rows": 2513,
+      "source_sha256": "5092ff69a190086c1b9bfea8cff87533e710e9b9a8e7a0340092f30e2cdc4b8d",
+      "normalized_sha256": "c45b8d4e0d1eb2fa69fd95dc1972f7b3f491f0ecb4f08ef41d008cd7c8260681",
+      "split_diagnostics": [
+        {
+          "date": "2020-10-27",
+          "split_ratio": 4.0,
+          "close_ratio_across_event": 1.001552953015634,
+          "closer_to_continuous_than_unadjusted_split": true,
+          "median_5day_volume_after_over_before": 1.2914945362473347
+        }
+      ],
+      "dividend_diagnostic_count": 40,
+      "dividend_factor_max_relative_step_error": 6.222489755680627e-07,
+      "dividend_factor_errors_over_1e_4": [],
+      "non_dividend_factor_changes_over_5e_5": [],
+      "zero_volume_dates": [],
+      "prior_nasdaq_comparison": null
+    },
+    {
+      "symbol": "SO",
+      "rows": 2513,
+      "source_sha256": "40825e3037ab13606042e8f78db6a527f1fbceed52450095e215272d44289d20",
+      "normalized_sha256": "5f8469cb79aa14929740fcdf7fab74ceaf4e6912e8aa1e4cda3bfcdcd8d38fa9",
+      "split_diagnostics": [],
+      "dividend_diagnostic_count": 40,
+      "dividend_factor_max_relative_step_error": 5.703947556501276e-07,
+      "dividend_factor_errors_over_1e_4": [],
+      "non_dividend_factor_changes_over_5e_5": [],
+      "zero_volume_dates": [],
+      "prior_nasdaq_comparison": null
+    },
+    {
+      "symbol": "AMT",
+      "rows": 2513,
+      "source_sha256": "f91d285e6cdd63ae44fcaad188c7466963002e63bebe93eaefd49c4719a371c3",
+      "normalized_sha256": "5ee45217f0d79a6dc27dcd3fab071c6d06c9dab9adab5394e8fe44100ac75d26",
+      "split_diagnostics": [],
+      "dividend_diagnostic_count": 40,
+      "dividend_factor_max_relative_step_error": 5.38081336265428e-07,
+      "dividend_factor_errors_over_1e_4": [],
+      "non_dividend_factor_changes_over_5e_5": [],
+      "zero_volume_dates": [],
+      "prior_nasdaq_comparison": null
+    },
+    {
+      "symbol": "SPG",
+      "rows": 2513,
+      "source_sha256": "a23ff3660c8da92dd315c8a92615966d131ee1e43f1eaf3e7677e58bb85dded2",
+      "normalized_sha256": "945f2aaa26a20781202304e64804286442e687a8614699064fb80817a8bbf9ba",
+      "split_diagnostics": [],
+      "dividend_diagnostic_count": 40,
+      "dividend_factor_max_relative_step_error": 3.7074799641434453e-07,
+      "dividend_factor_errors_over_1e_4": [],
+      "non_dividend_factor_changes_over_5e_5": [],
+      "zero_volume_dates": [],
+      "prior_nasdaq_comparison": null
+    }
+  ],
+  "check_details": [
+    {
+      "check": "sample_unique_25",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "calendar_2513",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "special_closures",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "AAPL:source_hash",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "AAPL:normalized_hash",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "AAPL:identity_currency_timezone",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "AAPL:listing_predates_window",
+      "pass": true,
+      "detail": "1980-12-12"
+    },
+    {
+      "check": "AAPL:independent_exchange_calendar",
+      "pass": true,
+      "detail": {
+        "rows": 2513,
+        "missing": [],
+        "extra": [],
+        "duplicates": 0
+      }
+    },
+    {
+      "check": "AAPL:normalized_date_order",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "AAPL:arrays_aligned",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "AAPL:events_preserved",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "AAPL:event_dates_are_sessions",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "AAPL:every_normalized_numeric_field",
+      "pass": true,
+      "detail": {
+        "maximum_absolute_error": 0.0,
+        "mismatches": []
+      }
+    },
+    {
+      "check": "AAPL:finite_and_valid",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "AAPL:positive_ohlc_consistent",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "AAPL:split_price_continuity_diagnostic",
+      "pass": true,
+      "detail": [
+        {
+          "date": "2020-08-31",
+          "split_ratio": 4.0,
+          "close_ratio_across_event": 1.033912148279617,
+          "closer_to_continuous_than_unadjusted_split": true,
+          "median_5day_volume_after_over_before": 1.2029137131588765
+        }
+      ]
+    },
+    {
+      "check": "NVDA:source_hash",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "NVDA:normalized_hash",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "NVDA:identity_currency_timezone",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "NVDA:listing_predates_window",
+      "pass": true,
+      "detail": "1999-01-22"
+    },
+    {
+      "check": "NVDA:independent_exchange_calendar",
+      "pass": true,
+      "detail": {
+        "rows": 2513,
+        "missing": [],
+        "extra": [],
+        "duplicates": 0
+      }
+    },
+    {
+      "check": "NVDA:normalized_date_order",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "NVDA:arrays_aligned",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "NVDA:events_preserved",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "NVDA:event_dates_are_sessions",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "NVDA:every_normalized_numeric_field",
+      "pass": true,
+      "detail": {
+        "maximum_absolute_error": 0.0,
+        "mismatches": []
+      }
+    },
+    {
+      "check": "NVDA:finite_and_valid",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "NVDA:positive_ohlc_consistent",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "NVDA:split_price_continuity_diagnostic",
+      "pass": true,
+      "detail": [
+        {
+          "date": "2021-07-20",
+          "split_ratio": 4.0,
+          "close_ratio_across_event": 0.9910674367392721,
+          "closer_to_continuous_than_unadjusted_split": true,
+          "median_5day_volume_after_over_before": 0.5881714024164312
+        },
+        {
+          "date": "2024-06-10",
+          "split_ratio": 10.0,
+          "close_ratio_across_event": 1.0074614554265338,
+          "closer_to_continuous_than_unadjusted_split": true,
+          "median_5day_volume_after_over_before": 0.6833952261902589
+        }
+      ]
+    },
+    {
+      "check": "TSLA:source_hash",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "TSLA:normalized_hash",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "TSLA:identity_currency_timezone",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "TSLA:listing_predates_window",
+      "pass": true,
+      "detail": "2010-06-29"
+    },
+    {
+      "check": "TSLA:independent_exchange_calendar",
+      "pass": true,
+      "detail": {
+        "rows": 2513,
+        "missing": [],
+        "extra": [],
+        "duplicates": 0
+      }
+    },
+    {
+      "check": "TSLA:normalized_date_order",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "TSLA:arrays_aligned",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "TSLA:events_preserved",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "TSLA:event_dates_are_sessions",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "TSLA:every_normalized_numeric_field",
+      "pass": true,
+      "detail": {
+        "maximum_absolute_error": 0.0,
+        "mismatches": []
+      }
+    },
+    {
+      "check": "TSLA:finite_and_valid",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "TSLA:positive_ohlc_consistent",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "TSLA:split_price_continuity_diagnostic",
+      "pass": true,
+      "detail": [
+        {
+          "date": "2020-08-31",
+          "split_ratio": 5.0,
+          "close_ratio_across_event": 1.1256890549105465,
+          "closer_to_continuous_than_unadjusted_split": true,
+          "median_5day_volume_after_over_before": 0.958712294902211
+        },
+        {
+          "date": "2022-08-25",
+          "split_ratio": 3.0,
+          "close_ratio_across_event": 0.9965443155932905,
+          "closer_to_continuous_than_unadjusted_split": true,
+          "median_5day_volume_after_over_before": 0.9100154034767848
+        }
+      ]
+    },
+    {
+      "check": "MSFT:source_hash",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "MSFT:normalized_hash",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "MSFT:identity_currency_timezone",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "MSFT:listing_predates_window",
+      "pass": true,
+      "detail": "1986-03-13"
+    },
+    {
+      "check": "MSFT:independent_exchange_calendar",
+      "pass": true,
+      "detail": {
+        "rows": 2513,
+        "missing": [],
+        "extra": [],
+        "duplicates": 0
+      }
+    },
+    {
+      "check": "MSFT:normalized_date_order",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "MSFT:arrays_aligned",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "MSFT:events_preserved",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "MSFT:event_dates_are_sessions",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "MSFT:every_normalized_numeric_field",
+      "pass": true,
+      "detail": {
+        "maximum_absolute_error": 0.0,
+        "mismatches": []
+      }
+    },
+    {
+      "check": "MSFT:finite_and_valid",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "MSFT:positive_ohlc_consistent",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "MSFT:split_price_continuity_diagnostic",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "CSCO:source_hash",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "CSCO:normalized_hash",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "CSCO:identity_currency_timezone",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "CSCO:listing_predates_window",
+      "pass": true,
+      "detail": "1990-02-16"
+    },
+    {
+      "check": "CSCO:independent_exchange_calendar",
+      "pass": true,
+      "detail": {
+        "rows": 2513,
+        "missing": [],
+        "extra": [],
+        "duplicates": 0
+      }
+    },
+    {
+      "check": "CSCO:normalized_date_order",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "CSCO:arrays_aligned",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "CSCO:events_preserved",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "CSCO:event_dates_are_sessions",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "CSCO:every_normalized_numeric_field",
+      "pass": true,
+      "detail": {
+        "maximum_absolute_error": 0.0,
+        "mismatches": []
+      }
+    },
+    {
+      "check": "CSCO:finite_and_valid",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "CSCO:positive_ohlc_consistent",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "CSCO:split_price_continuity_diagnostic",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "GOOGL:source_hash",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "GOOGL:normalized_hash",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "GOOGL:identity_currency_timezone",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "GOOGL:listing_predates_window",
+      "pass": true,
+      "detail": "2004-08-19"
+    },
+    {
+      "check": "GOOGL:independent_exchange_calendar",
+      "pass": true,
+      "detail": {
+        "rows": 2513,
+        "missing": [],
+        "extra": [],
+        "duplicates": 0
+      }
+    },
+    {
+      "check": "GOOGL:normalized_date_order",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "GOOGL:arrays_aligned",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "GOOGL:events_preserved",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "GOOGL:event_dates_are_sessions",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "GOOGL:every_normalized_numeric_field",
+      "pass": true,
+      "detail": {
+        "maximum_absolute_error": 0.0,
+        "mismatches": []
+      }
+    },
+    {
+      "check": "GOOGL:finite_and_valid",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "GOOGL:positive_ohlc_consistent",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "GOOGL:split_price_continuity_diagnostic",
+      "pass": true,
+      "detail": [
+        {
+          "date": "2022-07-18",
+          "split_ratio": 20.0,
+          "close_ratio_across_event": 0.975419940071941,
+          "closer_to_continuous_than_unadjusted_split": true,
+          "median_5day_volume_after_over_before": 0.9872148956869528
+        }
+      ]
+    },
+    {
+      "check": "VZ:source_hash",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "VZ:normalized_hash",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "VZ:identity_currency_timezone",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "VZ:listing_predates_window",
+      "pass": true,
+      "detail": "1983-11-21"
+    },
+    {
+      "check": "VZ:independent_exchange_calendar",
+      "pass": true,
+      "detail": {
+        "rows": 2513,
+        "missing": [],
+        "extra": [],
+        "duplicates": 0
+      }
+    },
+    {
+      "check": "VZ:normalized_date_order",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "VZ:arrays_aligned",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "VZ:events_preserved",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "VZ:event_dates_are_sessions",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "VZ:every_normalized_numeric_field",
+      "pass": true,
+      "detail": {
+        "maximum_absolute_error": 0.0,
+        "mismatches": []
+      }
+    },
+    {
+      "check": "VZ:finite_and_valid",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "VZ:positive_ohlc_consistent",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "VZ:split_price_continuity_diagnostic",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "AMZN:source_hash",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "AMZN:normalized_hash",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "AMZN:identity_currency_timezone",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "AMZN:listing_predates_window",
+      "pass": true,
+      "detail": "1997-05-15"
+    },
+    {
+      "check": "AMZN:independent_exchange_calendar",
+      "pass": true,
+      "detail": {
+        "rows": 2513,
+        "missing": [],
+        "extra": [],
+        "duplicates": 0
+      }
+    },
+    {
+      "check": "AMZN:normalized_date_order",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "AMZN:arrays_aligned",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "AMZN:events_preserved",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "AMZN:event_dates_are_sessions",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "AMZN:every_normalized_numeric_field",
+      "pass": true,
+      "detail": {
+        "maximum_absolute_error": 0.0,
+        "mismatches": []
+      }
+    },
+    {
+      "check": "AMZN:finite_and_valid",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "AMZN:positive_ohlc_consistent",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "AMZN:split_price_continuity_diagnostic",
+      "pass": true,
+      "detail": [
+        {
+          "date": "2022-06-06",
+          "split_ratio": 20.0,
+          "close_ratio_across_event": 1.019942807289224,
+          "closer_to_continuous_than_unadjusted_split": true,
+          "median_5day_volume_after_over_before": 0.8468247812251393
+        }
+      ]
+    },
+    {
+      "check": "HD:source_hash",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "HD:normalized_hash",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "HD:identity_currency_timezone",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "HD:listing_predates_window",
+      "pass": true,
+      "detail": "1981-09-22"
+    },
+    {
+      "check": "HD:independent_exchange_calendar",
+      "pass": true,
+      "detail": {
+        "rows": 2513,
+        "missing": [],
+        "extra": [],
+        "duplicates": 0
+      }
+    },
+    {
+      "check": "HD:normalized_date_order",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "HD:arrays_aligned",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "HD:events_preserved",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "HD:event_dates_are_sessions",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "HD:every_normalized_numeric_field",
+      "pass": true,
+      "detail": {
+        "maximum_absolute_error": 0.0,
+        "mismatches": []
+      }
+    },
+    {
+      "check": "HD:finite_and_valid",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "HD:positive_ohlc_consistent",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "HD:split_price_continuity_diagnostic",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "PG:source_hash",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "PG:normalized_hash",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "PG:identity_currency_timezone",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "PG:listing_predates_window",
+      "pass": true,
+      "detail": "1962-01-02"
+    },
+    {
+      "check": "PG:independent_exchange_calendar",
+      "pass": true,
+      "detail": {
+        "rows": 2513,
+        "missing": [],
+        "extra": [],
+        "duplicates": 0
+      }
+    },
+    {
+      "check": "PG:normalized_date_order",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "PG:arrays_aligned",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "PG:events_preserved",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "PG:event_dates_are_sessions",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "PG:every_normalized_numeric_field",
+      "pass": true,
+      "detail": {
+        "maximum_absolute_error": 0.0,
+        "mismatches": []
+      }
+    },
+    {
+      "check": "PG:finite_and_valid",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "PG:positive_ohlc_consistent",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "PG:split_price_continuity_diagnostic",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "KO:source_hash",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "KO:normalized_hash",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "KO:identity_currency_timezone",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "KO:listing_predates_window",
+      "pass": true,
+      "detail": "1962-01-02"
+    },
+    {
+      "check": "KO:independent_exchange_calendar",
+      "pass": true,
+      "detail": {
+        "rows": 2513,
+        "missing": [],
+        "extra": [],
+        "duplicates": 0
+      }
+    },
+    {
+      "check": "KO:normalized_date_order",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "KO:arrays_aligned",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "KO:events_preserved",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "KO:event_dates_are_sessions",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "KO:every_normalized_numeric_field",
+      "pass": true,
+      "detail": {
+        "maximum_absolute_error": 0.0,
+        "mismatches": []
+      }
+    },
+    {
+      "check": "KO:finite_and_valid",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "KO:positive_ohlc_consistent",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "KO:split_price_continuity_diagnostic",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "UNH:source_hash",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "UNH:normalized_hash",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "UNH:identity_currency_timezone",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "UNH:listing_predates_window",
+      "pass": true,
+      "detail": "1984-10-17"
+    },
+    {
+      "check": "UNH:independent_exchange_calendar",
+      "pass": true,
+      "detail": {
+        "rows": 2513,
+        "missing": [],
+        "extra": [],
+        "duplicates": 0
+      }
+    },
+    {
+      "check": "UNH:normalized_date_order",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "UNH:arrays_aligned",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "UNH:events_preserved",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "UNH:event_dates_are_sessions",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "UNH:every_normalized_numeric_field",
+      "pass": true,
+      "detail": {
+        "maximum_absolute_error": 0.0,
+        "mismatches": []
+      }
+    },
+    {
+      "check": "UNH:finite_and_valid",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "UNH:positive_ohlc_consistent",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "UNH:split_price_continuity_diagnostic",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "AMGN:source_hash",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "AMGN:normalized_hash",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "AMGN:identity_currency_timezone",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "AMGN:listing_predates_window",
+      "pass": true,
+      "detail": "1983-06-17"
+    },
+    {
+      "check": "AMGN:independent_exchange_calendar",
+      "pass": true,
+      "detail": {
+        "rows": 2513,
+        "missing": [],
+        "extra": [],
+        "duplicates": 0
+      }
+    },
+    {
+      "check": "AMGN:normalized_date_order",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "AMGN:arrays_aligned",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "AMGN:events_preserved",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "AMGN:event_dates_are_sessions",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "AMGN:every_normalized_numeric_field",
+      "pass": true,
+      "detail": {
+        "maximum_absolute_error": 0.0,
+        "mismatches": []
+      }
+    },
+    {
+      "check": "AMGN:finite_and_valid",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "AMGN:positive_ohlc_consistent",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "AMGN:split_price_continuity_diagnostic",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "JPM:source_hash",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "JPM:normalized_hash",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "JPM:identity_currency_timezone",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "JPM:listing_predates_window",
+      "pass": true,
+      "detail": "1980-03-17"
+    },
+    {
+      "check": "JPM:independent_exchange_calendar",
+      "pass": true,
+      "detail": {
+        "rows": 2513,
+        "missing": [],
+        "extra": [],
+        "duplicates": 0
+      }
+    },
+    {
+      "check": "JPM:normalized_date_order",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "JPM:arrays_aligned",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "JPM:events_preserved",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "JPM:event_dates_are_sessions",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "JPM:every_normalized_numeric_field",
+      "pass": true,
+      "detail": {
+        "maximum_absolute_error": 0.0,
+        "mismatches": []
+      }
+    },
+    {
+      "check": "JPM:finite_and_valid",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "JPM:positive_ohlc_consistent",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "JPM:split_price_continuity_diagnostic",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "GS:source_hash",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "GS:normalized_hash",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "GS:identity_currency_timezone",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "GS:listing_predates_window",
+      "pass": true,
+      "detail": "1999-05-04"
+    },
+    {
+      "check": "GS:independent_exchange_calendar",
+      "pass": true,
+      "detail": {
+        "rows": 2513,
+        "missing": [],
+        "extra": [],
+        "duplicates": 0
+      }
+    },
+    {
+      "check": "GS:normalized_date_order",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "GS:arrays_aligned",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "GS:events_preserved",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "GS:event_dates_are_sessions",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "GS:every_normalized_numeric_field",
+      "pass": true,
+      "detail": {
+        "maximum_absolute_error": 0.0,
+        "mismatches": []
+      }
+    },
+    {
+      "check": "GS:finite_and_valid",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "GS:positive_ohlc_consistent",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "GS:split_price_continuity_diagnostic",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "CAT:source_hash",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "CAT:normalized_hash",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "CAT:identity_currency_timezone",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "CAT:listing_predates_window",
+      "pass": true,
+      "detail": "1962-01-02"
+    },
+    {
+      "check": "CAT:independent_exchange_calendar",
+      "pass": true,
+      "detail": {
+        "rows": 2513,
+        "missing": [],
+        "extra": [],
+        "duplicates": 0
+      }
+    },
+    {
+      "check": "CAT:normalized_date_order",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "CAT:arrays_aligned",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "CAT:events_preserved",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "CAT:event_dates_are_sessions",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "CAT:every_normalized_numeric_field",
+      "pass": true,
+      "detail": {
+        "maximum_absolute_error": 0.0,
+        "mismatches": []
+      }
+    },
+    {
+      "check": "CAT:finite_and_valid",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "CAT:positive_ohlc_consistent",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "CAT:split_price_continuity_diagnostic",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "UNP:source_hash",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "UNP:normalized_hash",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "UNP:identity_currency_timezone",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "UNP:listing_predates_window",
+      "pass": true,
+      "detail": "1980-01-02"
+    },
+    {
+      "check": "UNP:independent_exchange_calendar",
+      "pass": true,
+      "detail": {
+        "rows": 2513,
+        "missing": [],
+        "extra": [],
+        "duplicates": 0
+      }
+    },
+    {
+      "check": "UNP:normalized_date_order",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "UNP:arrays_aligned",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "UNP:events_preserved",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "UNP:event_dates_are_sessions",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "UNP:every_normalized_numeric_field",
+      "pass": true,
+      "detail": {
+        "maximum_absolute_error": 0.0,
+        "mismatches": []
+      }
+    },
+    {
+      "check": "UNP:finite_and_valid",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "UNP:positive_ohlc_consistent",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "UNP:split_price_continuity_diagnostic",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "XOM:source_hash",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "XOM:normalized_hash",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "XOM:identity_currency_timezone",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "XOM:listing_predates_window",
+      "pass": true,
+      "detail": "1962-01-02"
+    },
+    {
+      "check": "XOM:independent_exchange_calendar",
+      "pass": true,
+      "detail": {
+        "rows": 2513,
+        "missing": [],
+        "extra": [],
+        "duplicates": 0
+      }
+    },
+    {
+      "check": "XOM:normalized_date_order",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "XOM:arrays_aligned",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "XOM:events_preserved",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "XOM:event_dates_are_sessions",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "XOM:every_normalized_numeric_field",
+      "pass": true,
+      "detail": {
+        "maximum_absolute_error": 0.0,
+        "mismatches": []
+      }
+    },
+    {
+      "check": "XOM:finite_and_valid",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "XOM:positive_ohlc_consistent",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "XOM:split_price_continuity_diagnostic",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "CVX:source_hash",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "CVX:normalized_hash",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "CVX:identity_currency_timezone",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "CVX:listing_predates_window",
+      "pass": true,
+      "detail": "1962-01-02"
+    },
+    {
+      "check": "CVX:independent_exchange_calendar",
+      "pass": true,
+      "detail": {
+        "rows": 2513,
+        "missing": [],
+        "extra": [],
+        "duplicates": 0
+      }
+    },
+    {
+      "check": "CVX:normalized_date_order",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "CVX:arrays_aligned",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "CVX:events_preserved",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "CVX:event_dates_are_sessions",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "CVX:every_normalized_numeric_field",
+      "pass": true,
+      "detail": {
+        "maximum_absolute_error": 0.0,
+        "mismatches": []
+      }
+    },
+    {
+      "check": "CVX:finite_and_valid",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "CVX:positive_ohlc_consistent",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "CVX:split_price_continuity_diagnostic",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "SHW:source_hash",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "SHW:normalized_hash",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "SHW:identity_currency_timezone",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "SHW:listing_predates_window",
+      "pass": true,
+      "detail": "1980-03-17"
+    },
+    {
+      "check": "SHW:independent_exchange_calendar",
+      "pass": true,
+      "detail": {
+        "rows": 2513,
+        "missing": [],
+        "extra": [],
+        "duplicates": 0
+      }
+    },
+    {
+      "check": "SHW:normalized_date_order",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "SHW:arrays_aligned",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "SHW:events_preserved",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "SHW:event_dates_are_sessions",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "SHW:every_normalized_numeric_field",
+      "pass": true,
+      "detail": {
+        "maximum_absolute_error": 0.0,
+        "mismatches": []
+      }
+    },
+    {
+      "check": "SHW:finite_and_valid",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "SHW:positive_ohlc_consistent",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "SHW:split_price_continuity_diagnostic",
+      "pass": true,
+      "detail": [
+        {
+          "date": "2021-04-01",
+          "split_ratio": 3.0,
+          "close_ratio_across_event": 1.0152301744800327,
+          "closer_to_continuous_than_unadjusted_split": true,
+          "median_5day_volume_after_over_before": 1.116004540295119
+        }
+      ]
+    },
+    {
+      "check": "FCX:source_hash",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "FCX:normalized_hash",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "FCX:identity_currency_timezone",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "FCX:listing_predates_window",
+      "pass": true,
+      "detail": "1995-07-10"
+    },
+    {
+      "check": "FCX:independent_exchange_calendar",
+      "pass": true,
+      "detail": {
+        "rows": 2513,
+        "missing": [],
+        "extra": [],
+        "duplicates": 0
+      }
+    },
+    {
+      "check": "FCX:normalized_date_order",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "FCX:arrays_aligned",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "FCX:events_preserved",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "FCX:event_dates_are_sessions",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "FCX:every_normalized_numeric_field",
+      "pass": true,
+      "detail": {
+        "maximum_absolute_error": 0.0,
+        "mismatches": []
+      }
+    },
+    {
+      "check": "FCX:finite_and_valid",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "FCX:positive_ohlc_consistent",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "FCX:split_price_continuity_diagnostic",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "NEE:source_hash",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "NEE:normalized_hash",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "NEE:identity_currency_timezone",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "NEE:listing_predates_window",
+      "pass": true,
+      "detail": "1973-02-21"
+    },
+    {
+      "check": "NEE:independent_exchange_calendar",
+      "pass": true,
+      "detail": {
+        "rows": 2513,
+        "missing": [],
+        "extra": [],
+        "duplicates": 0
+      }
+    },
+    {
+      "check": "NEE:normalized_date_order",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "NEE:arrays_aligned",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "NEE:events_preserved",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "NEE:event_dates_are_sessions",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "NEE:every_normalized_numeric_field",
+      "pass": true,
+      "detail": {
+        "maximum_absolute_error": 0.0,
+        "mismatches": []
+      }
+    },
+    {
+      "check": "NEE:finite_and_valid",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "NEE:positive_ohlc_consistent",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "NEE:split_price_continuity_diagnostic",
+      "pass": true,
+      "detail": [
+        {
+          "date": "2020-10-27",
+          "split_ratio": 4.0,
+          "close_ratio_across_event": 1.001552953015634,
+          "closer_to_continuous_than_unadjusted_split": true,
+          "median_5day_volume_after_over_before": 1.2914945362473347
+        }
+      ]
+    },
+    {
+      "check": "SO:source_hash",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "SO:normalized_hash",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "SO:identity_currency_timezone",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "SO:listing_predates_window",
+      "pass": true,
+      "detail": "1981-12-31"
+    },
+    {
+      "check": "SO:independent_exchange_calendar",
+      "pass": true,
+      "detail": {
+        "rows": 2513,
+        "missing": [],
+        "extra": [],
+        "duplicates": 0
+      }
+    },
+    {
+      "check": "SO:normalized_date_order",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "SO:arrays_aligned",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "SO:events_preserved",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "SO:event_dates_are_sessions",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "SO:every_normalized_numeric_field",
+      "pass": true,
+      "detail": {
+        "maximum_absolute_error": 0.0,
+        "mismatches": []
+      }
+    },
+    {
+      "check": "SO:finite_and_valid",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "SO:positive_ohlc_consistent",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "SO:split_price_continuity_diagnostic",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "AMT:source_hash",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "AMT:normalized_hash",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "AMT:identity_currency_timezone",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "AMT:listing_predates_window",
+      "pass": true,
+      "detail": "1998-02-27"
+    },
+    {
+      "check": "AMT:independent_exchange_calendar",
+      "pass": true,
+      "detail": {
+        "rows": 2513,
+        "missing": [],
+        "extra": [],
+        "duplicates": 0
+      }
+    },
+    {
+      "check": "AMT:normalized_date_order",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "AMT:arrays_aligned",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "AMT:events_preserved",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "AMT:event_dates_are_sessions",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "AMT:every_normalized_numeric_field",
+      "pass": true,
+      "detail": {
+        "maximum_absolute_error": 0.0,
+        "mismatches": []
+      }
+    },
+    {
+      "check": "AMT:finite_and_valid",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "AMT:positive_ohlc_consistent",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "AMT:split_price_continuity_diagnostic",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "SPG:source_hash",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "SPG:normalized_hash",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "SPG:identity_currency_timezone",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "SPG:listing_predates_window",
+      "pass": true,
+      "detail": "1993-12-14"
+    },
+    {
+      "check": "SPG:independent_exchange_calendar",
+      "pass": true,
+      "detail": {
+        "rows": 2513,
+        "missing": [],
+        "extra": [],
+        "duplicates": 0
+      }
+    },
+    {
+      "check": "SPG:normalized_date_order",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "SPG:arrays_aligned",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "SPG:events_preserved",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "SPG:event_dates_are_sessions",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "SPG:every_normalized_numeric_field",
+      "pass": true,
+      "detail": {
+        "maximum_absolute_error": 0.0,
+        "mismatches": []
+      }
+    },
+    {
+      "check": "SPG:finite_and_valid",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "SPG:positive_ohlc_consistent",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "SPG:split_price_continuity_diagnostic",
+      "pass": true,
+      "detail": []
+    }
+  ],
+  "interpretation_limits": [
+    "Tests independently confirm raw-response preservation, normalization and calendar consistency, not market-data truth.",
+    "Split price continuity is compatible with already split-adjusted prices; it does not fully verify historical volume adjustment.",
+    "Dividend-factor diagnostics are cross-field consistency checks using the same vendor; they are not an independent corporate-action source.",
+    "No missing quotes were imputed, no outliers were removed and no models were fitted by this validator."
+  ]
+}

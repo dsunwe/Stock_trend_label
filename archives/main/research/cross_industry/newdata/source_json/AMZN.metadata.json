@@ -1,0 +1,13 @@
+{
+  "symbol": "AMZN",
+  "request_url": "https://query1.finance.yahoo.com/v8/finance/chart/AMZN?period1=1469145600&period2=1784764800&interval=1d&events=div%2Csplits",
+  "retrieved_utc": "2026-10-21T13:34:21.792648+00:00",
+  "http_status": 200,
+  "content_type": "application/json;charset=utf-8",
+  "source_bytes": 273777,
+  "sha256": "1dddc35d9dd0d3065304b49e1fce4b76887259c3a7d6d7c3c8facfbde5b70a1d",
+  "attempts": 1,
+  "earlier_attempt_errors": [],
+  "cache_reused": false,
+  "source_path": "newdata/source_json/AMZN.json"
+}

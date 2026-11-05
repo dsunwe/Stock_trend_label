@@ -1,0 +1,298 @@
+{
+  "format_version": 1,
+  "generator": "scripts/rebuild_paper_tables.py",
+  "sources": {
+    "saved_statistics/aggregate_scores.csv": {
+      "sha256": "fd98e97628dee5efc75228f553ee696c1f2e07498b4670676310ea8d693d906d",
+      "rows": 72
+    },
+    "saved_statistics/aggregate_effects.csv": {
+      "sha256": "6e6d3d17d50dffcdfd927fb610d0fa1b9e6e1f3883408858cc8ead0cc1c6c9c7",
+      "rows": 144
+    },
+    "saved_statistics/context_scores.csv": {
+      "sha256": "464d019ccaedfd4a94108bf0acbfa64b4987d07dae5a03cb79717a61d7ac5c5b",
+      "rows": 150
+    },
+    "saved_statistics/asset_effects.csv": {
+      "sha256": "ed953558da81c548548168fa0a9636c02c04112f4151dbe11961af8fba9cd730",
+      "rows": 1200
+    },
+    "saved_statistics/asset_scores.csv": {
+      "sha256": "e4567e861832a26fb56ffdaa73d37a76b47bec71a0456d2968d1c8cf27fc0b1f",
+      "rows": 600
+    },
+    "research/cross_industry/protocol.json": {
+      "sha256": "bb3e2abe3301ca457d23404ddebacefe8c46794968ab4111865726d69702d9ac"
+    },
+    "research/cross_industry/sample_manifest.json": {
+      "sha256": "75059e687bc2949bd87fc0e5ec39197a8da689007697401ac5ccc4872d3c1b8e"
+    }
+  },
+  "outputs": {
+    "table_01_sample.csv": {
+      "rows": 11,
+      "columns": [
+        "Sector",
+        "OriginalTickers",
+        "AdditionalTickers",
+        "OriginalCount",
+        "AdditionalCount",
+        "TotalCount"
+      ],
+      "sha256": "927196ce791fa8688657c93c8510b55fb65f8052d9e696931e679b82089c081d"
+    },
+    "table_02_temporal_folds.csv": {
+      "rows": 6,
+      "columns": [
+        "Period",
+        "Fold",
+        "TrainStart",
+        "TrainEnd",
+        "TrainN",
+        "TestStart",
+        "TestEnd",
+        "TestN"
+      ],
+      "sha256": "e306e5084b6acf44ec400f45a7568787a75309dfc82afe76cb0f2a5dfd133c4e"
+    },
+    "table_03_baselines.csv": {
+      "rows": 4,
+      "columns": [
+        "Label",
+        "Baseline",
+        "SavedModel",
+        "ReportingSet",
+        "StockCount",
+        "Source",
+        "DevelopmentBA_pct",
+        "DevelopmentBA_raw",
+        "AuditBA_pct",
+        "AuditBA_raw"
+      ],
+      "sha256": "d3a987614e0e18c4cdc86b23f9c86fdbc18923339608f7863c8fde6cf0846473"
+    },
+    "table_04_primary_increments.csv": {
+      "rows": 8,
+      "columns": [
+        "ReportingSet",
+        "Period",
+        "Representation",
+        "Model",
+        "Label",
+        "M0BA_pct",
+        "M1BA_pct",
+        "DeltaBA_pp",
+        "CI95Low_pp",
+        "CI95High_pp",
+        "HolmP",
+        "HolmFamilySize",
+        "SignificantHolm05",
+        "BlockLength",
+        "Replicates"
+      ],
+      "sha256": "265a3f14da44e5af7a46ec19db6b0d31db04ad6575300fa0b57531cf8da083e9"
+    },
+    "table_05_label_contrasts.csv": {
+      "rows": 4,
+      "columns": [
+        "ReportingSet",
+        "Period",
+        "Representation",
+        "Model",
+        "Label",
+        "DeltaBA_pp",
+        "CI95Low_pp",
+        "CI95High_pp",
+        "HolmP",
+        "HolmFamilySize",
+        "SignificantHolm05",
+        "BlockLength",
+        "Replicates"
+      ],
+      "sha256": "8e5c16fdf6a17320e3e0bb0adfd77705d1635bb137359d37ac1d2d87a9356f32"
+    },
+    "table_06_secondary_controls.csv": {
+      "rows": 4,
+      "columns": [
+        "ReportingSet",
+        "Period",
+        "Representation",
+        "Model",
+        "Label",
+        "M0BA_pct",
+        "M1BA_pct",
+        "DeltaBA_pp",
+        "CI95Low_pp",
+        "CI95High_pp",
+        "HolmP",
+        "HolmFamilySize",
+        "SignificantHolm05",
+        "BlockLength",
+        "Replicates"
+      ],
+      "sha256": "7eb5e6db7b1dc65825313acc27be24a963cc469e7ec7459ea622b73daa77a232"
+    },
+    "table_S1_all_reporting_sets.csv": {
+      "rows": 24,
+      "columns": [
+        "ReportingSet",
+        "Period",
+        "StockCount",
+        "Representation",
+        "Model",
+        "Label",
+        "Effect",
+        "BlockLength",
+        "Estimate",
+        "CILower",
+        "CIUpper",
+        "Replicates",
+        "BootstrapP",
+        "HolmP",
+        "HolmFamilySize",
+        "SignificantHolm05",
+        "InferenceRole",
+        "Estimate_pp",
+        "CILower_pp",
+        "CIUpper_pp",
+        "M0BA_raw",
+        "M0BA_pct",
+        "M1BA_raw",
+        "M1BA_pct"
+      ],
+      "sha256": "8f2b0140b3a4061479500f852de0126a5a9b29bef2337ce642629b2cdae2a91f"
+    },
+    "table_S2_block_sensitivity.csv": {
+      "rows": 48,
+      "columns": [
+        "ReportingSet",
+        "Period",
+        "StockCount",
+        "Representation",
+        "Model",
+        "Label",
+        "Effect",
+        "BlockLength",
+        "Estimate",
+        "CILower",
+        "CIUpper",
+        "Replicates",
+        "BootstrapP",
+        "HolmP",
+        "HolmFamilySize",
+        "SignificantHolm05",
+        "InferenceRole",
+        "Estimate_pp",
+        "CILower_pp",
+        "CIUpper_pp",
+        "M0BA_raw",
+        "M0BA_pct",
+        "M1BA_raw",
+        "M1BA_pct"
+      ],
+      "sha256": "428431bfb6cc62a981c3463940b617750a8aa5ee650caf57b4ffe04e92817fc8"
+    },
+    "table_S3_asset_effects.csv": {
+      "rows": 1200,
+      "columns": [
+        "Asset",
+        "Period",
+        "StockCount",
+        "Representation",
+        "Model",
+        "Label",
+        "Effect",
+        "BlockLength",
+        "Estimate",
+        "CILower",
+        "CIUpper",
+        "Replicates",
+        "BootstrapP",
+        "HolmP",
+        "HolmFamilySize",
+        "SignificantHolm05",
+        "InferenceRole"
+      ],
+      "sha256": "ed953558da81c548548168fa0a9636c02c04112f4151dbe11961af8fba9cd730"
+    },
+    "table_S4_source_scores.csv": {
+      "rows": 72,
+      "columns": [
+        "ReportingSet",
+        "StockCount",
+        "Period",
+        "Representation",
+        "Model",
+        "Label",
+        "Input",
+        "Rows",
+        "StartDate",
+        "EndDate",
+        "BalancedAccuracy",
+        "Accuracy",
+        "MacroF1",
+        "ROCAUC",
+        "ActualPositiveShare",
+        "PredictedPositiveShare"
+      ],
+      "sha256": "fd98e97628dee5efc75228f553ee696c1f2e07498b4670676310ea8d693d906d"
+    },
+    "table_S5_context_scores.csv": {
+      "rows": 150,
+      "columns": [
+        "Asset",
+        "Period",
+        "Label",
+        "Model",
+        "Rows",
+        "StartDate",
+        "EndDate",
+        "BalancedAccuracy",
+        "Accuracy",
+        "MacroF1",
+        "ROCAUC",
+        "ActualPositiveShare",
+        "PredictedPositiveShare"
+      ],
+      "sha256": "464d019ccaedfd4a94108bf0acbfa64b4987d07dae5a03cb79717a61d7ac5c5b"
+    }
+  },
+  "display_units": {
+    "BA_pct": "100 times saved balanced accuracy",
+    "pp": "100 times saved BA increment or contrast",
+    "rounding": "3 decimal places; p-values remain saved raw text"
+  },
+  "verification": {
+    "aggregate_BA_equal_stock_reconciliations": 72,
+    "aggregate_effect_score_and_asset_reconciliations": 144,
+    "supplementary_raw_effect_cells_exact": 1224,
+    "S3_byte_identical_to_asset_effects": true,
+    "CSV_round_trip": true,
+    "S4_byte_identical_to_aggregate_scores": true,
+    "S5_byte_identical_to_context_scores": true,
+    "descriptive_p_values_left_blank": true,
+    "rule_source_identifier": "KnownComponentRule",
+    "rule_definition": "Predict 1 iff S > 0, equivalent to Close > SMA5; ties predict 0",
+    "primary_Holm_significant_rows": [
+      [
+        "development",
+        "LR",
+        "L1"
+      ],
+      [
+        "development",
+        "XGBoost",
+        "L1"
+      ]
+    ]
+  },
+  "notes": [
+    "All estimates, intervals, and p-values are read from saved CSVs. No fitting, resampling, or statistical testing is performed.",
+    "Intervals are pointwise 95% percentile intervals, not simultaneous or multiplicity-adjusted.",
+    "Primary additional22 Holm family contains 12 tests across both periods, including four label contrasts; secondary family contains four tests.",
+    "Uncertainty is conditional on the fixed selected stocks, trained models, and protocol. Nonsignificance is not equivalence.",
+    "Development scores use 1250 OOF origins per stock; the audit is retrospective, with 406 origins per stock.",
+    "All25 and original3 summaries, and all per-stock results, are descriptive."
+  ]
+}
