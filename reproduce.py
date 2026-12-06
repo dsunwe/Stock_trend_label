@@ -69,9 +69,9 @@ def verify_files(root, files):
             require(path.stat().st_size == record["bytes"], f"Byte count mismatch: {path}")
 
 
-def environment_check():
-    require(os.name != "nt", "Native Windows is not supported by the frozen study's path and CSV-byte checks. Use WSL2 with Ubuntu and its Linux Python; do not modify frozen source.")
-    require(platform.python_version() == "3.12.14", f"Python 3.12.14 is required; found {platform.python_version()}. Run bash setup.sh and use .venv/bin/python.")
+def environment_check(*, check_only=False):
+    require(os.name != "nt" or check_only, "Only the reproduction check supports native Windows. Use WSL2 with Ubuntu for the other commands.")
+    require(platform.python_version() == "3.12.14", f"Python 3.12.14 is required; found {platform.python_version()}.")
     failures = []
     versions = {}
     for package, expected in PINS.items():
@@ -100,6 +100,8 @@ class Runner:
         self.env.update(PYTHONDONTWRITEBYTECODE="1", OMP_NUM_THREADS="1", OPENBLAS_NUM_THREADS="1",
                         MKL_NUM_THREADS="1", NUMEXPR_NUM_THREADS="1", MPLBACKEND="Agg",
                         MPLCONFIGDIR=str(self.work / "matplotlib_cache"))
+        if os.name == "nt":
+            self.env["PYTHONUTF8"] = "1"
         # Ignore a caller's repository-routing overrides; all Git operations are local.
         for key in ("GIT_DIR", "GIT_WORK_TREE", "GIT_INDEX_FILE", "GIT_COMMON_DIR"):
             self.env.pop(key, None)
@@ -187,8 +189,9 @@ class Runner:
         return result["run_fingerprint"]
 
     def check(self):
-        self.python("recovered_inputs", ARCHIVES / "main/scripts/verify_recovered_inputs.py",
-                    "--output", self.logs / "recovered_inputs.json")
+        recovery_verifier = (ROOT / "tools/verify_recovered_inputs_windows.py" if os.name == "nt"
+                             else ARCHIVES / "main/scripts/verify_recovered_inputs.py")
+        self.python("recovered_inputs", recovery_verifier, "--output", self.logs / "recovered_inputs.json")
         self.python("main_dry_run", ARCHIVES / "main/research/cross_industry/run_experiment.py",
                     "--output", self.work / "check_only_not_fitted", "--workers", self.args.workers, "--dry-run")
         self.preflight(ARCHIVES / "supplement", "supplement")
@@ -252,19 +255,26 @@ class Runner:
         require(all(item["within_tolerance"] for item in table_report.values()), "Replayed publication table values differ; see replayed_publication_tables.json.")
         print(f"REPLAY COMPLETE (saved predictions; no new model fits). Output: {output}")
 
-    def main(self, smoke=False):
-        label = "smoke" if smoke else "main"
-        output = self.work / label
-        package = self.copy("main", output / "package", "smoke" if smoke else "refit")
-        git = ["git", "-c", "core.hooksPath=/dev/null", "-C", package]
+    def prepare_main_git(self, package):
+        git = ["git", "-c", "core.hooksPath=/dev/null", "-C", str(package)]
         if not (package / ".git").exists():
             self.run("local_git_init", [*git, "init"])
+        head = subprocess.run([*git, "rev-parse", "--verify", "--quiet", "HEAD^{commit}"],
+                              env=self.env, capture_output=True, encoding="utf-8", errors="replace")
+        require(head.returncode in (0, 1), f"Unable to check local provenance at {package}: {head.stderr.strip()}")
+        if head.returncode == 1:
             self.run("local_git_name", [*git, "config", "--local", "user.name", "Local Reproduction"])
             self.run("local_git_email", [*git, "config", "--local", "user.email", "reproduction@localhost"])
             self.run("local_git_line_endings", [*git, "config", "--local", "core.autocrlf", "false"])
             self.run("local_git_stage", [*git, "add", "research/cross_industry"])
             self.run("local_git_commit", [*git, "-c", "commit.gpgsign=false", "commit", "-m", "Local frozen study snapshot for reproduction"])
         self.run("local_git_head", [*git, "rev-parse", "HEAD"])
+
+    def main(self, smoke=False):
+        label = "smoke" if smoke else "main"
+        output = self.work / label
+        package = self.copy("main", output / "package", "smoke" if smoke else "refit")
+        self.prepare_main_git(package)
         run = output / "run"
         stats = output / "statistics"
         study = package / "research/cross_industry"
@@ -397,7 +407,7 @@ def main():
     parser.add_argument("--workers", type=int, default=2, help="Main experiment workers only (default: 2); supplement remains serial")
     args = parser.parse_args()
     require(args.workers >= 1, "--workers must be at least 1")
-    environment = environment_check()
+    environment = environment_check(check_only=args.command == "check")
     runner = Runner(args)
     write_json(runner.logs / "environment.json", environment)
     runner.verify_archives()

@@ -300,19 +300,20 @@ def main(argv=None):
     parser.add_argument("--actual-run", type=Path, required=True)
     parser.add_argument("--reference-statistics", type=Path)
     parser.add_argument("--actual-statistics", type=Path)
-    parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--output", type=Path, required=True, help="JSON report path outside the input directories")
     parser.add_argument("--strict", action="store_true")
     parser.add_argument("--tolerance", type=float, default=1e-12)
     parser.add_argument("--label", default="comparison")
     args = parser.parse_args(argv)
     try:
-        for reference in (args.reference_run, args.reference_statistics):
-            if reference is not None and args.output.resolve().is_relative_to(reference.resolve()):
-                raise ValueError("Comparison report must be outside the reference input directories")
+        output = args.output.resolve()
+        inputs = (args.reference_run, args.actual_run, args.reference_statistics, args.actual_statistics)
+        if any(directory is not None and output.is_relative_to(directory.resolve()) for directory in inputs):
+            raise ValueError("Comparison report must be outside the input directories")
         report = compare_results(args.reference_run, args.actual_run,
                                  args.reference_statistics, args.actual_statistics,
                                  args.tolerance, args.label)
-        write_report(report, args.output)
+        write_report(report, output)
     except (OSError, ValueError, csv.Error, sqlite3.Error) as error:
         print(json.dumps({"status": "error", "error": type(error).__name__, "message": str(error)}), file=sys.stderr)
         return 2

@@ -7,8 +7,8 @@ Writes to posthoc/output/:
     sma_rule_by_window.csv  SMA-k rule vs. its random-walk value, k = 5, 10, 20 (Table VI)
     redundancy_with_S.csv   correlation of each feature with S, and R^2 of S (Table VIII)
     l2_aggregation.csv      pooled vs. fold-averaged L2 increments (Table XV)
-    label_ties.csv          origins where a price tie is labelled class 1 (Section III-A)
-    label_tie_effect.csv    every test redone with those labels set to class 0
+    label_ties.csv          origins where decimal and frozen labels disagree (Section III-A)
+    label_tie_effect.csv    main-archive tests redone with matched labels set to class 0
 """
 import json
 import math
@@ -123,7 +123,7 @@ def l2_aggregation(pred):
 
 
 def label_ties(pred):
-    """Origins where float64 gives class 1 although exact arithmetic does not.
+    """Find origins where decimal arithmetic gives a different label from the frozen one.
 
     'stored': exact decimal arithmetic on the prices as stored in the CSV files.
     'quoted': prices restored to their shortest float32 decimal, i.e. the quoted value.
@@ -197,6 +197,7 @@ def tests(pred, block):
 def tie_effect(pred, ties):
     tied = set(zip(ties.asset, ties.date, ties.label))
     hit = np.array([k in tied for k in zip(pred.Asset, pred.Date, pred.Label)])
+    changed_rows = int((pred.loc[hit, "Actual"] != 0).sum())
     relabelled = pred.copy()
     relabelled.loc[hit, "Actual"] = 0
     rows = []
@@ -205,7 +206,7 @@ def tie_effect(pred, ties):
         rows += [{"block": block, "period": k[0], "test": k[1],
                   "estimate_pp": before[k][0], "estimate_relabelled_pp": after[k][0],
                   "holm_p": before[k][1], "holm_p_relabelled": after[k][1]} for k in before]
-    return pd.DataFrame(rows), int(hit.sum())
+    return pd.DataFrame(rows), int(hit.sum()), changed_rows
 
 
 def main():
@@ -216,12 +217,13 @@ def main():
     l2_aggregation(pred).to_csv(OUT / "l2_aggregation.csv", index=False)
     ties = label_ties(pred)
     ties.to_csv(OUT / "label_ties.csv", index=False)
-    effect, rows = tie_effect(pred, ties)
+    effect, matched_rows, changed_rows = tie_effect(pred, ties)
     effect.to_csv(OUT / "label_tie_effect.csv", index=False)
 
     flips = ((effect.holm_p < 0.05) != (effect.holm_p_relabelled < 0.05)).sum()
-    print(f"Label ties: {len(ties)} ({(ties.label == 'L1').sum()} L1, {(ties.label == 'L2').sum()} L2), "
-          f"{ties.evaluation_date.sum()} on evaluation dates, {rows} prediction rows relabelled")
+    print(f"Label disagreements: {len(ties)} ({(ties.label == 'L1').sum()} L1, "
+          f"{(ties.label == 'L2').sum()} L2), {ties.evaluation_date.sum()} on evaluation dates, "
+          f"{matched_rows} prediction rows matched, {changed_rows} labels changed")
     print(f"Largest change: estimate {(effect.estimate_relabelled_pp - effect.estimate_pp).abs().max():.3f} pp, "
           f"Holm p {(effect.holm_p_relabelled - effect.holm_p).abs().max():.3f}; significance changes: {flips}")
     print(f"Outputs written to {OUT.relative_to(ROOT)}/")

@@ -1,0 +1,1057 @@
+period,aggregation,asset,comparison,input,roc_auc
+development,pooled,MSFT,LR L1,M0,0.7571767776161547
+development,pooled,MSFT,LR L1,M1,0.7097736801574399
+development,fold-averaged,MSFT,LR L1,M0,0.7535606038837106
+development,fold-averaged,MSFT,LR L1,M1,0.7489710698490148
+development,pooled,MSFT,LR L2,M0,0.5
+development,pooled,MSFT,LR L2,M1,0.4849921752738654
+development,fold-averaged,MSFT,LR L2,M0,0.5
+development,fold-averaged,MSFT,LR L2,M1,0.5256812088375402
+development,pooled,MSFT,XGBoost L1,M0,0.7515949880208779
+development,pooled,MSFT,XGBoost L1,M1,0.7405811478565928
+development,fold-averaged,MSFT,XGBoost L1,M0,0.7491992339376664
+development,fold-averaged,MSFT,XGBoost L1,M1,0.7450202977123115
+development,pooled,MSFT,XGBoost L2,M0,0.5
+development,pooled,MSFT,XGBoost L2,M1,0.49760824204486176
+development,fold-averaged,MSFT,XGBoost L2,M0,0.5
+development,fold-averaged,MSFT,XGBoost L2,M1,0.5146212145725559
+development,pooled,MSFT,LR L1 SV,M0,0.7540483015316163
+development,pooled,MSFT,LR L1 SV,M1,0.7127791563275434
+development,fold-averaged,MSFT,LR L1 SV,M0,0.7528034320310832
+development,fold-averaged,MSFT,LR L1 SV,M1,0.754808517633469
+development,pooled,MSFT,XGBoost L1 SV,M0,0.7524706939334304
+development,pooled,MSFT,XGBoost L1 SV,M1,0.7405811478565928
+development,fold-averaged,MSFT,XGBoost L1 SV,M0,0.7528058281913707
+development,fold-averaged,MSFT,XGBoost L1 SV,M1,0.7450202977123115
+development,pooled,MSFT,LR L2S,M0,0.4964684402712572
+development,pooled,MSFT,LR L2S,M1,0.4872900365153886
+development,fold-averaged,MSFT,LR L2S,M0,0.5086309363831527
+development,fold-averaged,MSFT,LR L2S,M1,0.5209228853493316
+development,pooled,MSFT,XGBoost L2S,M0,0.5110798122065727
+development,pooled,MSFT,XGBoost L2S,M1,0.497433489827856
+development,fold-averaged,MSFT,XGBoost L2S,M0,0.5111924750944136
+development,fold-averaged,MSFT,XGBoost L2S,M1,0.5144164800867899
+development,pooled,CSCO,LR L1,M0,0.7456007407100885
+development,pooled,CSCO,LR L1,M1,0.7449464123148225
+development,fold-averaged,CSCO,LR L1,M0,0.7580888159641932
+development,fold-averaged,CSCO,LR L1,M1,0.7526399276260345
+development,pooled,CSCO,LR L2,M0,0.5
+development,pooled,CSCO,LR L2,M1,0.510415456242689
+development,fold-averaged,CSCO,LR L2,M0,0.5
+development,fold-averaged,CSCO,LR L2,M1,0.5247173030598097
+development,pooled,CSCO,XGBoost L1,M0,0.7450136555491186
+development,pooled,CSCO,XGBoost L1,M1,0.7309701646941985
+development,fold-averaged,CSCO,XGBoost L1,M0,0.7536861556173127
+development,fold-averaged,CSCO,XGBoost L1,M1,0.7365130430163597
+development,pooled,CSCO,XGBoost L2,M0,0.5
+development,pooled,CSCO,XGBoost L2,M1,0.4754016025367904
+development,fold-averaged,CSCO,XGBoost L2,M0,0.5
+development,fold-averaged,CSCO,XGBoost L2,M1,0.47362478092337906
+development,pooled,CSCO,LR L1 SV,M0,0.7511819291566664
+development,pooled,CSCO,LR L1 SV,M1,0.7434463709343706
+development,fold-averaged,CSCO,LR L1 SV,M0,0.7589901264690697
+development,fold-averaged,CSCO,LR L1 SV,M1,0.7503750319249882
+development,pooled,CSCO,XGBoost L1 SV,M0,0.7432756765703882
+development,pooled,CSCO,XGBoost L1 SV,M1,0.7309701646941985
+development,fold-averaged,CSCO,XGBoost L1 SV,M0,0.7514011790476419
+development,fold-averaged,CSCO,XGBoost L1 SV,M1,0.7365130430163597
+development,pooled,CSCO,LR L2S,M0,0.5251987677561128
+development,pooled,CSCO,LR L2S,M1,0.5094651927253196
+development,fold-averaged,CSCO,LR L2S,M0,0.5317912085292801
+development,fold-averaged,CSCO,LR L2S,M1,0.5211934737930183
+development,pooled,CSCO,XGBoost L2S,M0,0.4712093394377435
+development,pooled,CSCO,XGBoost L2S,M1,0.4620643442019723
+development,fold-averaged,CSCO,XGBoost L2S,M0,0.46534002990237766
+development,fold-averaged,CSCO,XGBoost L2S,M1,0.4596131709298614
+development,pooled,GOOGL,LR L1,M0,0.7461286436876136
+development,pooled,GOOGL,LR L1,M1,0.7182469707872395
+development,fold-averaged,GOOGL,LR L1,M0,0.7443360778615853
+development,fold-averaged,GOOGL,LR L1,M1,0.7331951240191398
+development,pooled,GOOGL,LR L2,M0,0.5
+development,pooled,GOOGL,LR L2,M1,0.4916153159882153
+development,fold-averaged,GOOGL,LR L2,M0,0.5
+development,fold-averaged,GOOGL,LR L2,M1,0.5422009854754865
+development,pooled,GOOGL,XGBoost L1,M0,0.7392386178829644
+development,pooled,GOOGL,XGBoost L1,M1,0.7219502937618117
+development,fold-averaged,GOOGL,XGBoost L1,M0,0.7349815796604462
+development,fold-averaged,GOOGL,XGBoost L1,M1,0.7210895349235225
+development,pooled,GOOGL,XGBoost L2,M0,0.5
+development,pooled,GOOGL,XGBoost L2,M1,0.484082586414374
+development,fold-averaged,GOOGL,XGBoost L2,M0,0.5
+development,fold-averaged,GOOGL,XGBoost L2,M1,0.5179183815106325
+development,pooled,GOOGL,LR L1 SV,M0,0.7491150244208451
+development,pooled,GOOGL,LR L1 SV,M1,0.7324408456755467
+development,fold-averaged,GOOGL,LR L1 SV,M0,0.7418073390578548
+development,fold-averaged,GOOGL,LR L1 SV,M1,0.7355448253551996
+development,pooled,GOOGL,XGBoost L1 SV,M0,0.7297048675633716
+development,pooled,GOOGL,XGBoost L1 SV,M1,0.7219502937618117
+development,fold-averaged,GOOGL,XGBoost L1 SV,M0,0.7244795290276015
+development,fold-averaged,GOOGL,XGBoost L1 SV,M1,0.7210895349235225
+development,pooled,GOOGL,LR L2S,M0,0.5469132536619776
+development,pooled,GOOGL,LR L2S,M1,0.49126260425743806
+development,fold-averaged,GOOGL,LR L2S,M0,0.5628500238248918
+development,fold-averaged,GOOGL,LR L2S,M1,0.5415051848238244
+development,pooled,GOOGL,XGBoost L2S,M0,0.519226679530271
+development,pooled,GOOGL,XGBoost L2S,M1,0.4970914249553923
+development,fold-averaged,GOOGL,XGBoost L2S,M0,0.5348698569073238
+development,fold-averaged,GOOGL,XGBoost L2S,M1,0.5283609169911775
+development,pooled,VZ,LR L1,M0,0.757164667393675
+development,pooled,VZ,LR L1,M1,0.7437937006863814
+development,fold-averaged,VZ,LR L1,M0,0.7542543913416428
+development,fold-averaged,VZ,LR L1,M1,0.7480857457137996
+development,pooled,VZ,LR L2,M0,0.5
+development,pooled,VZ,LR L2,M1,0.5217755315226742
+development,fold-averaged,VZ,LR L2,M0,0.5
+development,fold-averaged,VZ,LR L2,M1,0.5601884301555564
+development,pooled,VZ,XGBoost L1,M0,0.7472256078003721
+development,pooled,VZ,XGBoost L1,M1,0.7354904099044198
+development,fold-averaged,VZ,XGBoost L1,M0,0.748373893201123
+development,fold-averaged,VZ,XGBoost L1,M1,0.7384461723182538
+development,pooled,VZ,XGBoost L2,M0,0.5
+development,pooled,VZ,XGBoost L2,M1,0.5265556511408791
+development,fold-averaged,VZ,XGBoost L2,M0,0.5
+development,fold-averaged,VZ,XGBoost L2,M1,0.549398464169165
+development,pooled,VZ,LR L1 SV,M0,0.7601693501828212
+development,pooled,VZ,LR L1 SV,M1,0.7510885881069985
+development,fold-averaged,VZ,LR L1 SV,M0,0.7575741420373712
+development,fold-averaged,VZ,LR L1 SV,M1,0.7525165506091482
+development,pooled,VZ,XGBoost L1 SV,M0,0.7458874847648983
+development,pooled,VZ,XGBoost L1 SV,M1,0.7354904099044198
+development,fold-averaged,VZ,XGBoost L1 SV,M0,0.745653560948184
+development,fold-averaged,VZ,XGBoost L1 SV,M1,0.7384461723182538
+development,pooled,VZ,LR L2S,M0,0.5132214985047724
+development,pooled,VZ,LR L2S,M1,0.5232041907336856
+development,fold-averaged,VZ,LR L2S,M0,0.5187347909342802
+development,fold-averaged,VZ,LR L2S,M1,0.5586806022335649
+development,pooled,VZ,XGBoost L2S,M0,0.4852435889557986
+development,pooled,VZ,XGBoost L2S,M1,0.5087716603170702
+development,fold-averaged,VZ,XGBoost L2S,M0,0.4899297485575228
+development,fold-averaged,VZ,XGBoost L2S,M1,0.5319240169048992
+development,pooled,AMZN,LR L1,M0,0.7640875745369154
+development,pooled,AMZN,LR L1,M1,0.7563978873514138
+development,fold-averaged,AMZN,LR L1,M0,0.7628864959162823
+development,fold-averaged,AMZN,LR L1,M1,0.7591269967489545
+development,pooled,AMZN,LR L2,M0,0.5
+development,pooled,AMZN,LR L2,M1,0.48789890050952
+development,fold-averaged,AMZN,LR L2,M0,0.5
+development,fold-averaged,AMZN,LR L2,M1,0.5038999517475993
+development,pooled,AMZN,XGBoost L1,M0,0.7557386598568163
+development,pooled,AMZN,XGBoost L1,M1,0.7408273760145212
+development,fold-averaged,AMZN,XGBoost L1,M0,0.7560032946520058
+development,fold-averaged,AMZN,XGBoost L1,M1,0.7426808605377098
+development,pooled,AMZN,XGBoost L2,M0,0.5
+development,pooled,AMZN,XGBoost L2,M1,0.4742532541205108
+development,fold-averaged,AMZN,XGBoost L2,M0,0.5
+development,fold-averaged,AMZN,XGBoost L2,M1,0.4927091544021415
+development,pooled,AMZN,LR L1 SV,M0,0.7650237555943319
+development,pooled,AMZN,LR L1 SV,M1,0.762433654668813
+development,fold-averaged,AMZN,LR L1 SV,M0,0.7619776980850372
+development,fold-averaged,AMZN,LR L1 SV,M1,0.759457084370423
+development,pooled,AMZN,XGBoost L1 SV,M0,0.7491892932093067
+development,pooled,AMZN,XGBoost L1 SV,M1,0.7408273760145212
+development,fold-averaged,AMZN,XGBoost L1 SV,M0,0.7507802461189774
+development,fold-averaged,AMZN,XGBoost L1 SV,M1,0.7426808605377098
+development,pooled,AMZN,LR L2S,M0,0.4960496730408235
+development,pooled,AMZN,LR L2S,M1,0.4910550364090187
+development,fold-averaged,AMZN,LR L2S,M0,0.5103368168341376
+development,fold-averaged,AMZN,LR L2S,M1,0.5029265106509835
+development,pooled,AMZN,XGBoost L2S,M0,0.4828733213688966
+development,pooled,AMZN,XGBoost L2S,M1,0.4695538605936836
+development,fold-averaged,AMZN,XGBoost L2S,M0,0.4973225827385881
+development,fold-averaged,AMZN,XGBoost L2S,M1,0.49573142760539585
+development,pooled,HD,LR L1,M0,0.7623731697582086
+development,pooled,HD,LR L1,M1,0.7552386404218222
+development,fold-averaged,HD,LR L1,M0,0.7681128047889553
+development,fold-averaged,HD,LR L1,M1,0.7667902170015547
+development,pooled,HD,LR L2,M0,0.5
+development,pooled,HD,LR L2,M1,0.4700419038088686
+development,fold-averaged,HD,LR L2,M0,0.5
+development,fold-averaged,HD,LR L2,M1,0.5143330208939139
+development,pooled,HD,XGBoost L1,M0,0.7689562632607189
+development,pooled,HD,XGBoost L1,M1,0.7617902233052539
+development,fold-averaged,HD,XGBoost L1,M0,0.766016517718876
+development,fold-averaged,HD,XGBoost L1,M1,0.7625589966705901
+development,pooled,HD,XGBoost L2,M0,0.5
+development,pooled,HD,XGBoost L2,M1,0.4687623783017491
+development,fold-averaged,HD,XGBoost L2,M0,0.5
+development,fold-averaged,HD,XGBoost L2,M1,0.4963347051217273
+development,pooled,HD,LR L1 SV,M0,0.7643767199546248
+development,pooled,HD,LR L1 SV,M1,0.7572789530071634
+development,fold-averaged,HD,LR L1 SV,M0,0.7667418263464499
+development,fold-averaged,HD,LR L1 SV,M1,0.7697034957468588
+development,pooled,HD,XGBoost L1 SV,M0,0.7661281851984119
+development,pooled,HD,XGBoost L1 SV,M1,0.7617902233052539
+development,fold-averaged,HD,XGBoost L1 SV,M0,0.7653532848376151
+development,fold-averaged,HD,XGBoost L1 SV,M1,0.7625589966705901
+development,pooled,HD,LR L2S,M0,0.5058425584255842
+development,pooled,HD,LR L2S,M1,0.47843048345737693
+development,fold-averaged,HD,LR L2S,M0,0.502677967628661
+development,fold-averaged,HD,LR L2S,M1,0.5190582377121157
+development,pooled,HD,XGBoost L2S,M0,0.512586778410157
+development,pooled,HD,XGBoost L2S,M1,0.4618344382596368
+development,fold-averaged,HD,XGBoost L2S,M0,0.510054558256606
+development,fold-averaged,HD,XGBoost L2S,M1,0.49410360344797805
+development,pooled,PG,LR L1,M0,0.7683891354777431
+development,pooled,PG,LR L1,M1,0.7635695628462356
+development,fold-averaged,PG,LR L1,M0,0.7726378296609453
+development,fold-averaged,PG,LR L1,M1,0.76797035781597
+development,pooled,PG,LR L2,M0,0.5
+development,pooled,PG,LR L2,M1,0.5403497103791751
+development,fold-averaged,PG,LR L2,M0,0.5
+development,fold-averaged,PG,LR L2,M1,0.5491243362502451
+development,pooled,PG,XGBoost L1,M0,0.7618812772519825
+development,pooled,PG,XGBoost L1,M1,0.7593984275720261
+development,fold-averaged,PG,XGBoost L1,M0,0.7653849132953655
+development,fold-averaged,PG,XGBoost L1,M1,0.7607134681735352
+development,pooled,PG,XGBoost L2,M0,0.5
+development,pooled,PG,XGBoost L2,M1,0.4865939198960613
+development,fold-averaged,PG,XGBoost L2,M0,0.5
+development,fold-averaged,PG,XGBoost L2,M1,0.49899593069470216
+development,pooled,PG,LR L1 SV,M0,0.7701191715658262
+development,pooled,PG,LR L1 SV,M1,0.7686057161644865
+development,fold-averaged,PG,LR L1 SV,M0,0.7730602055814048
+development,fold-averaged,PG,LR L1 SV,M1,0.7739646389052146
+development,pooled,PG,XGBoost L1 SV,M0,0.7593371065342133
+development,pooled,PG,XGBoost L1 SV,M1,0.7593984275720261
+development,fold-averaged,PG,XGBoost L1 SV,M0,0.7613161130955552
+development,fold-averaged,PG,XGBoost L1 SV,M1,0.7607134681735352
+development,pooled,PG,LR L2S,M0,0.5173888497915813
+development,pooled,PG,LR L2S,M1,0.5329074734288682
+development,fold-averaged,PG,LR L2S,M0,0.5231626451880648
+development,fold-averaged,PG,LR L2S,M1,0.543413012987882
+development,pooled,PG,XGBoost L2S,M0,0.5016562650642785
+development,pooled,PG,XGBoost L2S,M1,0.4910535908084378
+development,fold-averaged,PG,XGBoost L2S,M0,0.505743297836801
+development,fold-averaged,PG,XGBoost L2S,M1,0.49680812588263434
+development,pooled,KO,LR L1,M0,0.7783948051948052
+development,pooled,KO,LR L1,M1,0.7759948051948052
+development,fold-averaged,KO,LR L1,M0,0.7882072358676879
+development,fold-averaged,KO,LR L1,M1,0.7823802999916385
+development,pooled,KO,LR L2,M0,0.5
+development,pooled,KO,LR L2,M1,0.518892996714597
+development,fold-averaged,KO,LR L2,M0,0.5
+development,fold-averaged,KO,LR L2,M1,0.5357379865555314
+development,pooled,KO,XGBoost L1,M0,0.781112987012987
+development,pooled,KO,XGBoost L1,M1,0.7747350649350649
+development,fold-averaged,KO,XGBoost L1,M0,0.7855152599142692
+development,fold-averaged,KO,XGBoost L1,M1,0.778726899815517
+development,pooled,KO,XGBoost L2,M0,0.5
+development,pooled,KO,XGBoost L2,M1,0.4892986423593155
+development,fold-averaged,KO,XGBoost L2,M0,0.5
+development,fold-averaged,KO,XGBoost L2,M1,0.49932001854850083
+development,pooled,KO,LR L1 SV,M0,0.781387012987013
+development,pooled,KO,LR L1 SV,M1,0.7817116883116884
+development,fold-averaged,KO,LR L1 SV,M0,0.7848145852414383
+development,fold-averaged,KO,LR L1 SV,M1,0.7838237740175384
+development,pooled,KO,XGBoost L1 SV,M0,0.7760389610389611
+development,pooled,KO,XGBoost L1 SV,M1,0.7747350649350649
+development,fold-averaged,KO,XGBoost L1 SV,M0,0.7784297344576496
+development,fold-averaged,KO,XGBoost L1 SV,M1,0.778726899815517
+development,pooled,KO,LR L2S,M0,0.4938395478132903
+development,pooled,KO,LR L2S,M1,0.5176220577376772
+development,fold-averaged,KO,LR L2S,M0,0.4952845659565435
+development,fold-averaged,KO,LR L2S,M1,0.5301395414034035
+development,pooled,KO,XGBoost L2S,M0,0.49675833378356476
+development,pooled,KO,XGBoost L2S,M1,0.4921466776780408
+development,fold-averaged,KO,XGBoost L2S,M0,0.4960619333694005
+development,fold-averaged,KO,XGBoost L2S,M1,0.5018510464110812
+development,pooled,UNH,LR L1,M0,0.7515284304844783
+development,pooled,UNH,LR L1,M1,0.7515903677265677
+development,fold-averaged,UNH,LR L1,M0,0.7623812622642725
+development,fold-averaged,UNH,LR L1,M1,0.7593665860518243
+development,pooled,UNH,LR L2,M0,0.5
+development,pooled,UNH,LR L2,M1,0.5267827657378741
+development,fold-averaged,UNH,LR L2,M0,0.5
+development,fold-averaged,UNH,LR L2,M1,0.522102125685991
+development,pooled,UNH,XGBoost L1,M0,0.745957949774058
+development,pooled,UNH,XGBoost L1,M1,0.7508135714820292
+development,fold-averaged,UNH,XGBoost L1,M0,0.7519266617159213
+development,fold-averaged,UNH,XGBoost L1,M1,0.7526944713298992
+development,pooled,UNH,XGBoost L2,M0,0.5
+development,pooled,UNH,XGBoost L2,M1,0.4865608875128999
+development,fold-averaged,UNH,XGBoost L2,M0,0.5
+development,fold-averaged,UNH,XGBoost L2,M1,0.4834844776780372
+development,pooled,UNH,LR L1 SV,M0,0.7569169705462606
+development,pooled,UNH,LR L1 SV,M1,0.754369801465332
+development,fold-averaged,UNH,LR L1 SV,M0,0.7630193026618344
+development,fold-averaged,UNH,LR L1 SV,M1,0.761992819768322
+development,pooled,UNH,XGBoost L1 SV,M0,0.7490509408009002
+development,pooled,UNH,XGBoost L1 SV,M1,0.7508135714820292
+development,fold-averaged,UNH,XGBoost L1 SV,M0,0.7493414099166293
+development,fold-averaged,UNH,XGBoost L1 SV,M1,0.7526944713298992
+development,pooled,UNH,LR L2S,M0,0.5069814241486068
+development,pooled,UNH,LR L2S,M1,0.5266666666666666
+development,fold-averaged,UNH,LR L2S,M0,0.514705310409105
+development,fold-averaged,UNH,LR L2S,M1,0.5230864589973099
+development,pooled,UNH,XGBoost L2S,M0,0.4897471620227038
+development,pooled,UNH,XGBoost L2S,M1,0.506265479876161
+development,fold-averaged,UNH,XGBoost L2S,M0,0.48895750852451164
+development,fold-averaged,UNH,XGBoost L2S,M1,0.50192947914151
+development,pooled,AMGN,LR L1,M0,0.7821712453649643
+development,pooled,AMGN,LR L1,M1,0.7792749882203511
+development,fold-averaged,AMGN,LR L1,M0,0.7908081075206217
+development,fold-averaged,AMGN,LR L1,M1,0.7887647799109923
+development,pooled,AMGN,LR L2,M0,0.5
+development,pooled,AMGN,LR L2,M1,0.5401688219586317
+development,fold-averaged,AMGN,LR L2,M0,0.5
+development,fold-averaged,AMGN,LR L2,M1,0.55000836644305
+development,pooled,AMGN,XGBoost L1,M0,0.7826654784586073
+development,pooled,AMGN,XGBoost L1,M1,0.7793159609120521
+development,fold-averaged,AMGN,XGBoost L1,M0,0.784041440608908
+development,fold-averaged,AMGN,XGBoost L1,M1,0.7836913714136085
+development,pooled,AMGN,XGBoost L2,M0,0.5
+development,pooled,AMGN,XGBoost L2,M1,0.5062828190246013
+development,fold-averaged,AMGN,XGBoost L2,M0,0.5
+development,fold-averaged,AMGN,XGBoost L2,M1,0.5256815556278591
+development,pooled,AMGN,LR L1 SV,M0,0.785269805174851
+development,pooled,AMGN,LR L1 SV,M1,0.7847217954233503
+development,fold-averaged,AMGN,LR L1 SV,M0,0.7912018377110124
+development,fold-averaged,AMGN,LR L1 SV,M1,0.792283628136128
+development,pooled,AMGN,XGBoost L1 SV,M0,0.7833837809599902
+development,pooled,AMGN,XGBoost L1 SV,M1,0.7793159609120521
+development,fold-averaged,AMGN,XGBoost L1 SV,M0,0.7859121652032593
+development,fold-averaged,AMGN,XGBoost L1 SV,M1,0.7836913714136085
+development,pooled,AMGN,LR L2S,M0,0.4653049625053445
+development,pooled,AMGN,LR L2S,M1,0.542885232303009
+development,fold-averaged,AMGN,LR L2S,M0,0.47583371565837373
+development,fold-averaged,AMGN,LR L2S,M1,0.5511710144623501
+development,pooled,AMGN,XGBoost L2S,M0,0.5122187260777953
+development,pooled,AMGN,XGBoost L2S,M1,0.5025192721761238
+development,fold-averaged,AMGN,XGBoost L2S,M0,0.5025321859930573
+development,fold-averaged,AMGN,XGBoost L2S,M1,0.5221895751366747
+development,pooled,JPM,LR L1,M0,0.768871268002773
+development,pooled,JPM,LR L1,M1,0.7729138593115911
+development,fold-averaged,JPM,LR L1,M0,0.779291240162421
+development,fold-averaged,JPM,LR L1,M1,0.780117750604297
+development,pooled,JPM,LR L2,M0,0.5
+development,pooled,JPM,LR L2,M1,0.5012579547136303
+development,fold-averaged,JPM,LR L2,M0,0.5
+development,fold-averaged,JPM,LR L2,M1,0.5578275426656734
+development,pooled,JPM,XGBoost L1,M0,0.7712274989679319
+development,pooled,JPM,XGBoost L1,M1,0.7677794827456387
+development,fold-averaged,JPM,XGBoost L1,M0,0.7733177965454983
+development,fold-averaged,JPM,XGBoost L1,M1,0.768187312609937
+development,pooled,JPM,XGBoost L2,M0,0.5
+development,pooled,JPM,XGBoost L2,M1,0.4851940417864255
+development,fold-averaged,JPM,XGBoost L2,M0,0.5
+development,fold-averaged,JPM,XGBoost L2,M1,0.5165240760446819
+development,pooled,JPM,LR L1 SV,M0,0.773936840028145
+development,pooled,JPM,LR L1 SV,M1,0.7791555995212243
+development,fold-averaged,JPM,LR L1 SV,M0,0.7771365692460382
+development,fold-averaged,JPM,LR L1 SV,M1,0.78120756086722
+development,pooled,JPM,XGBoost L1 SV,M0,0.7634876372520765
+development,pooled,JPM,XGBoost L1 SV,M1,0.7677794827456387
+development,fold-averaged,JPM,XGBoost L1 SV,M0,0.7731691059540442
+development,fold-averaged,JPM,XGBoost L1 SV,M1,0.768187312609937
+development,pooled,JPM,LR L2S,M0,0.4683849627027462
+development,pooled,JPM,LR L2S,M1,0.49792937278819366
+development,fold-averaged,JPM,LR L2S,M0,0.47433634786208695
+development,fold-averaged,JPM,LR L2S,M1,0.5555925077709859
+development,pooled,JPM,XGBoost L2S,M0,0.4994768258518132
+development,pooled,JPM,XGBoost L2S,M1,0.47312209041176273
+development,fold-averaged,JPM,XGBoost L2S,M0,0.517308813074459
+development,fold-averaged,JPM,XGBoost L2S,M1,0.5139875099725497
+development,pooled,GS,LR L1,M0,0.7975718488169513
+development,pooled,GS,LR L1,M1,0.7942432668915147
+development,fold-averaged,GS,LR L1,M0,0.7939321580862946
+development,fold-averaged,GS,LR L1,M1,0.7985585165135202
+development,pooled,GS,LR L2,M0,0.5
+development,pooled,GS,LR L2,M1,0.5493809661258067
+development,fold-averaged,GS,LR L2,M0,0.5
+development,fold-averaged,GS,LR L2,M1,0.5856680321893298
+development,pooled,GS,XGBoost L1,M0,0.7950935871571781
+development,pooled,GS,XGBoost L1,M1,0.790217552168122
+development,fold-averaged,GS,XGBoost L1,M0,0.7928152923471102
+development,fold-averaged,GS,XGBoost L1,M1,0.7884527542452728
+development,pooled,GS,XGBoost L2,M0,0.5
+development,pooled,GS,XGBoost L2,M1,0.5527905490382038
+development,fold-averaged,GS,XGBoost L2,M0,0.5
+development,fold-averaged,GS,XGBoost L2,M1,0.5646113317280186
+development,pooled,GS,LR L1 SV,M0,0.7965878140667638
+development,pooled,GS,LR L1 SV,M1,0.7964008734282058
+development,fold-averaged,GS,LR L1 SV,M0,0.7950216976196045
+development,fold-averaged,GS,LR L1 SV,M1,0.7993043929838352
+development,pooled,GS,XGBoost L1 SV,M0,0.7963593310640817
+development,pooled,GS,XGBoost L1 SV,M1,0.790217552168122
+development,fold-averaged,GS,XGBoost L1 SV,M0,0.7953325614728695
+development,fold-averaged,GS,XGBoost L1 SV,M1,0.7884527542452728
+development,pooled,GS,LR L2S,M0,0.5284544254994537
+development,pooled,GS,LR L2S,M1,0.5428298249592809
+development,fold-averaged,GS,LR L2S,M0,0.5230728643381443
+development,fold-averaged,GS,LR L2S,M1,0.5825023994976728
+development,pooled,GS,XGBoost L2S,M0,0.5370685833865947
+development,pooled,GS,XGBoost L2S,M1,0.5595478630187823
+development,fold-averaged,GS,XGBoost L2S,M0,0.532302757395625
+development,fold-averaged,GS,XGBoost L2S,M1,0.5762184462162644
+development,pooled,CAT,LR L1,M0,0.7769847911888083
+development,pooled,CAT,LR L1,M1,0.758051267745335
+development,fold-averaged,CAT,LR L1,M0,0.778995013926474
+development,fold-averaged,CAT,LR L1,M1,0.7662704067357564
+development,pooled,CAT,LR L2,M0,0.5
+development,pooled,CAT,LR L2,M1,0.4634910305969359
+development,fold-averaged,CAT,LR L2,M0,0.5
+development,fold-averaged,CAT,LR L2,M1,0.4724731218549357
+development,pooled,CAT,XGBoost L1,M0,0.7734086024838303
+development,pooled,CAT,XGBoost L1,M1,0.7762692951459922
+development,fold-averaged,CAT,XGBoost L1,M0,0.7743162465129838
+development,fold-averaged,CAT,XGBoost L1,M1,0.7762339400823686
+development,pooled,CAT,XGBoost L2,M0,0.5
+development,pooled,CAT,XGBoost L2,M1,0.5297977333116425
+development,fold-averaged,CAT,XGBoost L2,M0,0.5
+development,fold-averaged,CAT,XGBoost L2,M1,0.5309181244754242
+development,pooled,CAT,LR L1 SV,M0,0.7714313020478168
+development,pooled,CAT,LR L1 SV,M1,0.7705169136032071
+development,fold-averaged,CAT,LR L1 SV,M0,0.772553916706736
+development,fold-averaged,CAT,LR L1 SV,M1,0.7739278992924128
+development,pooled,CAT,XGBoost L1 SV,M0,0.7784609860930299
+development,pooled,CAT,XGBoost L1 SV,M1,0.7762692951459922
+development,fold-averaged,CAT,XGBoost L1 SV,M0,0.7796550567850697
+development,fold-averaged,CAT,XGBoost L1 SV,M1,0.7762339400823686
+development,pooled,CAT,LR L2S,M0,0.4951983287756836
+development,pooled,CAT,LR L2S,M1,0.4550935932097474
+development,fold-averaged,CAT,LR L2S,M0,0.5056664331648111
+development,fold-averaged,CAT,LR L2S,M1,0.4641600517112196
+development,pooled,CAT,XGBoost L2S,M0,0.48870529177996236
+development,pooled,CAT,XGBoost L2S,M1,0.5339590095568622
+development,fold-averaged,CAT,XGBoost L2S,M0,0.49953032753197535
+development,fold-averaged,CAT,XGBoost L2S,M1,0.5366232479931323
+development,pooled,UNP,LR L1,M0,0.7621543703315424
+development,pooled,UNP,LR L1,M1,0.745550270953618
+development,fold-averaged,UNP,LR L1,M0,0.767418474114215
+development,fold-averaged,UNP,LR L1,M1,0.7571398065412207
+development,pooled,UNP,LR L2,M0,0.5
+development,pooled,UNP,LR L2,M1,0.5386947437420624
+development,fold-averaged,UNP,LR L2,M0,0.5
+development,fold-averaged,UNP,LR L2,M1,0.5237617950023015
+development,pooled,UNP,XGBoost L1,M0,0.7585866216490528
+development,pooled,UNP,XGBoost L1,M1,0.750393775646807
+development,fold-averaged,UNP,XGBoost L1,M0,0.7625346213443212
+development,fold-averaged,UNP,XGBoost L1,M1,0.7589144099454945
+development,pooled,UNP,XGBoost L2,M0,0.5
+development,pooled,UNP,XGBoost L2,M1,0.5210731697324757
+development,fold-averaged,UNP,XGBoost L2,M0,0.5
+development,fold-averaged,UNP,XGBoost L2,M1,0.5157450915542251
+development,pooled,UNP,LR L1 SV,M0,0.7614349107484693
+development,pooled,UNP,LR L1 SV,M1,0.7525547238945375
+development,fold-averaged,UNP,LR L1 SV,M0,0.7672469163341682
+development,fold-averaged,UNP,LR L1 SV,M1,0.7594545781588949
+development,pooled,UNP,XGBoost L1 SV,M0,0.7600692222898857
+development,pooled,UNP,XGBoost L1 SV,M1,0.750393775646807
+development,fold-averaged,UNP,XGBoost L1 SV,M0,0.7614415616035808
+development,fold-averaged,UNP,XGBoost L1 SV,M1,0.7589144099454945
+development,pooled,UNP,LR L2S,M0,0.48763775656520136
+development,pooled,UNP,LR L2S,M1,0.5257486992502766
+development,fold-averaged,UNP,LR L2S,M0,0.4888400751066804
+development,fold-averaged,UNP,LR L2S,M1,0.5208703809278539
+development,pooled,UNP,XGBoost L2S,M0,0.5035604182883363
+development,pooled,UNP,XGBoost L2S,M1,0.5310835654881396
+development,fold-averaged,UNP,XGBoost L2S,M0,0.5030959054592216
+development,fold-averaged,UNP,XGBoost L2S,M1,0.526235996776132
+development,pooled,XOM,LR L1,M0,0.7645366861423915
+development,pooled,XOM,LR L1,M1,0.7416855120674885
+development,fold-averaged,XOM,LR L1,M0,0.7644392160903054
+development,fold-averaged,XOM,LR L1,M1,0.7533377155424239
+development,pooled,XOM,LR L2,M0,0.5
+development,pooled,XOM,LR L2,M1,0.43989457129693266
+development,fold-averaged,XOM,LR L2,M0,0.5
+development,fold-averaged,XOM,LR L2,M1,0.4721589417157673
+development,pooled,XOM,XGBoost L1,M0,0.7602543421604419
+development,pooled,XOM,XGBoost L1,M1,0.7566370543030546
+development,fold-averaged,XOM,XGBoost L1,M0,0.7594212202631336
+development,fold-averaged,XOM,XGBoost L1,M1,0.7599608427604212
+development,pooled,XOM,XGBoost L2,M0,0.5
+development,pooled,XOM,XGBoost L2,M1,0.4761253922045564
+development,fold-averaged,XOM,XGBoost L2,M0,0.5
+development,fold-averaged,XOM,XGBoost L2,M1,0.5256636452913624
+development,pooled,XOM,LR L1 SV,M0,0.768179701509433
+development,pooled,XOM,LR L1 SV,M1,0.7583003378022017
+development,fold-averaged,XOM,LR L1 SV,M0,0.7636068697394857
+development,fold-averaged,XOM,LR L1 SV,M1,0.7602342124602283
+development,pooled,XOM,XGBoost L1 SV,M0,0.7652326152785389
+development,pooled,XOM,XGBoost L1 SV,M1,0.7566370543030546
+development,fold-averaged,XOM,XGBoost L1 SV,M0,0.7654069341798907
+development,fold-averaged,XOM,XGBoost L1 SV,M1,0.7599608427604212
+development,pooled,XOM,LR L2S,M0,0.49374660561274
+development,pooled,XOM,LR L2S,M1,0.44167316587260524
+development,fold-averaged,XOM,LR L2S,M0,0.48374980383713434
+development,fold-averaged,XOM,LR L2S,M1,0.47569722940366005
+development,pooled,XOM,XGBoost L2S,M0,0.5237677891631854
+development,pooled,XOM,XGBoost L2S,M1,0.46770859877119964
+development,fold-averaged,XOM,XGBoost L2S,M0,0.5122824870629271
+development,fold-averaged,XOM,XGBoost L2S,M1,0.5235005612025299
+development,pooled,CVX,LR L1,M0,0.7536901698404529
+development,pooled,CVX,LR L1,M1,0.7367678847143593
+development,fold-averaged,CVX,LR L1,M0,0.7554316551259321
+development,fold-averaged,CVX,LR L1,M1,0.7463508436080655
+development,pooled,CVX,LR L2,M0,0.5
+development,pooled,CVX,LR L2,M1,0.49953685290910255
+development,fold-averaged,CVX,LR L2,M0,0.5
+development,fold-averaged,CVX,LR L2,M1,0.5304241939632033
+development,pooled,CVX,XGBoost L1,M0,0.7501376737004632
+development,pooled,CVX,XGBoost L1,M1,0.746800051466804
+development,fold-averaged,CVX,XGBoost L1,M0,0.7453140238559038
+development,fold-averaged,CVX,XGBoost L1,M1,0.7456901257774009
+development,pooled,CVX,XGBoost L2,M0,0.5
+development,pooled,CVX,XGBoost L2,M1,0.4529552889858233
+development,fold-averaged,CVX,XGBoost L2,M0,0.5
+development,fold-averaged,CVX,XGBoost L2,M1,0.4901088835030035
+development,pooled,CVX,LR L1 SV,M0,0.756497683993824
+development,pooled,CVX,LR L1 SV,M1,0.7420869788986104
+development,fold-averaged,CVX,LR L1 SV,M0,0.755056898114427
+development,fold-averaged,CVX,LR L1 SV,M1,0.7478584680198931
+development,pooled,CVX,XGBoost L1 SV,M0,0.7480790015440041
+development,pooled,CVX,XGBoost L1 SV,M1,0.746800051466804
+development,fold-averaged,CVX,XGBoost L1 SV,M0,0.7440962198890707
+development,fold-averaged,CVX,XGBoost L1 SV,M1,0.7456901257774009
+development,pooled,CVX,LR L2S,M0,0.5222631342613381
+development,pooled,CVX,LR L2S,M1,0.5044582718583617
+development,fold-averaged,CVX,LR L2S,M0,0.5393574311627771
+development,fold-averaged,CVX,LR L2S,M1,0.5292372070154857
+development,pooled,CVX,XGBoost L2S,M0,0.4989197511065495
+development,pooled,CVX,XGBoost L2S,M1,0.45747257681698633
+development,fold-averaged,CVX,XGBoost L2S,M0,0.5116093792820966
+development,fold-averaged,CVX,XGBoost L2S,M1,0.48660685304589213
+development,pooled,SHW,LR L1,M0,0.7524361247947455
+development,pooled,SHW,LR L1,M1,0.7577825944170772
+development,fold-averaged,SHW,LR L1,M0,0.7674953934266922
+development,fold-averaged,SHW,LR L1,M1,0.7651886460898524
+development,pooled,SHW,LR L2,M0,0.5
+development,pooled,SHW,LR L2,M1,0.49602220214410164
+development,fold-averaged,SHW,LR L2,M0,0.5
+development,fold-averaged,SHW,LR L2,M1,0.5439464914455041
+development,pooled,SHW,XGBoost L1,M0,0.7540229885057471
+development,pooled,SHW,XGBoost L1,M1,0.7516912972085386
+development,fold-averaged,SHW,XGBoost L1,M0,0.7632746682050942
+development,fold-averaged,SHW,XGBoost L1,M1,0.7532536361750749
+development,pooled,SHW,XGBoost L2,M0,0.5
+development,pooled,SHW,XGBoost L2,M1,0.49254664495468187
+development,fold-averaged,SHW,XGBoost L2,M0,0.5
+development,fold-averaged,SHW,XGBoost L2,M1,0.4995566925513467
+development,pooled,SHW,LR L1 SV,M0,0.7611665024630542
+development,pooled,SHW,LR L1 SV,M1,0.7533556650246306
+development,fold-averaged,SHW,LR L1 SV,M0,0.7684521187609492
+development,fold-averaged,SHW,LR L1 SV,M1,0.7659262047814919
+development,pooled,SHW,XGBoost L1 SV,M0,0.7541346469622332
+development,pooled,SHW,XGBoost L1 SV,M1,0.7516912972085386
+development,fold-averaged,SHW,XGBoost L1 SV,M0,0.7578154200539152
+development,fold-averaged,SHW,XGBoost L1 SV,M1,0.7532536361750749
+development,pooled,SHW,LR L2S,M0,0.5102195620150723
+development,pooled,SHW,LR L2S,M1,0.497821466387414
+development,fold-averaged,SHW,LR L2S,M0,0.5146315433943427
+development,fold-averaged,SHW,LR L2S,M1,0.5438040899422234
+development,pooled,SHW,XGBoost L2S,M0,0.4925621781711709
+development,pooled,SHW,XGBoost L2S,M1,0.4966292920218811
+development,fold-averaged,SHW,XGBoost L2S,M0,0.4943601607621318
+development,fold-averaged,SHW,XGBoost L2S,M1,0.5036885487603934
+development,pooled,FCX,LR L1,M0,0.7669256038647343
+development,pooled,FCX,LR L1,M1,0.7692392914653784
+development,fold-averaged,FCX,LR L1,M0,0.7734865151110968
+development,fold-averaged,FCX,LR L1,M1,0.7689654302639172
+development,pooled,FCX,LR L2,M0,0.5
+development,pooled,FCX,LR L2,M1,0.48636220084268583
+development,fold-averaged,FCX,LR L2,M0,0.5
+development,fold-averaged,FCX,LR L2,M1,0.5049722834762329
+development,pooled,FCX,XGBoost L1,M0,0.7663832528180354
+development,pooled,FCX,XGBoost L1,M1,0.7656979066022545
+development,fold-averaged,FCX,XGBoost L1,M0,0.7695088683718302
+development,fold-averaged,FCX,XGBoost L1,M1,0.7667460769429637
+development,pooled,FCX,XGBoost L2,M0,0.5
+development,pooled,FCX,XGBoost L2,M1,0.5375986278753893
+development,fold-averaged,FCX,XGBoost L2,M0,0.5
+development,fold-averaged,FCX,XGBoost L2,M1,0.5256291392438979
+development,pooled,FCX,LR L1 SV,M0,0.7724032206119162
+development,pooled,FCX,LR L1 SV,M1,0.775324959742351
+development,fold-averaged,FCX,LR L1 SV,M0,0.7738641559218702
+development,fold-averaged,FCX,LR L1 SV,M1,0.7723288067586128
+development,pooled,FCX,XGBoost L1 SV,M0,0.767650885668277
+development,pooled,FCX,XGBoost L1 SV,M1,0.7656979066022545
+development,fold-averaged,FCX,XGBoost L1 SV,M0,0.7708677651963465
+development,fold-averaged,FCX,XGBoost L1 SV,M1,0.7667460769429637
+development,pooled,FCX,LR L2S,M0,0.4718706752013639
+development,pooled,FCX,LR L2S,M1,0.488100464992079
+development,fold-averaged,FCX,LR L2S,M0,0.4607935919684654
+development,fold-averaged,FCX,LR L2S,M1,0.5052758637349817
+development,pooled,FCX,XGBoost L2S,M0,0.4912290837011418
+development,pooled,FCX,XGBoost L2S,M1,0.5345560237143393
+development,fold-averaged,FCX,XGBoost L2S,M0,0.5057040698968048
+development,fold-averaged,FCX,XGBoost L2S,M1,0.5188135275938761
+development,pooled,NEE,LR L1,M0,0.7673924602332702
+development,pooled,NEE,LR L1,M1,0.7596447252278091
+development,fold-averaged,NEE,LR L1,M0,0.773000635747805
+development,fold-averaged,NEE,LR L1,M1,0.763493127690849
+development,pooled,NEE,LR L2,M0,0.5
+development,pooled,NEE,LR L2,M1,0.4750649350649351
+development,fold-averaged,NEE,LR L2,M0,0.5
+development,fold-averaged,NEE,LR L2,M1,0.5063588785642287
+development,pooled,NEE,XGBoost L1,M0,0.7627943707126188
+development,pooled,NEE,XGBoost L1,M1,0.7649971581161322
+development,fold-averaged,NEE,XGBoost L1,M0,0.766606714576031
+development,fold-averaged,NEE,XGBoost L1,M1,0.7637357523314025
+development,pooled,NEE,XGBoost L2,M0,0.5
+development,pooled,NEE,XGBoost L2,M1,0.4884727272727273
+development,fold-averaged,NEE,XGBoost L2,M0,0.5
+development,fold-averaged,NEE,XGBoost L2,M1,0.5092976625141103
+development,pooled,NEE,LR L1 SV,M0,0.7707686706531618
+development,pooled,NEE,LR L1 SV,M1,0.7684794480721027
+development,fold-averaged,NEE,LR L1 SV,M0,0.7718051399818816
+development,fold-averaged,NEE,LR L1 SV,M1,0.7666260335050573
+development,pooled,NEE,XGBoost L1 SV,M0,0.7542163341531579
+development,pooled,NEE,XGBoost L1 SV,M1,0.7649971581161322
+development,fold-averaged,NEE,XGBoost L1 SV,M0,0.7534604041960578
+development,fold-averaged,NEE,XGBoost L1 SV,M1,0.7637357523314025
+development,pooled,NEE,LR L2S,M0,0.46445974025974024
+development,pooled,NEE,LR L2S,M1,0.4883012987012987
+development,fold-averaged,NEE,LR L2S,M0,0.47760520325628175
+development,fold-averaged,NEE,LR L2S,M1,0.5139752255401062
+development,pooled,NEE,XGBoost L2S,M0,0.5007428571428572
+development,pooled,NEE,XGBoost L2S,M1,0.4867116883116883
+development,fold-averaged,NEE,XGBoost L2S,M0,0.4937732305703178
+development,fold-averaged,NEE,XGBoost L2S,M1,0.5104657116912741
+development,pooled,SO,LR L1,M0,0.7567019792178231
+development,pooled,SO,LR L1,M1,0.752612063432671
+development,fold-averaged,SO,LR L1,M0,0.7645121267837889
+development,fold-averaged,SO,LR L1,M1,0.7608339091304599
+development,pooled,SO,LR L2,M0,0.5
+development,pooled,SO,LR L2,M1,0.513031475748194
+development,fold-averaged,SO,LR L2,M0,0.5
+development,fold-averaged,SO,LR L2,M1,0.5274182845282194
+development,pooled,SO,XGBoost L1,M0,0.7536774163373167
+development,pooled,SO,XGBoost L1,M1,0.7463160876083866
+development,fold-averaged,SO,XGBoost L1,M0,0.7615963009167629
+development,fold-averaged,SO,XGBoost L1,M1,0.7538662950346332
+development,pooled,SO,XGBoost L2,M0,0.5
+development,pooled,SO,XGBoost L2,M1,0.5017027863777089
+development,fold-averaged,SO,XGBoost L2,M0,0.5
+development,fold-averaged,SO,XGBoost L2,M1,0.5237539474434223
+development,pooled,SO,LR L1 SV,M0,0.7574763088899802
+development,pooled,SO,LR L1 SV,M1,0.7561589090786256
+development,fold-averaged,SO,LR L1 SV,M0,0.7642187045173927
+development,fold-averaged,SO,LR L1 SV,M1,0.7619371678521589
+development,pooled,SO,XGBoost L1 SV,M0,0.753770959519188
+development,pooled,SO,XGBoost L1 SV,M1,0.7463160876083866
+development,fold-averaged,SO,XGBoost L1 SV,M0,0.7619252185606065
+development,fold-averaged,SO,XGBoost L1 SV,M1,0.7538662950346332
+development,pooled,SO,LR L2S,M0,0.5253947368421052
+development,pooled,SO,LR L2S,M1,0.5122987616099072
+development,fold-averaged,SO,LR L2S,M0,0.5274629740981207
+development,fold-averaged,SO,LR L2S,M1,0.525537145694826
+development,pooled,SO,XGBoost L2S,M0,0.5166537667698659
+development,pooled,SO,XGBoost L2S,M1,0.49687435500516
+development,fold-averaged,SO,XGBoost L2S,M0,0.5121977579560723
+development,fold-averaged,SO,XGBoost L2S,M1,0.5146713630945576
+development,pooled,AMT,LR L1,M0,0.7763811503953459
+development,pooled,AMT,LR L1,M1,0.7740126592650252
+development,fold-averaged,AMT,LR L1,M0,0.7892401501695308
+development,fold-averaged,AMT,LR L1,M1,0.7820405000169262
+development,pooled,AMT,LR L2,M0,0.5
+development,pooled,AMT,LR L2,M1,0.4847625289286665
+development,fold-averaged,AMT,LR L2,M0,0.5
+development,fold-averaged,AMT,LR L2,M1,0.47927532927798067
+development,pooled,AMT,XGBoost L1,M0,0.7779712401163505
+development,pooled,AMT,XGBoost L1,M1,0.7754683211110656
+development,fold-averaged,AMT,XGBoost L1,M0,0.7833143173290612
+development,fold-averaged,AMT,XGBoost L1,M1,0.7786631506848709
+development,pooled,AMT,XGBoost L2,M0,0.5
+development,pooled,AMT,XGBoost L2,M1,0.5101493538411125
+development,fold-averaged,AMT,XGBoost L2,M0,0.5
+development,fold-averaged,AMT,XGBoost L2,M1,0.4854579837916124
+development,pooled,AMT,LR L1 SV,M0,0.7788264574542177
+development,pooled,AMT,LR L1 SV,M1,0.7704355975255028
+development,fold-averaged,AMT,LR L1 SV,M0,0.7838665893594507
+development,fold-averaged,AMT,LR L1 SV,M1,0.7814845720352748
+development,pooled,AMT,XGBoost L1 SV,M0,0.7773323876439019
+development,pooled,AMT,XGBoost L1 SV,M1,0.7754683211110656
+development,fold-averaged,AMT,XGBoost L1 SV,M0,0.7827891663389436
+development,fold-averaged,AMT,XGBoost L1 SV,M1,0.7786631506848709
+development,pooled,AMT,LR L2S,M0,0.4479642410961149
+development,pooled,AMT,LR L2S,M1,0.47974993343846645
+development,fold-averaged,AMT,LR L2S,M0,0.4631195009927017
+development,fold-averaged,AMT,LR L2S,M1,0.47543579129448227
+development,pooled,AMT,XGBoost L2S,M0,0.4703314764372171
+development,pooled,AMT,XGBoost L2S,M1,0.49965439203719253
+development,fold-averaged,AMT,XGBoost L2S,M0,0.4783119762373326
+development,fold-averaged,AMT,XGBoost L2S,M1,0.4847783151455024
+development,pooled,SPG,LR L1,M0,0.7515731295805074
+development,pooled,SPG,LR L1,M1,0.7293959337081519
+development,fold-averaged,SPG,LR L1,M0,0.7627325122731563
+development,fold-averaged,SPG,LR L1,M1,0.7562625576956423
+development,pooled,SPG,LR L2,M0,0.5
+development,pooled,SPG,LR L2,M1,0.49372624550590655
+development,fold-averaged,SPG,LR L2,M0,0.5
+development,fold-averaged,SPG,LR L2,M1,0.549326571960538
+development,pooled,SPG,XGBoost L1,M0,0.7511490741671629
+development,pooled,SPG,XGBoost L1,M1,0.7441167144856814
+development,fold-averaged,SPG,XGBoost L1,M0,0.7537215253651175
+development,fold-averaged,SPG,XGBoost L1,M1,0.7491956128257635
+development,pooled,SPG,XGBoost L2,M0,0.5
+development,pooled,SPG,XGBoost L2,M1,0.5070968156137647
+development,fold-averaged,SPG,XGBoost L2,M0,0.5
+development,fold-averaged,SPG,XGBoost L2,M1,0.544445385666741
+development,pooled,SPG,LR L1 SV,M0,0.7599743246691981
+development,pooled,SPG,LR L1 SV,M1,0.7577264443018037
+development,fold-averaged,SPG,LR L1 SV,M0,0.7641897767627338
+development,fold-averaged,SPG,LR L1 SV,M1,0.7647767003122425
+development,pooled,SPG,XGBoost L1 SV,M0,0.7498395291824882
+development,pooled,SPG,XGBoost L1 SV,M1,0.7441167144856814
+development,fold-averaged,SPG,XGBoost L1 SV,M0,0.7492215735283962
+development,fold-averaged,SPG,XGBoost L1 SV,M1,0.7491956128257635
+development,pooled,SPG,LR L2S,M0,0.5072547508988187
+development,pooled,SPG,LR L2S,M1,0.4968130457113508
+development,fold-averaged,SPG,LR L2S,M0,0.5208465705555863
+development,fold-averaged,SPG,LR L2S,M1,0.5467213457317318
+development,pooled,SPG,XGBoost L2S,M0,0.5157948125321007
+development,pooled,SPG,XGBoost L2S,M1,0.5027003081664099
+development,fold-averaged,SPG,XGBoost L2S,M0,0.5196967913980439
+development,fold-averaged,SPG,XGBoost L2S,M1,0.5393038143521443
+audit,pooled,MSFT,LR L1,M0,0.7568446601941747
+audit,pooled,MSFT,LR L1,M1,0.75126213592233
+audit,pooled,MSFT,LR L2,M0,0.5
+audit,pooled,MSFT,LR L2,M1,0.4577991452991453
+audit,pooled,MSFT,XGBoost L1,M0,0.7507888349514563
+audit,pooled,MSFT,XGBoost L1,M1,0.771504854368932
+audit,pooled,MSFT,XGBoost L2,M0,0.5
+audit,pooled,MSFT,XGBoost L2,M1,0.4951316045066045
+audit,pooled,MSFT,LR L1 SV,M0,0.76126213592233
+audit,pooled,MSFT,LR L1 SV,M1,0.7546116504854369
+audit,pooled,MSFT,XGBoost L1 SV,M0,0.7655946601941748
+audit,pooled,MSFT,XGBoost L1 SV,M1,0.771504854368932
+audit,pooled,MSFT,LR L2S,M0,0.4892433954933955
+audit,pooled,MSFT,LR L2S,M1,0.4599601787101787
+audit,pooled,MSFT,XGBoost L2S,M0,0.5370896464646465
+audit,pooled,MSFT,XGBoost L2S,M1,0.4959086052836053
+audit,pooled,CSCO,LR L1,M0,0.7258574928542262
+audit,pooled,CSCO,LR L1,M1,0.7231012658227848
+audit,pooled,CSCO,LR L2,M0,0.5
+audit,pooled,CSCO,LR L2,M1,0.5652497027348394
+audit,pooled,CSCO,XGBoost L1,M0,0.7244410984075133
+audit,pooled,CSCO,XGBoost L1,M1,0.7205236831359738
+audit,pooled,CSCO,XGBoost L2,M0,0.5
+audit,pooled,CSCO,XGBoost L2,M1,0.4889640309155767
+audit,pooled,CSCO,LR L1 SV,M0,0.7262403021641486
+audit,pooled,CSCO,LR L1 SV,M1,0.7251173948550429
+audit,pooled,CSCO,XGBoost L1 SV,M0,0.71516435279706
+audit,pooled,CSCO,XGBoost L1 SV,M1,0.7205236831359738
+audit,pooled,CSCO,LR L2S,M0,0.5672314704716607
+audit,pooled,CSCO,LR L2S,M1,0.5713188664288545
+audit,pooled,CSCO,XGBoost L2S,M0,0.538805489496631
+audit,pooled,CSCO,XGBoost L2S,M1,0.5174891002774474
+audit,pooled,GOOGL,LR L1,M0,0.7448544176706827
+audit,pooled,GOOGL,LR L1,M1,0.7488704819277109
+audit,pooled,GOOGL,LR L2,M0,0.5
+audit,pooled,GOOGL,LR L2,M1,0.4743824110671937
+audit,pooled,GOOGL,XGBoost L1,M0,0.7431726907630523
+audit,pooled,GOOGL,XGBoost L1,M1,0.7467118473895582
+audit,pooled,GOOGL,XGBoost L2,M0,0.5
+audit,pooled,GOOGL,XGBoost L2,M1,0.4692193675889328
+audit,pooled,GOOGL,LR L1 SV,M0,0.7509036144578313
+audit,pooled,GOOGL,LR L1 SV,M1,0.7491465863453816
+audit,pooled,GOOGL,XGBoost L1 SV,M0,0.7468247991967871
+audit,pooled,GOOGL,XGBoost L1 SV,M1,0.7467118473895582
+audit,pooled,GOOGL,LR L2S,M0,0.48465909090909093
+audit,pooled,GOOGL,LR L2S,M1,0.4725296442687747
+audit,pooled,GOOGL,XGBoost L2S,M0,0.49163784584980236
+audit,pooled,GOOGL,XGBoost L2S,M1,0.4854866600790514
+audit,pooled,VZ,LR L1,M0,0.7588089691322073
+audit,pooled,VZ,LR L1,M1,0.7698505144632111
+audit,pooled,VZ,LR L2,M0,0.5
+audit,pooled,VZ,LR L2,M1,0.5955468142968143
+audit,pooled,VZ,XGBoost L1,M0,0.7582750922151039
+audit,pooled,VZ,XGBoost L1,M1,0.7654460298971073
+audit,pooled,VZ,XGBoost L2,M0,0.5
+audit,pooled,VZ,XGBoost L2,M1,0.5556891025641025
+audit,pooled,VZ,LR L1 SV,M0,0.7672539312754805
+audit,pooled,VZ,LR L1 SV,M1,0.7610415453310037
+audit,pooled,VZ,XGBoost L1 SV,M0,0.7718040186371579
+audit,pooled,VZ,XGBoost L1 SV,M1,0.7654460298971073
+audit,pooled,VZ,LR L2S,M0,0.5798125485625486
+audit,pooled,VZ,LR L2S,M1,0.5912247474747475
+audit,pooled,VZ,XGBoost L2S,M0,0.5650980963480964
+audit,pooled,VZ,XGBoost L2S,M1,0.5913947163947164
+audit,pooled,AMZN,LR L1,M0,0.7964649432040737
+audit,pooled,AMZN,LR L1,M1,0.7951919310614963
+audit,pooled,AMZN,LR L2,M0,0.5
+audit,pooled,AMZN,LR L2,M1,0.4841401522545384
+audit,pooled,AMZN,XGBoost L1,M0,0.7935394633764199
+audit,pooled,AMZN,XGBoost L1,M1,0.7929641598119859
+audit,pooled,AMZN,XGBoost L2,M0,0.5
+audit,pooled,AMZN,XGBoost L2,M1,0.545725161038454
+audit,pooled,AMZN,LR L1 SV,M0,0.7949471210340776
+audit,pooled,AMZN,LR L1 SV,M1,0.7960977281629456
+audit,pooled,AMZN,XGBoost L1 SV,M0,0.7976155503329416
+audit,pooled,AMZN,XGBoost L1 SV,M1,0.7929641598119859
+audit,pooled,AMZN,LR L2S,M0,0.5063195393324225
+audit,pooled,AMZN,LR L2S,M1,0.4875073199297287
+audit,pooled,AMZN,XGBoost L2S,M0,0.511577688854187
+audit,pooled,AMZN,XGBoost L2S,M1,0.5401010150302558
+audit,pooled,HD,LR L1,M0,0.7893194637755476
+audit,pooled,HD,LR L1,M1,0.7895636461309306
+audit,pooled,HD,LR L2,M0,0.5
+audit,pooled,HD,LR L2,M1,0.43165625609994146
+audit,pooled,HD,XGBoost L1,M0,0.7899665470173125
+audit,pooled,HD,XGBoost L1,M1,0.7872072864014846
+audit,pooled,HD,XGBoost L2,M0,0.5
+audit,pooled,HD,XGBoost L2,M1,0.45126146788990823
+audit,pooled,HD,LR L1 SV,M0,0.7888066808292433
+audit,pooled,HD,LR L1 SV,M1,0.7898810831929285
+audit,pooled,HD,XGBoost L1 SV,M0,0.7768783727687837
+audit,pooled,HD,XGBoost L1 SV,M1,0.7872072864014846
+audit,pooled,HD,LR L2S,M0,0.49846281475697835
+audit,pooled,HD,LR L2S,M1,0.4546896349795042
+audit,pooled,HD,XGBoost L2S,M0,0.469390493851259
+audit,pooled,HD,XGBoost L2S,M1,0.4730748584813586
+audit,pooled,PG,LR L1,M0,0.7607716412064238
+audit,pooled,PG,LR L1,M1,0.7535742264003134
+audit,pooled,PG,LR L2,M0,0.5
+audit,pooled,PG,LR L2,M1,0.5471454969850224
+audit,pooled,PG,XGBoost L1,M0,0.7590457305131219
+audit,pooled,PG,XGBoost L1,M1,0.7503794555424991
+audit,pooled,PG,XGBoost L2,M0,0.5
+audit,pooled,PG,XGBoost L2,M1,0.521396615444466
+audit,pooled,PG,LR L1 SV,M0,0.7615795142969056
+audit,pooled,PG,LR L1 SV,M1,0.7594741480611046
+audit,pooled,PG,XGBoost L1 SV,M0,0.761138856247552
+audit,pooled,PG,XGBoost L1 SV,M1,0.7503794555424991
+audit,pooled,PG,LR L2S,M0,0.5301254619723789
+audit,pooled,PG,LR L2S,M1,0.5460027232056021
+audit,pooled,PG,XGBoost L2S,M0,0.5378695779031317
+audit,pooled,PG,XGBoost L2S,M1,0.5245088504182066
+audit,pooled,KO,LR L1,M0,0.7514588601439409
+audit,pooled,KO,LR L1,M1,0.7559326979186929
+audit,pooled,KO,LR L2,M0,0.5
+audit,pooled,KO,LR L2,M1,0.5377988108239291
+audit,pooled,KO,XGBoost L1,M0,0.7477752382804902
+audit,pooled,KO,XGBoost L1,M1,0.7505713868897101
+audit,pooled,KO,XGBoost L2,M0,0.5
+audit,pooled,KO,XGBoost L2,M1,0.5209440601868706
+audit,pooled,KO,LR L1 SV,M0,0.7514102314724762
+audit,pooled,KO,LR L1 SV,M1,0.7550087531608637
+audit,pooled,KO,XGBoost L1 SV,M0,0.7486262400311223
+audit,pooled,KO,XGBoost L1 SV,M1,0.7505713868897101
+audit,pooled,KO,LR L2S,M0,0.5420701371192816
+audit,pooled,KO,LR L2S,M1,0.5333576022327388
+audit,pooled,KO,XGBoost L2S,M0,0.5104477611940299
+audit,pooled,KO,XGBoost L2S,M1,0.5209440601868706
+audit,pooled,UNH,LR L1,M0,0.8129579259477077
+audit,pooled,UNH,LR L1,M1,0.8031071577348134
+audit,pooled,UNH,LR L2,M0,0.5
+audit,pooled,UNH,LR L2,M1,0.517788871301595
+audit,pooled,UNH,XGBoost L1,M0,0.8077997500551349
+audit,pooled,UNH,XGBoost L1,M1,0.8164988115366708
+audit,pooled,UNH,XGBoost L2,M0,0.5
+audit,pooled,UNH,XGBoost L2,M1,0.5081334469743091
+audit,pooled,UNH,LR L1 SV,M0,0.8123698203827587
+audit,pooled,UNH,LR L1 SV,M1,0.8094783013550932
+audit,pooled,UNH,XGBoost L1 SV,M0,0.8104462250974049
+audit,pooled,UNH,XGBoost L1 SV,M1,0.8164988115366708
+audit,pooled,UNH,LR L2S,M0,0.4444904419822233
+audit,pooled,UNH,LR L2S,M1,0.5145014002191647
+audit,pooled,UNH,XGBoost L2S,M0,0.47713381224887375
+audit,pooled,UNH,XGBoost L2S,M1,0.5018263728235723
+audit,pooled,AMGN,LR L1,M0,0.7571588041157057
+audit,pooled,AMGN,LR L1,M1,0.7626674432149098
+audit,pooled,AMGN,LR L2,M0,0.5
+audit,pooled,AMGN,LR L2,M1,0.588790747608823
+audit,pooled,AMGN,XGBoost L1,M0,0.7512376237623762
+audit,pooled,AMGN,XGBoost L1,M1,0.746372063676956
+audit,pooled,AMGN,XGBoost L2,M0,0.5
+audit,pooled,AMGN,XGBoost L2,M1,0.4876049189927777
+audit,pooled,AMGN,LR L1 SV,M0,0.7576198796350223
+audit,pooled,AMGN,LR L1 SV,M1,0.7636381285187342
+audit,pooled,AMGN,XGBoost L1 SV,M0,0.7467603377984857
+audit,pooled,AMGN,XGBoost L1 SV,M1,0.746372063676956
+audit,pooled,AMGN,LR L2S,M0,0.5549726722623463
+audit,pooled,AMGN,LR L2S,M1,0.5821052117899668
+audit,pooled,AMGN,XGBoost L2S,M0,0.4572882100331837
+audit,pooled,AMGN,XGBoost L2S,M1,0.4826151668943978
+audit,pooled,JPM,LR L1,M0,0.7705384615384615
+audit,pooled,JPM,LR L1,M1,0.7604358974358975
+audit,pooled,JPM,LR L2,M0,0.5
+audit,pooled,JPM,LR L2,M1,0.49865872566633035
+audit,pooled,JPM,XGBoost L1,M0,0.7672435897435897
+audit,pooled,JPM,XGBoost L1,M1,0.7713205128205128
+audit,pooled,JPM,XGBoost L2,M0,0.5
+audit,pooled,JPM,XGBoost L2,M1,0.47600472522334064
+audit,pooled,JPM,LR L1 SV,M0,0.7703333333333333
+audit,pooled,JPM,LR L1 SV,M1,0.7694871794871795
+audit,pooled,JPM,XGBoost L1 SV,M0,0.7666025641025641
+audit,pooled,JPM,XGBoost L1 SV,M1,0.7713205128205128
+audit,pooled,JPM,LR L2S,M0,0.494253439322718
+audit,pooled,JPM,LR L2S,M1,0.4833017498092683
+audit,pooled,JPM,XGBoost L2S,M0,0.507050919203603
+audit,pooled,JPM,XGBoost L2S,M1,0.4936997022124874
+audit,pooled,GS,LR L1,M0,0.7708719851576994
+audit,pooled,GS,LR L1,M1,0.7731910946196661
+audit,pooled,GS,LR L2,M0,0.5
+audit,pooled,GS,LR L2,M1,0.46843737494998
+audit,pooled,GS,XGBoost L1,M0,0.7660533910533911
+audit,pooled,GS,XGBoost L1,M1,0.759817563388992
+audit,pooled,GS,XGBoost L2,M0,0.5
+audit,pooled,GS,XGBoost L2,M1,0.4773534413765506
+audit,pooled,GS,LR L1 SV,M0,0.7731395588538446
+audit,pooled,GS,LR L1 SV,M1,0.7725468975468975
+audit,pooled,GS,XGBoost L1 SV,M0,0.7575499896928468
+audit,pooled,GS,XGBoost L1 SV,M1,0.759817563388992
+audit,pooled,GS,LR L2S,M0,0.4724389755902361
+audit,pooled,GS,LR L2S,M1,0.4691126450580232
+audit,pooled,GS,XGBoost L2S,M0,0.46617396958783514
+audit,pooled,GS,XGBoost L2S,M1,0.5111919767907163
+audit,pooled,CAT,LR L1,M0,0.7918690548471969
+audit,pooled,CAT,LR L1,M1,0.7833181542197936
+audit,pooled,CAT,LR L2,M0,0.5
+audit,pooled,CAT,LR L2,M1,0.47144268774703557
+audit,pooled,CAT,XGBoost L1,M0,0.7808136004857317
+audit,pooled,CAT,XGBoost L1,M1,0.7778283748229103
+audit,pooled,CAT,XGBoost L2,M0,0.5
+audit,pooled,CAT,XGBoost L2,M1,0.5070652173913044
+audit,pooled,CAT,LR L1 SV,M0,0.7933363691560413
+audit,pooled,CAT,LR L1 SV,M1,0.7877453956688929
+audit,pooled,CAT,XGBoost L1 SV,M0,0.7863413276664643
+audit,pooled,CAT,XGBoost L1 SV,M1,0.7778283748229103
+audit,pooled,CAT,LR L2S,M0,0.48485671936758895
+audit,pooled,CAT,LR L2S,M1,0.46924407114624506
+audit,pooled,CAT,XGBoost L2S,M0,0.5002840909090909
+audit,pooled,CAT,XGBoost L2S,M1,0.5208374505928853
+audit,pooled,UNP,LR L1,M0,0.8011069841963441
+audit,pooled,UNP,LR L1,M1,0.8014953997038332
+audit,pooled,UNP,LR L2,M0,0.5
+audit,pooled,UNP,LR L2,M1,0.5080474837957906
+audit,pooled,UNP,XGBoost L1,M0,0.798036074090258
+audit,pooled,UNP,XGBoost L1,M1,0.7937756414924866
+audit,pooled,UNP,XGBoost L2,M0,0.5
+audit,pooled,UNP,XGBoost L2,M1,0.47685286335056926
+audit,pooled,UNP,LR L1 SV,M0,0.8019809190881946
+audit,pooled,UNP,LR L1 SV,M1,0.803146165610662
+audit,pooled,UNP,XGBoost L1 SV,M0,0.7909960430170174
+audit,pooled,UNP,XGBoost L1 SV,M1,0.7937756414924866
+audit,pooled,UNP,LR L2S,M0,0.5091884543490399
+audit,pooled,UNP,LR L2S,M1,0.5053285752433666
+audit,pooled,UNP,XGBoost L2S,M0,0.5419003228703906
+audit,pooled,UNP,XGBoost L2S,M1,0.4785036292573981
+audit,pooled,XOM,LR L1,M0,0.7915105807636011
+audit,pooled,XOM,LR L1,M1,0.7709940708030465
+audit,pooled,XOM,LR L2,M0,0.5
+audit,pooled,XOM,LR L2,M1,0.4454689984101749
+audit,pooled,XOM,XGBoost L1,M0,0.7858046590091543
+audit,pooled,XOM,XGBoost L1,M1,0.7747401324766181
+audit,pooled,XOM,XGBoost L2,M0,0.5
+audit,pooled,XOM,XGBoost L2,M1,0.41690106395988746
+audit,pooled,XOM,LR L1 SV,M0,0.7916098141854176
+audit,pooled,XOM,LR L1 SV,M1,0.7772457763774839
+audit,pooled,XOM,XGBoost L1 SV,M0,0.7869334391823166
+audit,pooled,XOM,XGBoost L1 SV,M1,0.7747401324766181
+audit,pooled,XOM,LR L2S,M0,0.4385226855815091
+audit,pooled,XOM,LR L2S,M1,0.434560352207411
+audit,pooled,XOM,XGBoost L2S,M0,0.5276262688027394
+audit,pooled,XOM,XGBoost L2S,M1,0.41802617096734745
+audit,pooled,CVX,LR L1,M0,0.7897096710265556
+audit,pooled,CVX,LR L1,M1,0.7892885453824812
+audit,pooled,CVX,LR L2,M0,0.5
+audit,pooled,CVX,LR L2,M1,0.5331693500298151
+audit,pooled,CVX,XGBoost L1,M0,0.7869971264367817
+audit,pooled,CVX,XGBoost L1,M1,0.7841854934601664
+audit,pooled,CVX,XGBoost L2,M0,0.5
+audit,pooled,CVX,XGBoost L2,M1,0.5140628105744385
+audit,pooled,CVX,LR L1 SV,M0,0.7915180340864051
+audit,pooled,CVX,LR L1 SV,M1,0.7915923503765359
+audit,pooled,CVX,XGBoost L1 SV,M0,0.77985037653587
+audit,pooled,CVX,XGBoost L1 SV,M1,0.7841854934601664
+audit,pooled,CVX,LR L2S,M0,0.47980023852116876
+audit,pooled,CVX,LR L2S,M1,0.5275541641820711
+audit,pooled,CVX,XGBoost L2S,M0,0.4682220234545816
+audit,pooled,CVX,XGBoost L2S,M1,0.5269702842377261
+audit,pooled,SHW,LR L1,M0,0.7678362573099415
+audit,pooled,SHW,LR L1,M1,0.7558966861598441
+audit,pooled,SHW,LR L2,M0,0.5
+audit,pooled,SHW,LR L2,M1,0.4888288551401869
+audit,pooled,SHW,XGBoost L1,M0,0.7683357699805068
+audit,pooled,SHW,XGBoost L1,M1,0.7443591617933724
+audit,pooled,SHW,XGBoost L2,M0,0.5
+audit,pooled,SHW,XGBoost L2,M1,0.47513872663551404
+audit,pooled,SHW,LR L1 SV,M0,0.7679824561403509
+audit,pooled,SHW,LR L1 SV,M1,0.7548732943469786
+audit,pooled,SHW,XGBoost L1 SV,M0,0.7608430799220273
+audit,pooled,SHW,XGBoost L1 SV,M1,0.7443591617933724
+audit,pooled,SHW,LR L2S,M0,0.5186429127725857
+audit,pooled,SHW,LR L2S,M1,0.4915303738317757
+audit,pooled,SHW,XGBoost L2S,M0,0.5367990654205608
+audit,pooled,SHW,XGBoost L2S,M1,0.4807242990654206
+audit,pooled,FCX,LR L1,M0,0.7813176007866274
+audit,pooled,FCX,LR L1,M1,0.7882251720747296
+audit,pooled,FCX,LR L2,M0,0.5
+audit,pooled,FCX,LR L2,M1,0.5359336836651617
+audit,pooled,FCX,XGBoost L1,M0,0.7740658800393314
+audit,pooled,FCX,XGBoost L1,M1,0.7814896755162242
+audit,pooled,FCX,XGBoost L2,M0,0.5
+audit,pooled,FCX,XGBoost L2,M1,0.4954358177287642
+audit,pooled,FCX,LR L1 SV,M0,0.781858407079646
+audit,pooled,FCX,LR L1 SV,M1,0.7880776794493609
+audit,pooled,FCX,XGBoost L1 SV,M0,0.7780727630285152
+audit,pooled,FCX,XGBoost L1 SV,M1,0.7814896755162242
+audit,pooled,FCX,LR L2S,M0,0.4836059507068315
+audit,pooled,FCX,LR L2S,M1,0.5417314287124072
+audit,pooled,FCX,XGBoost L2S,M0,0.4677793402906274
+audit,pooled,FCX,XGBoost L2S,M1,0.5164680630597291
+audit,pooled,NEE,LR L1,M0,0.764327485380117
+audit,pooled,NEE,LR L1,M1,0.7566764132553606
+audit,pooled,NEE,LR L2,M0,0.5
+audit,pooled,NEE,LR L2,M1,0.4704118206422354
+audit,pooled,NEE,XGBoost L1,M0,0.7668859649122807
+audit,pooled,NEE,XGBoost L1,M1,0.7650584795321638
+audit,pooled,NEE,XGBoost L2,M0,0.5
+audit,pooled,NEE,XGBoost L2,M1,0.5292712066905615
+audit,pooled,NEE,LR L1 SV,M0,0.7668859649122807
+audit,pooled,NEE,LR L1 SV,M1,0.7637183235867446
+audit,pooled,NEE,XGBoost L1 SV,M0,0.7586379142300195
+audit,pooled,NEE,XGBoost L1 SV,M1,0.7650584795321638
+audit,pooled,NEE,LR L2S,M0,0.48708945943968984
+audit,pooled,NEE,LR L2S,M1,0.4750688805988345
+audit,pooled,NEE,XGBoost L2S,M0,0.48736985833760027
+audit,pooled,NEE,XGBoost L2S,M1,0.5315997366688611
+audit,pooled,SO,LR L1,M0,0.7287118977384464
+audit,pooled,SO,LR L1,M1,0.7275073746312685
+audit,pooled,SO,LR L2,M0,0.5
+audit,pooled,SO,LR L2,M1,0.5481778425655977
+audit,pooled,SO,XGBoost L1,M0,0.7294985250737464
+audit,pooled,SO,XGBoost L1,M1,0.7297812192723697
+audit,pooled,SO,XGBoost L2,M0,0.5
+audit,pooled,SO,XGBoost L2,M1,0.5182337220602526
+audit,pooled,SO,LR L1 SV,M0,0.7279498525073747
+audit,pooled,SO,LR L1 SV,M1,0.7313913470993118
+audit,pooled,SO,XGBoost L1 SV,M0,0.7433628318584071
+audit,pooled,SO,XGBoost L1 SV,M1,0.7297812192723697
+audit,pooled,SO,LR L2S,M0,0.546307094266278
+audit,pooled,SO,LR L2S,M1,0.547983479105928
+audit,pooled,SO,XGBoost L2S,M0,0.5551506316812439
+audit,pooled,SO,XGBoost L2S,M1,0.5087342079689019
+audit,pooled,AMT,LR L1,M0,0.7694120505344995
+audit,pooled,AMT,LR L1,M1,0.7612730806608358
+audit,pooled,AMT,LR L2,M0,0.5
+audit,pooled,AMT,LR L2,M1,0.5030351592851593
+audit,pooled,AMT,XGBoost L1,M0,0.759645286686103
+audit,pooled,AMT,XGBoost L1,M1,0.7530855199222546
+audit,pooled,AMT,XGBoost L2,M0,0.5
+audit,pooled,AMT,XGBoost L2,M1,0.527267871017871
+audit,pooled,AMT,LR L1 SV,M0,0.7692419825072886
+audit,pooled,AMT,LR L1 SV,M1,0.7633138969873664
+audit,pooled,AMT,XGBoost L1 SV,M0,0.7681365403304179
+audit,pooled,AMT,XGBoost L1 SV,M1,0.7530855199222546
+audit,pooled,AMT,LR L2S,M0,0.4461684149184149
+audit,pooled,AMT,LR L2S,M1,0.48907342657342656
+audit,pooled,AMT,XGBoost L2S,M0,0.4745289432789433
+audit,pooled,AMT,XGBoost L2S,M1,0.5310800310800311
+audit,pooled,SPG,LR L1,M0,0.749900299102692
+audit,pooled,SPG,LR L1,M1,0.73419740777667
+audit,pooled,SPG,LR L2,M0,0.5
+audit,pooled,SPG,LR L2,M1,0.5036986543462344
+audit,pooled,SPG,XGBoost L1,M0,0.7490279162512462
+audit,pooled,SPG,XGBoost L1,M1,0.7686440677966102
+audit,pooled,SPG,XGBoost L2,M0,0.5
+audit,pooled,SPG,XGBoost L2,M1,0.5661970764220253
+audit,pooled,SPG,LR L1 SV,M0,0.7536390827517447
+audit,pooled,SPG,LR L1 SV,M1,0.7446410767696909
+audit,pooled,SPG,XGBoost L1 SV,M0,0.7500623130608175
+audit,pooled,SPG,XGBoost L1 SV,M1,0.7686440677966102
+audit,pooled,SPG,LR L2S,M0,0.5569441288596026
+audit,pooled,SPG,LR L2S,M1,0.503824888282966
+audit,pooled,SPG,XGBoost L2S,M0,0.5600368603095256
+audit,pooled,SPG,XGBoost L2S,M1,0.5696180161074503

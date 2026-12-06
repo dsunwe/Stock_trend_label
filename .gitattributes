@@ -1,0 +1,2 @@
+archives/** -text
+/setup.sh text eol=lf
