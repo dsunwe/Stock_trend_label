@@ -5,7 +5,7 @@ replay statistics from saved predictions, or refit the models.
 
 ## Setup
 
-Install Git and [uv](https://docs.astral.sh/uv/). On Ubuntu or WSL2, run the setup from the repository root.
+On Ubuntu or WSL2, install Git and [uv](https://docs.astral.sh/uv/), then run the following command from the repository root.
 
 ```bash
 bash setup.sh
